@@ -1,4 +1,7 @@
 ---
+import Horizon from '../components/fx/Horizon.astro';
+import Sigil from '../components/fx/Sigil.astro';
+import { newestFirst } from '../lib/tags';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import BookCard from '../components/BookCard.astro';
 import PostCard from '../components/PostCard.astro';
@@ -15,9 +18,13 @@ const [topBooks, recentBooks, allPosts] = await Promise.all([
   getRecentBooks(30, 6),
   getCollection('posts').catch(() => [])
 ]);
+const reviews = allPosts
+  .filter(post => post.data.date <= today && post.data.type === 'editorial_review')
+  .map(post => post.id.replace(/\.md$/, ''));
+
 const latestPosts = allPosts
   .filter(post => post.data.date <= today)
-  .sort((a, b) => b.data.date.localeCompare(a.data.date))
+  .sort(newestFirst)
   .slice(0, 6);
 
 const websiteSchema = {
@@ -41,41 +48,33 @@ const orgSchema = organizationSchema({
   description="The reader's guide to harem fantasy, cultivation novels, and men's romance fiction. Ranked lists, genre breakdowns, and new release tracking."
   schema={[websiteSchema, orgSchema]}
 >
-  <!-- Hero -->
-  <section class="border-b border-[#2e2e2e] py-12 px-4">
-    <div class="max-w-5xl mx-auto">
-      <p class="text-sm font-semibold text-[#ec4899] uppercase tracking-wider mb-3">Harem Fantasy & Men's Romance</p>
-      <h1 class="text-4xl sm:text-5xl font-bold text-white leading-tight max-w-2xl">
-        Find your next great harem fantasy read.
-      </h1>
-      <p class="mt-4 text-lg text-[#888] max-w-xl">
-        Ranked lists, genre guides, and new release tracking for harem fantasy, cultivation, and men's adventure romance.
-      </p>
-      <div class="flex flex-wrap gap-3 mt-6">
-        <a href="/lists/" class="bg-[#ec4899] hover:bg-[#db2777] text-white px-5 py-2.5 rounded font-medium transition-colors">
-          Browse Lists
-        </a>
-        <a href="/new-releases/" class="border border-[#2e2e2e] hover:border-[#ec4899]/50 text-[#888] hover:text-white px-5 py-2.5 rounded font-medium transition-colors">
-          New Releases
-        </a>
+  <section class="hero">
+    <Horizon />
+    <div class="max-w-6xl mx-auto px-4">
+      <p class="eyebrow">Harem fantasy &amp; men’s romance</p>
+      <h1>Fall for your<br/><em>next read.</em></h1>
+      <p class="deck">Slow burns, soul bonds or a party of dungeon crawlers? Find your kind of chemistry in our reviews and ranked reading lists.</p>
+      <div class="flex flex-wrap gap-3">
+        <a class="action" data-pick={reviews.join(' ')} href="/blog/"><Sigil name="die" />Match me with a book</a>
+        <a class="border border-border bg-surface-2 rounded-full font-bold px-5 py-3" href="/lists/">Browse lists</a>
       </div>
     </div>
   </section>
 
   <!-- Platform funnel CTA -->
-  <section class="border-b border-[#2e2e2e] bg-gradient-to-r from-[#ec4899]/10 to-transparent px-4 py-6">
-    <div class="max-w-5xl mx-auto flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+  <section class="border-b border-border bg-gradient-to-r from-brand/10 to-transparent px-4 py-6">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
       <div>
-        <h2 class="text-lg font-bold text-white">Track your reading on {PLATFORM_NAME}</h2>
-        <p class="text-sm text-[#888] mt-1">Discover, rank, and review harem fantasy — new-release calendar, reading lists, and more, free.</p>
+        <h2 class="text-lg font-bold text-ink">Track your reading on {PLATFORM_NAME}</h2>
+        <p class="text-sm text-muted mt-1">Discover, rank, and review harem fantasy — new-release calendar, reading lists, and more, free.</p>
       </div>
-      <a href={platformUrl('home-cta')} target="_blank" rel="noopener" class="shrink-0 bg-[#ec4899] hover:bg-[#db2777] text-white px-5 py-2.5 rounded font-medium transition-colors whitespace-nowrap">
+      <a href={platformUrl('home-cta')} target="_blank" rel="noopener" class="shrink-0 action bg-brand hover:bg-brand-dark text-ink px-5 py-2.5 rounded font-medium transition-colors whitespace-nowrap">
         Explore {PLATFORM_NAME} →
       </a>
     </div>
   </section>
 
-  <div class="max-w-5xl mx-auto px-4 py-10 grid grid-cols-1 lg:grid-cols-3 gap-10">
+  <div class="max-w-6xl mx-auto px-4 py-10 grid grid-cols-1 lg:grid-cols-3 gap-10">
 
     <!-- Main column -->
     <div class="lg:col-span-2 space-y-12">
@@ -84,8 +83,8 @@ const orgSchema = organizationSchema({
       {latestPosts.length > 0 && (
         <section>
           <div class="flex items-center justify-between mb-5">
-            <h2 class="text-xl font-bold text-white">Latest Guides</h2>
-            <a href="/blog/" class="text-sm text-[var(--color-brand)] hover:underline">All posts →</a>
+            <h2 class="text-xl font-bold text-ink">Latest reviews &amp; guides</h2>
+            <a href="/blog/" class="text-sm text-brand hover:underline">All posts →</a>
           </div>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {latestPosts.map(post => (
@@ -95,6 +94,7 @@ const orgSchema = organizationSchema({
                 slug={post.id.replace(/\.md$/, '')}
                 date={post.data.date}
                 type={post.data.type}
+                tags={post.data.tags}
               />
             ))}
           </div>
@@ -105,10 +105,10 @@ const orgSchema = organizationSchema({
       {recentBooks.length > 0 && (
         <section>
           <div class="flex items-center justify-between mb-5">
-            <h2 class="text-xl font-bold text-white">New Releases</h2>
-            <a href="/new-releases/" class="text-sm text-[#ec4899] hover:underline">See all →</a>
+            <h2 class="text-xl font-bold text-ink">New Releases</h2>
+            <a href="/new-releases/" class="text-sm text-brand hover:underline">See all →</a>
           </div>
-          <div class="bg-[#1a1a1a] border border-[#2e2e2e] rounded-lg px-4">
+          <div class="bg-surface-2 border border-border rounded-lg px-4">
             {recentBooks.map(book => (
               <BookCard book={book} showDescription={false} />
             ))}
@@ -118,12 +118,12 @@ const orgSchema = organizationSchema({
 
       <!-- Browse lists -->
       <section>
-        <h2 class="text-xl font-bold text-white mb-5">Browse by Genre</h2>
-        <div class="grid grid-cols-2 gap-3">
+        <h2 class="text-xl font-bold text-ink mb-5">Browse by Genre</h2>
+        <div class="grid sm:grid-cols-2 gap-3">
           {Object.entries(listConfig).map(([slug, config]) => (
             <a
               href={`/lists/${slug}/`}
-              class="bg-[#1a1a1a] border border-[#2e2e2e] hover:border-[#ec4899]/40 rounded-lg p-4 text-sm font-medium text-[#888] hover:text-white transition-colors"
+              class="list-tile bg-surface-2 border border-border hover:border-brand/40 rounded-lg p-4 text-sm font-medium text-muted hover:text-ink transition-colors"
             >
               {config.title.replace(/^(The |Best )/, '')} →
             </a>
@@ -134,32 +134,36 @@ const orgSchema = organizationSchema({
 
     <!-- Sidebar -->
     <aside class="space-y-8">
-      <section class="bg-[#1a1a1a] border border-[#2e2e2e] rounded-lg p-5">
+      <section class="bg-surface-2 border border-border rounded-lg p-5">
         <div class="flex items-center justify-between mb-4">
-          <h2 class="font-bold text-white">Top Rated</h2>
-          <a href="/lists/best-harem-fantasy-books/" class="text-xs text-[#ec4899] hover:underline">Full list →</a>
+          <h2 class="font-bold text-ink">{topBooks.length ? 'Top Rated' : 'Start here'}</h2>
+          <a href="/lists/best-harem-fantasy-books/" class="text-xs text-brand hover:underline">Full list →</a>
         </div>
         {topBooks.length > 0 ? (
-          <div class="divide-y divide-[#2e2e2e]">
+          <div class="divide-y divide-border">
             {topBooks.map((book, i) => (
               <BookCard book={book} rank={i + 1} />
             ))}
           </div>
         ) : (
-          <p class="text-sm text-[#666] py-4 text-center">Loading…</p>
+          <ul class="text-sm space-y-3 text-brand">
+            <li><a class="hover:underline" href="/blog/what-is-haremlit/">What is HaremLit?</a></li>
+            <li><a class="hover:underline" href="/blog/what-is-urban-fantasy-harem/">Urban fantasy</a></li>
+            <li><a class="hover:underline" href="/blog/what-is-dungeon-crawl-harem/">Dungeon crawls</a></li>
+          </ul>
         )}
       </section>
 
       <!-- Featured authors → platform author pages -->
       <FeaturedAuthors />
 
-      <section class="bg-[#1a1a1a] border border-[#2e2e2e] rounded-lg p-5">
-        <h2 class="font-bold text-white mb-3">Popular Lists</h2>
+      <section class="bg-surface-2 border border-border rounded-lg p-5">
+        <h2 class="font-bold text-ink mb-3">Popular Lists</h2>
         <ul class="space-y-2 text-sm">
-          <li><a href="/lists/best-harem-fantasy-books/" class="text-[#888] hover:text-[#ec4899] transition-colors">The 50 Best Harem Fantasy Books</a></li>
-          <li><a href="/lists/best-cultivation-novels/" class="text-[#888] hover:text-[#ec4899] transition-colors">Best Cultivation Novels</a></li>
-          <li><a href="/lists/best-harem-litrpg/" class="text-[#888] hover:text-[#ec4899] transition-colors">Best Harem LitRPG</a></li>
-          <li><a href="/lists/best-completed-harem-series/" class="text-[#888] hover:text-[#ec4899] transition-colors">Best Completed Series</a></li>
+          <li><a href="/lists/best-harem-fantasy-books/" class="text-muted hover:text-brand transition-colors">The 50 Best Harem Fantasy Books</a></li>
+          <li><a href="/lists/best-cultivation-novels/" class="text-muted hover:text-brand transition-colors">Best Cultivation Novels</a></li>
+          <li><a href="/lists/best-harem-litrpg/" class="text-muted hover:text-brand transition-colors">Best Harem LitRPG</a></li>
+          <li><a href="/lists/best-completed-harem-series/" class="text-muted hover:text-brand transition-colors">Best Completed Series</a></li>
         </ul>
       </section>
     </aside>
