@@ -47,6 +47,7 @@ jobs:
           body=$(mktemp); hdrs=$(mktemp)
           status=$(curl -s --retry 3 --retry-delay 5 --retry-all-errors -D "$hdrs" -o "$body" -w '%{http_code}' -H "X-Blog-Feed-Key: $BLOG_FEED_API_KEY" 'https://api.harem-lit.com/api/blog-feed/books?limit=2&sort=top_rated')
           echo "feed status: $status"
+          echo "feed items in probe: $(python3 -c 'import json,sys; d=json.load(open(sys.argv[1])); i=d.get("items",d) if isinstance(d,dict) else d; print(len(i) if isinstance(i,list) else "?", "keys:", list(d)[:6] if isinstance(d,dict) else "list")' "$body" 2>&1)"
           if [ "$status" != "200" ]; then
             echo "Blog feed unreachable from runner (status $status) — failing instead of deploying an empty site."
             echo "response body (first 300 bytes): $(head -c 300 "$body")"

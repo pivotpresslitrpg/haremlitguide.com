@@ -80,8 +80,11 @@ export interface Genre {
 // ---------------------------------------------------------------------------
 
 async function feedFetch(path: string): Promise<Response | null> {
-  if (!API_KEY) return null;
-  return fetch(`${API_BASE}${path}`, { headers: { 'X-Blog-Feed-Key': API_KEY } });
+  if (!API_KEY) { console.warn('[blog-feed] BLOG_FEED_API_KEY missing at build'); return null; }
+  const res = await fetch(`${API_BASE}${path}`, { headers: { 'X-Blog-Feed-Key': API_KEY } });
+  // Build-log breadcrumb: an empty site with a 200 probe was invisible before (2026-12-12).
+  if (!res.ok) console.warn(`[blog-feed] ${path} -> HTTP ${res.status}`);
+  return res;
 }
 
 function unwrapItems(json: unknown): Book[] {
