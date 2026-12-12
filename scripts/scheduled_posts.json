@@ -117,6 +117,30 @@
       "manifest": "research_sources/fates-enforcer-3-soul-bonds-at-the-negotiating-table.json",
       "status": "published",
       "published_at": "2026-10-10"
+    },
+    {
+      "publish_date": "2026-12-14",
+      "slug": "hero-christmas-cards",
+      "post_type": "news",
+      "draft": "scheduled_posts/hero-christmas-cards.md",
+      "manifest": "research_sources/hero-christmas-cards.json",
+      "status": "scheduled"
+    },
+    {
+      "publish_date": "2026-12-16",
+      "slug": "december-harem-releases",
+      "post_type": "new_releases",
+      "draft": "scheduled_posts/december-harem-releases.md",
+      "manifest": "research_sources/december-harem-releases.json",
+      "status": "scheduled"
+    },
+    {
+      "publish_date": "2026-12-19",
+      "slug": "spacecats-are-easy-review",
+      "post_type": "book_report",
+      "draft": "scheduled_posts/spacecats-are-easy-review.md",
+      "manifest": "research_sources/spacecats-are-easy-review.json",
+      "status": "scheduled"
     }
   ]
 }
