@@ -1,0 +1,36 @@
+---
+import Sigil from './Sigil.astro';
+const badges = [
+  ['review', 1, 'First Date'],
+  ['guide', 3, 'Trope Scholar'],
+  ['all', 10, 'Full Roster'],
+] as const;
+---
+<div class="reader-tools">
+  <button data-theme-toggle aria-label="Toggle light and dark theme"><Sigil name="theme" /></button>
+  <button popovertarget="trophies" aria-label="Reading achievements, level 1">
+    <Sigil name="medal" /><span data-level>LV 1</span>
+  </button>
+  <aside id="trophies" popover="auto" aria-label="Achievements" class="status">
+    <strong>Reading achievements</strong>
+    <p class="my-3 text-sm" data-score aria-live="polite"></p>
+    {badges.map(([kind, goal, title]) => (
+      <div data-kind={kind} data-goal={goal}>
+        <Sigil name="medal" />{title}<span></span>
+      </div>
+    ))}
+    <p class="my-3 text-sm">Finish a review, three “What is” guides or ten distinct posts. Saved only in this browser.</p>
+    <button data-clear>Clear reading progress</button>
+  </aside>
+  <div class="xp" role="progressbar" aria-label="Affection meter, article progress" hidden>
+    <svg fill="var(--color-surface)" class="heart" viewBox="0 0 24 24" aria-hidden="true">
+      <defs><clipPath id="bond"><rect y="24" width="24" height="24"/></clipPath></defs>
+      <path id="heart" d="M12 21C8 17 2 13 2 8a5.5 5.5 0 0 1 10-3 5.5 5.5 0 0 1 10 3c0 5-6 9-10 13Z" stroke="currentColor" />
+      <use href="#heart" fill="currentColor" clip-path="url(#bond)" />
+    </svg>
+    <svg class="track" width="100%" height="4"><rect width="100%" height="4" fill="currentColor"/></svg>
+  </div>
+  <div class="reward" role="status"><Sigil name="spark" /><span></span></div>
+  <template id="glint"><Sigil name="spark" /></template>
+</div>
+<script src="./reader.js"></script>

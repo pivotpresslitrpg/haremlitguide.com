@@ -19,8 +19,12 @@ export default defineConfig({
   site: 'https://haremlitguide.com',
   markdown: { rehypePlugins: [() => repairLinks] },
   trailingSlash: 'always',
+  // Keep the content cache local when worktrees share dependencies.
+  cacheDir: './.astro/cache',
   vite: {
-    plugins: [tailwindcss()]
+    cacheDir: '.astro/vite',
+    // Tailwind resolves Vite 7 types here. Astro runs its own Vite 6 plugin host.
+    plugins: /** @type {NonNullable<import('astro').AstroUserConfig['vite']>['plugins']} */ (tailwindcss())
   },
   integrations: [
     sitemap({

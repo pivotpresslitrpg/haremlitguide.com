@@ -1,0 +1,62 @@
+---
+const stars = [[122,142,1],[190,68,.6],[671,139,1],[577,67,.7],[702,310,.7],[215,377,.7],[569,392,1],[105,290,.5]];
+---
+<svg class="horizon" aria-hidden="true" viewBox="0 0 800 440">
+  <defs>
+    <radialGradient id="aura">
+      <stop stop-color="var(--sun)" />
+      <stop offset="1" stop-color="var(--haze)" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="velvet" x2="1" y2="1">
+      <stop stop-color="var(--ridge)" />
+      <stop offset=".5" stop-color="var(--hill)" />
+      <stop offset="1" stop-color="var(--near)" />
+    </linearGradient>
+    <path id="star" d="M0-19Q2-2 14 0Q2 2 0 19Q-2 2-14 0Q-2-2 0-19Z"/>
+    <g id="foil" stroke="var(--pennant)" fill="none">
+      <rect x="-98" y="-151" width="196" height="302" rx="12" />
+      <path d="M-67-143H67Q67-120 90-120V120Q67 120 67 143H-67Q-67 120-90 120V-120Q-67-120-67-143Z"/>
+      {[0,180].map(angle=>(
+        <g transform={`rotate(${angle})`}>
+          <path d="M-85-138l15 15m155-15-15 15M-61-134Q0-101 61-134M-41-134Q0-118 41-134"/>
+          <use href="#star" transform="translate(0 -123) scale(.65)" fill="var(--sun)" />
+        </g>
+      ))}
+      <circle r="76" />
+      <circle r="71" stroke-dasharray="1 4" stroke-width="2"/>
+      <path d="M0-101 81 0 0 101-81 0Z"/>
+    </g>
+  </defs>
+  <ellipse cx="400" cy="220" rx="400" ry="260" fill="url(#aura)" />
+  <g transform="translate(400 220)">
+    <g stroke="var(--pennant)" fill="none">
+      <ellipse rx="305" ry="157" transform="rotate(-15)" />
+      <circle r="208" stroke-dasharray="2 7" />
+      <circle r="198" />
+      {Array.from({length:48},(_,i)=><path transform={`rotate(${i*7.5})`} d={i%3?'M0-185v-9':'M0-185v-29'} />)}
+    </g>
+    {[-1,1,0].map(side=>(
+      <g transform={`translate(${side*145} ${side?21:-13}) rotate(${side*20})`}>
+        <rect x="-102" y="-151" width="204" height="316" rx="16" fill="var(--near)" opacity=".28"/>
+        <rect x="-102" y="-155" width="204" height="310" rx="16" fill={side?'var(--near)':'url(#velvet)'} stroke="var(--pennant)" stroke-width="2"/>
+        <use href="#foil" />
+        {side===-1 ? (
+          <path fill="var(--sun)" d="M17-49A52 52 0 1 0 33 44Q-33 23 17-49Z"/>
+        ) : side===1 ? (
+          <g fill="var(--sun)">
+            <use href="#star" transform="scale(3.2)" />
+            <use href="#star" transform="translate(36 -32) scale(.7)" />
+            <use href="#star" transform="translate(39 24) scale(.4)" />
+          </g>
+        ) : (
+          <g stroke="var(--sun)">
+            <path fill="var(--near)" stroke-width="2" d="M0 51C-15 35-58 7-58-20A31 31 0 0 1 0-35A31 31 0 0 1 58-20C58 7 15 35 0 51Z"/>
+            <path fill="url(#velvet)" d="M0 42C-10 30-50 3-50-20Q-42-64 0-22Q42-64 50-20C50 3 10 30 0 42Z"/>
+            <path fill="var(--sun)" d="M-4 1a10 10 0 1 1 8 0l4 19H-8Z"/>
+          </g>
+        )}
+      </g>
+    ))}
+  </g>
+  {stars.map(([x,y,k])=><use href="#star" transform={`translate(${x} ${y}) scale(${k})`} fill="var(--color-gold)" />)}
+</svg>
