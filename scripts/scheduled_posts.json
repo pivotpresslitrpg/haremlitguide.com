@@ -124,7 +124,8 @@
       "post_type": "news",
       "draft": "scheduled_posts/hero-christmas-cards.md",
       "manifest": "research_sources/hero-christmas-cards.json",
-      "status": "scheduled"
+      "status": "published",
+      "published_at": "2026-12-14"
     },
     {
       "publish_date": "2026-12-16",
