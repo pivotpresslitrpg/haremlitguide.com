@@ -142,7 +142,8 @@
       "post_type": "book_report",
       "draft": "scheduled_posts/spacecats-are-easy-review.md",
       "manifest": "research_sources/spacecats-are-easy-review.json",
-      "status": "scheduled"
+      "status": "published",
+      "published_at": "2026-12-19"
     }
   ]
 }
