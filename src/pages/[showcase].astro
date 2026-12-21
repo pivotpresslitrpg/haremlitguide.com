@@ -1,0 +1,35 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+export async function getStaticPaths() {
+  const today = new Date().toISOString().slice(0, 10);
+  const guides = (await getCollection('posts'))
+    .filter(post => post.data.date <= today && post.data.tags.includes('Creator guides'))
+    .sort((a, b) => a.data.date.localeCompare(b.data.date));
+  return guides.length ? [{ params: { showcase: 'tools' }, props: { guides } }] : [];
+}
+
+const { guides } = Astro.props;
+const title = 'From the writing desk to the dungeon';
+const description = 'How to give each heroine a voice, share a scene with followers and find the books behind HaremLit Hero cards.';
+---
+
+<BaseLayout title={title} description={description}>
+  <div class="max-w-3xl mx-auto px-4 py-10">
+    <a href="/blog/" class="text-sm text-brand underline underline-offset-4">All posts</a>
+    <h1 class="mt-5 text-3xl sm:text-4xl font-bold leading-tight text-ink">{title}</h1>
+    <p class="mt-4 text-lg text-ink">Start with a favorite character. What makes you recognize her in a crowded kitchen? What would make you pick up her book after seeing her on a card? These guides follow that thread from the first draft to the reader.</p>
+    <p class="mt-4 mb-8 text-sm text-muted">Pivot Press Publishing owns this site. These guides cover its own projects and the tools on Harem Lit.</p>
+    <ol>
+      {guides.map(post => (
+        <li class="py-6 border-t border-border">
+          <h2 class="font-bold text-xl text-ink">
+            <a class="underline underline-offset-4 hover:text-brand" href={`/blog/${post.id.replace(/\.md$/, '')}/`}>{post.data.title}</a>
+          </h2>
+          <p class="mt-2 text-muted">{post.data.description}</p>
+        </li>
+      ))}
+    </ol>
+  </div>
+</BaseLayout>

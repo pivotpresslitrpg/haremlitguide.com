@@ -94,47 +94,51 @@ CONFIG = {
 
     'platform_features': [
         {
-            'name': 'Allure Card Collector',
+            'name': 'Scriptorium',
             'description': (
-                'A gacha-style card collecting game on Harem-Lit.com featuring character art '
-                'from harem fantasy novels. Cards come in rarities from Common to Legendary, '
-                'with daily free pulls, a shard system for targeting specific cards, '
-                'author-submitted artwork, and NPC card battle teams. Duplicate Unique cards '
-                'now shatter into Prismatic Adoration Coins — a prestige currency spent on '
-                'exclusive full-scope cosmetics for your favorite cards.'
+                'Check recurring phrases with Wingman Lite writing rules in Director mode. '
+                'https://harem-lit.com/scriptorium?utm_source=haremlitguide.com'
             ),
         },
         {
-            'name': 'Universes Browser',
+            'name': 'Author Studio',
             'description': (
-                'A public Universes browse page on Harem-Lit.com that maps shared-universe '
-                'harem fantasy — see which series belong to the same connected world, with '
-                '"Part of the X universe" backlinks on every book detail page so readers can '
-                'trace crossovers and reading orders across the Fateforged universe and beyond.'
+                'Eligible Author Site Supporter members can compose private artwork and export a PNG or '
+                'editable project. https://harem-lit.com/authors/studio?utm_source=haremlitguide.com'
             ),
         },
         {
-            'name': 'Community Ratings & Reading Shelves',
+            'name': 'Follower Bonus Content',
             'description': (
-                'The largest community-driven database for harem fantasy and men\'s romance fiction. '
-                'Readers rate books, build personalized reading shelves, write reviews, and '
-                'help surface the best books in the genre through collective curation.'
+                'Eligible creators can publish extras after review checks. Followers open the full post '
+                'for free. https://harem-lit.com/bonus-content?utm_source=haremlitguide.com'
             ),
         },
         {
-            'name': 'Author Profiles & Follow System',
+            'name': 'HaremLit Hero',
             'description': (
-                'Follow your favorite harem fantasy authors on Harem-Lit.com to get '
-                'release notifications, author news, and direct community interaction. '
-                'Discover new authors through community follow graphs.'
+                'Early access preview of dungeon classes and author cards. Check alpha status before '
+                'publication. Character uses require separate author permissions. Do not promise entry or '
+                'public islands. https://harem-lit.com/haremlit-hero?utm_source=haremlitguide.com'
             ),
         },
         {
-            'name': 'Genre Discovery Lists',
+            'name': 'Waifu Collector',
             'description': (
-                'Curated, community-voted reading lists for every sub-genre of harem fantasy '
-                '— from isekai harems to dungeon core romance to fae fantasy to modern '
-                'supernatural. Updated continuously by the community.'
+                'Open daily packs, collect sets and forge cards from shards. '
+                'https://harem-lit.com/tools/gacha?utm_source=haremlitguide.com'
+            ),
+        },
+        {
+            'name': 'Author Directory',
+            'description': (
+                'Browse author profiles. https://harem-lit.com/authors/all?utm_source=haremlitguide.com'
+            ),
+        },
+        {
+            'name': 'Browse Books',
+            'description': (
+                'Explore books by subgenre. https://harem-lit.com/books?utm_source=haremlitguide.com'
             ),
         },
     ],
@@ -172,7 +176,7 @@ CONFIG = {
         "- /lists/best-completed-harem-series/\n"
         "- /lists/books-like-azarinth-healer/\n"
         "- /lists/best-mens-adventure-romance/\n\n"
-        "Other stable pages: /for-professionals/ (industry-professional hub — link it whenever a post discusses editors, narrators, cover artists, beta readers, or hiring help), /tags/ (topic index), /editorial/ (editorial standards), /new-releases/ , /blog/ (article index), /lists/ (all lists).\n\n"
+        "Other stable pages: /tools/ (tools and games guides), /for-professionals/ (industry-professional hub — link it whenever a post discusses editors, narrators, cover artists, beta readers, or hiring help), /tags/ (topic index), /editorial/ (editorial standards), /new-releases/ , /blog/ (article index), /lists/ (all lists).\n\n"
         "Format as markdown links to an exact path above: [text](/exact-path/).\n\n"
         "PLATFORM LINK (REQUIRED): every post must contain at least one markdown link "
         "to https://harem-lit.com — put it on the platform name the first time it is "
@@ -181,6 +185,7 @@ CONFIG = {
     ),
 
     'allowed_internal_links': (
+        '/tools/',
         '/blog/what-is-haremlit/',
         '/blog/what-is-litrpg-harem/',
         '/blog/what-is-isekai-harem/',
