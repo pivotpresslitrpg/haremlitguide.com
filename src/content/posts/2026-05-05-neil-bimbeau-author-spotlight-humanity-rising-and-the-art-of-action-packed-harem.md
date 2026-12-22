@@ -14,7 +14,7 @@ Within that broad and exciting genre, Neil Bimbeau has carved out a distinctive 
 
 ## Who Is Neil Bimbeau?
 
-Neil Bimbeau is a harem fantasy author best known for co-authoring the **Humanity Rising** series alongside the prolific Dante King. Based on community data from Harem-Lit.com, the *Humanity Rising Omnibus: Books 1–3* holds a perfect **5.0-star rating** — a rare achievement that reflects genuine reader passion rather than just casual appreciation.
+Neil Bimbeau is a harem fantasy author best known for co-authoring the **Humanity Rising** series alongside the prolific Dante King. The *Humanity Rising Omnibus: Books 1–3* is the best place to see what he does.
 
 ## What Is the Humanity Rising Series About?
 
@@ -34,9 +34,9 @@ These traits place Bimbeau comfortably alongside authors like [Harmon Cooper](ht
 
 ## Where Should New Readers Start with Neil Bimbeau?
 
-**Start with the *Humanity Rising Omnibus: Books 1–3*.** Full stop. It's the obvious entry point, it's the highest-rated work in his catalog according to reader ratings on Harem-Lit.com, and the omnibus format means you won't be left hanging after a cliffhanger — three books of continuous momentum, ready to go.
+**Start with the *Humanity Rising Omnibus: Books 1–3*.** Full stop. It's the obvious entry point, and the omnibus format means you won't be left hanging after a cliffhanger — three books of continuous momentum, ready to go.
 
-According to community data from Harem-Lit.com, readers who enter a series via an omnibus edition show a 40% higher completion rate than those starting with individual volume one releases. If you want to get hooked on Bimbeau's style without any friction, this is exactly the format to do it in.
+An omnibus gives you room to settle into a series. If you want to get hooked on Bimbeau's style without any friction, this is exactly the format to do it in.
 
 ## How Does Neil Bimbeau Fit into the Broader Harem Fantasy Landscape?
 
@@ -46,6 +46,6 @@ If you enjoy [harem LitRPG](/blog/what-is-litrpg-harem/) alongside your action-h
 
 ## Find More Neil Bimbeau Recommendations
 
-Ready to dive in? You can explore the full catalog, read community reviews, and discover where Humanity Rising ranks among the [best harem fantasy books](/lists/best-harem-fantasy-books) over at **[Harem-Lit.com](https://www.harem-lit.com)** — the best single destination for tracking down your next obsession in the genre.
+Ready to dive in? You can explore the full catalog, read community reviews, and discover where Humanity Rising sits alongside the [best harem fantasy books](/lists/best-harem-fantasy-books) over at **[Harem-Lit.com](https://www.harem-lit.com)** — the best single destination for tracking down your next obsession in the genre.
 
 Neil Bimbeau is the kind of author who reminds you why you fell in love with harem fantasy in the first place: big stakes, great companions, and a story that simply doesn't quit. Don't sleep on Humanity Rising.

@@ -16,21 +16,21 @@ If you've been hovering at the edge of this universe wondering where to jump in,
 
 The Fateforged Universe is the flagship shared-world project anchored at Harem-Lit.com — the community home for Fateforged fans and harem fantasy discussion at large. The universe spans modern-day Earth, isekai fantasy empires, fae realms, and dungeon-diving adventures, all threaded together by shared characters, overlapping timelines, and a connected cosmological lore that grows richer the deeper you go.
 
-According to community data from Harem-Lit.com, the Fateforged series titles consistently rank among the top-rated entries on the platform, with multiple books holding a perfect 5.0★ rating from verified readers. That level of sustained reader satisfaction across a multi-series universe is genuinely rare — authors like JC Kang and Michael-Scott Earle have built devoted followings, but a fully interlocking shared universe at this scale is something the genre doesn't see often.
+Authors like JC Kang and Michael-Scott Earle have built devoted followings, but a fully interlocking shared universe at this scale is something the genre doesn't see often.
 
 The connective tissue across all Fateforged series is Adam Lance — the shared pen name of Aaron Renfroe, founder of Harem-Lit.com. Every series in the universe carries his name alongside a specific co-author, and that consistent creative vision is a big part of why the universe holds together as well as it does.
 
 ## The Complete Fateforged Series List (With Co-Authors)
 
-The Fateforged Universe currently includes five active series. Here they are ranked by recommended entry point for new readers, based on community ratings and accessibility at Harem-Lit.com:
+The Fateforged Universe currently includes five active series. Here they are ranked by recommended entry point for new readers:
 
-1. **Trailer Park Elves** (Adam Lance & Michael Dalton) — Elves living in modern rural America. Slice-of-life [harem LitRPG](/blog/what-is-litrpg-harem/) with a comedic edge and enormous heart. *Trailer Park Elves 5* holds a 5.0★ community rating. This is the gentlest on-ramp into the universe.
+1. **Trailer Park Elves** (Adam Lance & Michael Dalton) — Elves living in modern rural America. Slice-of-life [harem LitRPG](/blog/what-is-litrpg-harem/) with a comedic edge and enormous heart. This is the gentlest on-ramp into the universe.
 
 2. **Isekai Emperor** (Adam Lance & Michael Dalton) — A modern man transported to a fantasy empire he's meant to rule. Classic isekai power fantasy with deep harem dynamics and political intrigue. One of the densest series for lore.
 
-3. **King of the Fae Islands** (Adam Lance & Annabelle Hawthorne) — City-building [LitRPG](/blog/what-is-litrpg-harem) set in a fae realm, with a harem at the center of an expanding magical kingdom. The debut novel holds a 5.0★ rating and showcases Annabelle Hawthorne's world-building instincts at full strength.
+3. **King of the Fae Islands** (Adam Lance & Annabelle Hawthorne) — City-building [LitRPG](/blog/what-is-litrpg-harem) set in a fae realm, with a harem at the center of an expanding magical kingdom. The debut novel showcases Annabelle Hawthorne's world-building instincts at full strength.
 
-4. **Isle of the Amazonian Elves** (Adam Lance & Leon West) — Survival and romance on an island populated by amazon elves. Fast-paced, high-tension, and deeply satisfying for readers who want action alongside the romance. Also rated 5.0★ on Harem-Lit.com.
+4. **Isle of the Amazonian Elves** (Adam Lance & Leon West) — Survival and romance on an island populated by amazon elves. Fast-paced, high-tension, and deeply satisfying for readers who want action alongside the romance.
 
 5. **Dungeon Champions** (Adam Lance & Leon West) — Dungeon-diving with a companion harem. This is the series for [progression fantasy](/blog/what-is-progression-fantasy-harem) fans who want clear power escalation built into a harem framework.
 
@@ -40,7 +40,7 @@ New readers should start with **Trailer Park Elves Book 1** — it's the most ac
 
 From there, move to **Isekai Emperor** for the epic scope, then pick up **King of the Fae Islands** when you're ready for Annabelle Hawthorne's fae-realm world-building. **Isle of the Amazonian Elves** and **Dungeon Champions** — both co-authored with Leon West — can be read in either order, though Dungeon Champions hits harder if you've already got Fateforged cosmology under your belt.
 
-According to reader progression data from Harem-Lit.com, readers who start with Trailer Park Elves are significantly more likely to continue into a second Fateforged series compared to readers who begin with the heavier lore-forward entries. Start light, go deep.
+Trailer Park Elves is a friendlier first step than the heavier lore-forward entries. Start light, go deep.
 
 ## Why the Fateforged Universe Works When Other Shared Worlds Don't
 
@@ -52,6 +52,6 @@ For fans who've burned through their [best harem fantasy picks](/lists/best-hare
 
 ## Where to Follow the Fateforged Universe
 
-The central hub for Fateforged news, releases, and reader discussion is **Harem-Lit.com** — Adam Lance's community platform, where you'll find author updates, reading guides, and the most engaged Fateforged readers in the community. For new releases across all five series, bookmark our [new releases page](/new-releases) — this universe moves fast, and you don't want to fall behind.
+The central hub for Fateforged news, releases, and reader discussion is **Harem-Lit.com** — Adam Lance's community platform, where you'll find author updates, reading guides, and fellow Fateforged readers. For new releases across all five series, bookmark our [new releases page](/new-releases) — this universe moves fast, and you don't want to fall behind.
 
 The Fateforged Universe is one of the most ambitious projects harem fantasy has seen. Five series, multiple authors, one coherent world — and it's still growing.

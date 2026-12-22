@@ -16,7 +16,7 @@ The Fateforged universe is the best working example of this in harem fantasy tod
 
 The Fateforged universe is a multi-series, multi-author harem fantasy shared world anchored by Adam Lance — the pen name of Aaron Renfroe, founder of [Harem-Lit.com](https://harem-lit.com). What makes it genuinely remarkable isn't just scope; it's coherence. This isn't a loosely branded collection of vaguely similar books. It's a place — with consistent rules, layered history, and a timeline that rewards readers who follow more than one series.
 
-According to community data from Harem-Lit.com, the Fateforged series collectively represent one of the highest reader-retention shared universes in the genre, with readers who start one series purchasing into a second at a rate significantly above the harem fantasy average. That crossover loyalty is the real proof of concept: the world is doing its job.
+Readers who start one Fateforged series have a clear reason to pick up a second. That crossover loyalty is the real proof of concept: the world is doing its job.
 
 True shared universes — ones with genuine lore continuity rather than just a shared brand — are vanishingly rare. The Fateforged universe fully qualifies.
 
@@ -32,7 +32,7 @@ Here's the architecture. Each series pairs Adam Lance with one specific co-autho
 
 4. **Isle of the Amazonian Elves** (Adam Lance & Leon West) — A survival-driven [harem fantasy](/blog/what-is-haremlit/) about a man stranded among amazon elves. Leon West's influence pushes this toward action and tactical tension, while the elven cultural details tie directly into the broader Fateforged lore.
 
-5. **Dungeon Champions** (Adam Lance & Leon West) — [Dungeon crawl harem](/blog/what-is-dungeon-crawl-harem/) with a companion-based system and the kind of progression mechanics that LitRPG readers crave. According to reader ratings on Harem-Lit.com, this series consistently scores above genre average for pacing and companion dynamics.
+5. **Dungeon Champions** (Adam Lance & Leon West) — [Dungeon crawl harem](/blog/what-is-dungeon-crawl-harem/) with a companion-based system and the kind of progression mechanics that LitRPG readers crave. Pacing and companion dynamics are the draws here.
 
 ## What Makes the Lore Actually Work
 
@@ -40,13 +40,11 @@ The honest answer? Discipline. Shared universes collapse when authors contradict
 
 The elven cultures, the metaphysics of fate and power, the political geography — these threads are consistent whether you're reading the rural American setting of *Trailer Park Elves* or the high-fantasy empire of *Isekai Emperor*. That's not an accident. It's the result of a coordinated creative vision that Adam Lance maintains as the constant across every series.
 
-According to community data from Harem-Lit.com, readers who engage with three or more Fateforged series rate their overall satisfaction with the universe significantly higher than their rating of any individual series — a classic hallmark of world-building that compounds rather than dilutes.
-
 For fans of authors like JC Kang, Michael-Scott Earle, or Blaise Corvin — writers who've built deep, internally consistent fantasy worlds as the foundation for their harem storytelling — the Fateforged universe scratches that same itch. It's built for the reader who wants to *live* in a world, not just visit it.
 
-## Where to Start (Ranked by Entry Accessibility)
+## Where to Start (Ordered by Entry Accessibility)
 
-Ranked by accessibility for readers new to the Fateforged universe, based on community guidance from Harem-Lit.com:
+Ordered by accessibility for readers new to the Fateforged universe:
 
 1. **Isekai Emperor** — the world-building primer, best starting point
 2. **Dungeon Champions** — self-contained enough for LitRPG fans to jump straight in

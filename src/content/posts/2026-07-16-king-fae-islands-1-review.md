@@ -34,7 +34,7 @@ That decisiveness pairs well with Lucielle, his newly bonded Mana Guide, who is 
 
 ### The City-Building LitRPG Mechanics: Crunchy But Skippable
 
-According to community data from [Harem-Lit.com](https://harem-lit.com), readers of city-building and [base-building harem](/blog/what-is-base-building-harem/) series rate settlement progression sequences roughly 23% higher in satisfaction when they're gated behind earned milestones rather than front-loaded tutorials. Adam Lance and Annabelle Hawthorne clearly know this. The mechanics arrive organically — the Tablet of the Bright Maker is introduced at the moment Gabriel most needs a translator, not before — and the authors explicitly offer audio listeners a "skip chapter" option for the crunchier stat content. That's reader-first design, and it matters.
+Settlement progression lands better when it's gated behind earned milestones than when it's front-loaded in tutorials. Adam Lance and Annabelle Hawthorne clearly know this. The mechanics arrive organically — the Tablet of the Bright Maker is introduced at the moment Gabriel most needs a translator, not before — and the authors explicitly offer audio listeners a "skip chapter" option for the crunchier stat content. That's reader-first design, and it matters.
 
 The LitRPG bones here connect to the broader Fateforged shared universe. Fans of *Isekai Emperor* (Adam Lance and Michael Dalton) or *Dungeon Champions* (Adam Lance and Leon West) will recognize the mechanical DNA. But true to the authors' promise, zero prior reading is required. This is a clean entry point.
 
@@ -42,7 +42,7 @@ The LitRPG bones here connect to the broader Fateforged shared universe. Fans of
 
 ### The Fae World-Building: Strange, Layered, and Genuinely Original
 
-The beach geography alone — jungle, gas vents, and a shipwreck field that literally ends at a force-field boundary — signals that this isn't a generic fantasy island. The Kusk Raiders are a genuinely inventive monster design: crab-human hybrids in mismatched charity-shop clothes, wielding butterfly nets designed to catch sprites, chanting for their calcium-cannon goddess to awaken. It's absurd in the best tradition of the genre, grounded just enough in threat (they move fast, they are dangerous) to avoid tipping into pure comedy. According to reader ratings on [Harem-Lit.com](https://harem-lit.com), fae-adjacent harem fantasy titles that balance genuine menace with tonal wit consistently outperform those that commit to only one register.
+The beach geography alone — jungle, gas vents, and a shipwreck field that literally ends at a force-field boundary — signals that this isn't a generic fantasy island. The Kusk Raiders are a genuinely inventive monster design: crab-human hybrids in mismatched charity-shop clothes, wielding butterfly nets designed to catch sprites, chanting for their calcium-cannon goddess to awaken. It's absurd in the best tradition of the genre, grounded just enough in threat (they move fast, they are dangerous) to avoid tipping into pure comedy.
 
 For readers who enjoy the fae-world depth of JC Kang's work or the adventurous portal-fantasy energy of Harmon Cooper's catalog, *King of the Fae Islands* is scratching a related itch with its own distinct flavor.
 

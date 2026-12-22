@@ -60,7 +60,7 @@ Readers coming from the broader [progression fantasy](/blog/what-is-progression-
 
 ## Why This Stretch Matters for the Genre
 
-A working theory we've been refining: the [harem LitRPG](/blog/what-is-litrpg-harem) market is getting more sophisticated, and the authors who treat the genre as a craft rather than a content factory are the ones building durable readerships. Lance has consistently been in that camp. According to community engagement data on [Harem-Lit.com](https://harem-lit.com), readers who finish a Lance title are above-average likely to start a second within thirty days — the kind of behavior that signals genuine voice loyalty, not just topical interest.
+A working theory we've been refining: the [harem LitRPG](/blog/what-is-litrpg-harem) market is getting more sophisticated, and the authors who treat the genre as a craft rather than a content factory are the ones building durable readerships. Lance has consistently been in that camp. A distinct voice is the best reason to pick up a second Lance series.
 
 Three concurrent active series with distinct tones — Tabletverse procedural, Fateforged absurdist comedy-horror, and slice-of-life trailer-park ensemble — is also a quiet flex. Most authors picking up new series this fast lose voice consistency or burn readers out on retread. Lance's books each feel meaningfully different from each other while staying recognizably his.
 

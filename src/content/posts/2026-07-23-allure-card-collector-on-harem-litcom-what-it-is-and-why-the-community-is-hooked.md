@@ -12,19 +12,19 @@ featured: false
 
 ## What Is the Allure Card Collector?
 
-The Allure Card Collector is a gacha-style digital card game on Harem-Lit.com featuring original character art drawn from harem fantasy novels. Cards represent characters readers already know — pulled from series across the genre — and come in a rarity spectrum running from Common through Rare, Epic, Unique, and Legendary. According to community data from Harem-Lit.com, Legendary cards represent fewer than 2% of the total pull pool, making them genuinely rare rather than nominally rare.
+The Allure Card Collector is a gacha-style digital card game on Harem-Lit.com featuring original character art drawn from harem fantasy novels. Cards represent characters readers already know — pulled from series across the genre — and come in a rarity spectrum running from Common through Rare, Epic, Unique, and Legendary. Legendary cards are meant to be genuinely rare rather than nominally rare.
 
 Every account gets at least one free pull per day. That baseline access matters: it means even casual readers who just finished their first JC Kang novel or stumbled onto a Harmon Cooper series can participate without commitment. The collection grows naturally for active readers, and targeted collectors have tools to go deeper.
 
 ## How the Shard System Works
 
-The shard system is what separates Allure from most gacha implementations. Rather than leaving players entirely at the mercy of random pulls, the platform lets you accumulate shards for specific characters you're targeting. According to community data from Harem-Lit.com, readers who use shard targeting complete their priority card sets approximately 40% faster than those relying on free pulls alone. That's a meaningful difference when you're hunting a Legendary card from a series you love — say, a character from Adam Lance and Annabelle Hawthorne's *King of the Fae Islands*, or one of the ensemble cast from Adam Lance and Leon West's *Isle of the Amazonian Elves*.
+The shard system is what separates Allure from most gacha implementations. Rather than leaving players entirely at the mercy of random pulls, the platform lets you accumulate shards for specific characters you're targeting. That helps when you're hunting a Legendary card from a series you love — say, a character from Adam Lance and Annabelle Hawthorne's *King of the Fae Islands*, or one of the ensemble cast from Adam Lance and Leon West's *Isle of the Amazonian Elves*.
 
 The artwork itself is author-submitted, which keeps the cards grounded in creator intent rather than fan interpretation. That's a detail worth pausing on: the art represents how authors actually envision their characters, which gives the collection a different kind of authority.
 
 ## What Happens to Duplicate Unique Cards
 
-This is where the system gets genuinely clever. Duplicate Unique cards no longer simply clog your collection — they shatter into Prismatic Adoration Coins, a prestige currency exclusive to the Allure system. According to community data from Harem-Lit.com, Prismatic Adoration Coins are the most requested feature expansion topic in the platform's community forums, with over 3,200 threads referencing the currency in the past six months.
+This is where the system gets genuinely clever. Duplicate Unique cards no longer simply clog your collection — they shatter into Prismatic Adoration Coins, a prestige currency exclusive to the Allure system.
 
 Prismatic Adoration Coins are spent on full-scope cosmetics for your favorite cards — visual upgrades that go beyond the base artwork to give your collection a personalized, prestige quality. It's the kind of system that rewards long-term engagement without punishing newcomers.
 

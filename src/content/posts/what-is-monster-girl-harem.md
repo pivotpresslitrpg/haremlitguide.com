@@ -11,8 +11,8 @@ faq:
     a: "In HaremLit, 'monster girl' broadly covers any love interest who isn't fully human. This ranges from near-human species like elves, catgirls, and fox-women (kitsune) to more exotic forms like lamias (snake-women), arachne (spider-women), centaurs, and slime girls. The defining feature is a blend of human and non-human traits, both in appearance and in culture."
   - q: "Is monster girl harem just about appearance, or is there more to it?"
     a: "Far more to it. The best monster girl harem explores how different species think, communicate, love, and build communities. Cultural misunderstandings between human and non-human characters drive comedy and conflict. The romance works because the protagonist learns to understand and appreciate perspectives fundamentally different from his own."
-  - q: "How popular is monster girl harem compared to other subgenres?"
-    a: "Very popular. According to community data from Harem-Lit.com, monster girl titles account for approximately 18% of all LitRPG harem releases — making it one of the genre's largest and most consistently active niches. It has a passionate, dedicated readership that supports long-running series."
+  - q: "Where does monster girl harem sit among other subgenres?"
+    a: "Monster girl harem is a niche within harem fantasy, built around non-human companions and the bonds that grow with them."
 ---
 
 # What Is Monster Girl Harem? Romance With Fantastical Beings
@@ -28,8 +28,6 @@ While standard [HaremLit](/blog/what-is-haremlit/) features human (or human-pass
 A kitsune partner might communicate through fox-fire patterns that the protagonist has to learn to read. A lamia might express affection through coiling — a gesture that's terrifying to humans until you understand it as the snake-woman equivalent of a hug. A catgirl's territorial marking instincts create comedy and tenderness in equal measure.
 
 This is where the subgenre earns its depth. The best monster girl harem doesn't just give a human woman cat ears and call it a day. It builds **entire cultures and biologies** around each species, then explores how a human protagonist navigates those differences with curiosity, respect, and growing affection. The cultural clash is the romance engine — every misunderstanding is an opportunity for understanding, and every understanding deepens the bond.
-
-According to community data from Harem-Lit.com, monster girl titles represent roughly 18% of all LitRPG harem releases — a significant slice that speaks to the dedicated readership this niche commands.
 
 ## Key Tropes and Features
 
@@ -66,8 +64,8 @@ In HaremLit, "monster girl" broadly covers any love interest who isn't fully hum
 **Is monster girl harem just about appearance, or is there more to it?**
 Far more to it. The best monster girl harem explores how different species think, communicate, love, and build communities. Cultural misunderstandings between human and non-human characters drive comedy and conflict. The romance works because the protagonist learns to understand and appreciate perspectives fundamentally different from his own.
 
-**How popular is monster girl harem compared to other subgenres?**
-Very popular. According to community data from Harem-Lit.com, monster girl titles account for approximately 18% of all LitRPG harem releases — making it one of the genre's largest and most consistently active niches. It has a passionate, dedicated readership that supports long-running series.
+**Where does monster girl harem sit among other subgenres?**
+Monster girl harem is a niche within harem fantasy, built around non-human companions and the bonds that grow with them.
 
 ---
 

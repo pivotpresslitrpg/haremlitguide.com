@@ -10,17 +10,17 @@ featured: false
 
 [Harem fantasy](https://harem-lit.com/blog/what-is-harem-fantasy) is a subgenre of fantasy and romance fiction in which a protagonist builds meaningful relationships with multiple companions throughout the story. It is characterized by power progression, vibrant ensemble casts, and richly imagined world-building that puts character dynamics at the center of the adventure.
 
-If you've spent any time on [Harem-Lit.com](https://harem-lit.com), you already know it's the most comprehensive community hub the genre has. Reviews, rankings, reading lists — it's all there. But buried inside the platform is something a little different, and if you haven't clicked into it yet, you're missing out: the **Allure Card Collector**, a full gacha-style card collecting game built around character art from harem fantasy novels.
+If you've spent any time on [Harem-Lit.com](https://harem-lit.com), you already know it as a community hub for the genre, with reviews, rankings, and reading lists. But buried inside the platform is something a little different, and if you haven't clicked into it yet, you're missing out: the **Allure Card Collector**, a full gacha-style card collecting game built around character art from harem fantasy novels.
 
 ## What Is the Allure Card Collector?
 
-The Allure Card Collector is a digital card collecting game exclusive to Harem-Lit.com where players pull illustrated character cards drawn from the harem fantasy genre's most beloved novels. Cards are tiered across a rarity system — from Common through Uncommon, Rare, Epic, and Legendary — with each tier reflecting artwork quality, character prominence, and pull difficulty. According to community data from Harem-Lit.com, Legendary cards have less than a 1% base pull rate, making them genuinely satisfying to land.
+The Allure Card Collector is a digital card collecting game exclusive to Harem-Lit.com where players pull illustrated character cards drawn from harem fantasy novels. Cards are tiered across a rarity system — from Common through Uncommon, Rare, Epic, and Legendary — with each tier reflecting artwork quality, character prominence, and pull difficulty. Legendary cards are meant to be hard to land, which makes pulling one satisfying.
 
-The game runs on a free daily pull system, meaning you can log in every day and spin without spending anything. According to community data from Harem-Lit.com, players who engage with daily pulls accumulate an average of over 30 unique cards within their first month of play. That's a real collection, not a teaser.
+The game runs on a free daily pull system, meaning you can log in every day and spin without spending anything. Daily pulls build a real collection over time.
 
 ## How the Shard System Works
 
-The shard system is what separates Allure from a pure luck-based gacha. Every pull — hit or miss — yields character shards alongside the card itself. Collect enough shards for a specific character, and you can craft that card directly. According to community data from Harem-Lit.com, targeted shard crafting accounts for more than 40% of all Legendary card acquisitions on the platform. If there's a specific character you want, you're not entirely at the mercy of the RNG.
+The shard system is what separates Allure from a pure luck-based gacha. Every pull — hit or miss — yields character shards alongside the card itself. Collect enough shards for a specific character, and you can craft that card directly. If there's a specific character you want, you're not entirely at the mercy of the RNG.
 
 ## Author-Submitted Artwork and What It Means for the Genre
 

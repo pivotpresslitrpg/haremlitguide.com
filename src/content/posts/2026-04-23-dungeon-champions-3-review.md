@@ -10,7 +10,7 @@ featured: true
 
 # Dungeon Champions Book 3 Review: The Harem LitRPG Series That Gets Team-Building Right
 
-[Harem LitRPG](/blog/what-is-litrpg-harem/) is a subgenre that fuses the stat-driven progression systems of game-lit fiction with the multi-partner romance dynamics of harem fantasy. It is characterized by level-up mechanics and character sheets, a male lead building meaningful bonds with multiple women, and escalating stakes that test both combat capability and emotional connection. *Dungeon Champions Book 3* by Adam Lance and Leon West is, based on our analysis of the series so far, one of the stronger ongoing entries in this space — and Book 3 makes a compelling case that the series is hitting its stride.
+[Harem LitRPG](/blog/what-is-litrpg-harem/) is a subgenre that fuses the stat-driven progression systems of game-lit fiction with the multi-partner romance dynamics of harem fantasy. It is characterized by level-up mechanics and character sheets, a male lead building meaningful bonds with multiple women, and escalating stakes that test both combat capability and emotional connection. *Dungeon Champions Book 3* by Adam Lance and Leon West is one of the stronger ongoing entries in this space — and Book 3 makes a compelling case that the series is hitting its stride.
 
 ---
 
@@ -34,13 +34,13 @@ For readers who love [progression fantasy](/blog/what-is-progression-fantasy-har
 
 ## The Characters That Make This Series Worth Following
 
-Three specific characters elevate Book 3 above the genre average:
+Three specific characters elevate Book 3:
 
 1. **Skullie** — Jordan's lich familiar, currently a disembodied skull hanging from a ceiling hook after losing his last body in the mines. He is genuinely funny. The bit where he gets left hanging all night and only half-heartedly complains is the kind of comic relief that lands because it's rooted in character, not just absurdity.
 
 2. **Sadie** — The cursed ratgirl trapped in a cat's body is the emotional center of this book's arc. Her anxious tail-thrashing and possessive clinging to Jordan read as both feline comedy and something more poignant once you understand what she sacrificed to save Nym.
 
-3. **Britnayel (Britney)** — Notably *absent* from Book 3, having gone undercover to Celestia. Her absence is handled with surprising emotional honesty. Jordan misses her. The party notices the gap she leaves. Zuri's plain-spoken analysis — that Britney's departure was about figuring out what she wants, not just quest logistics — is one of the sharpest character moments in the extract. According to reader ratings on Harem-Lit.com, ensemble dynamics with genuine emotional stakes consistently rank among the top factors readers cite for returning to a harem series.
+3. **Britnayel (Britney)** — Notably *absent* from Book 3, having gone undercover to Celestia. Her absence is handled with surprising emotional honesty. Jordan misses her. The party notices the gap she leaves. Zuri's plain-spoken analysis — that Britney's departure was about figuring out what she wants, not just quest logistics — is one of the sharpest character moments in the extract.
 
 ---
 

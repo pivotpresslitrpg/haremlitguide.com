@@ -34,11 +34,11 @@ The Mana Guide, Lucielle, is introduced through her birdcage prison and her incr
 
 ### How Does King of the Fae Islands Compare to Other Harem LitRPG Series?
 
-According to community data from Harem-Lit.com, settlement and resource-management subgenres consistently rate 23% higher in long-term series retention than pure dungeon-crawl formats, suggesting readers who commit to them tend to *stay* committed.
+Settlement and resource-management stories reward a long commitment, and readers who like that loop tend to *stay* committed.
 
 For comparison points: if you're coming from Michael-Scott Earle's empire-building fantasies, or from J.S. Devivre's character-forward progression work, *King of the Fae Islands* sits in a comfortable middle ground. Fans of Blaise Corvin's crunchier LitRPG systems will find the [progression fantasy](/blog/what-is-progression-fantasy-harem) bones solid without being overwhelming — the authors wisely put full character sheets in skippable chapters, a reader-friendly move that more books in this space should adopt. Harmon Cooper fans, who tend to appreciate genre-aware humor alongside genuine heart, should feel at home here too.
 
-Within the Fateforged universe itself, it's worth knowing that each series pairs Adam Lance with a specific co-author. *Isekai Emperor* was Lance with Michael Dalton; *Dungeon Champions* features Lance with Leon West; *King of the Fae Islands* is Lance with Annabelle Hawthorne. Each collaboration has a distinct flavor, and this one leans warmest. According to reader ratings on Harem-Lit.com, the Fateforged universe entries average in the top 15% of the harem LitRPG subgenre for pacing scores — and this opening volume earns that reputation.
+Within the Fateforged universe itself, it's worth knowing that each series pairs Adam Lance with a specific co-author. *Isekai Emperor* was Lance with Michael Dalton; *Dungeon Champions* features Lance with Leon West; *King of the Fae Islands* is Lance with Annabelle Hawthorne. Each collaboration has a distinct flavor, and this one leans warmest. This opening volume is well paced.
 
 ---
 

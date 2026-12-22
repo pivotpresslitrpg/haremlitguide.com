@@ -19,7 +19,7 @@ faq:
 
 **LitRPG harem is a subgenre of fantasy fiction that combines explicit role-playing game mechanics — stat sheets, skill trees, experience points, and leveling systems — with multi-partner romance and adventure.** Characters exist in worlds that operate on quantifiable rules, and readers get to watch both the protagonist's power stats and their romantic relationships grow in tandem.
 
-It's the genre for anyone who's ever thought "I wish this RPG had a romance option" and "I wish this romance had a damage calculator." LitRPG harem scratches both itches simultaneously, and it's become one of the most popular branches of [HaremLit](/blog/what-is-haremlit/) for good reason.
+It's the genre for anyone who's ever thought "I wish this RPG had a romance option" and "I wish this romance had a damage calculator." LitRPG harem scratches both itches simultaneously, and it's a branch of [HaremLit](/blog/what-is-haremlit/) with plenty to offer.
 
 ## What Makes LitRPG Harem Different?
 

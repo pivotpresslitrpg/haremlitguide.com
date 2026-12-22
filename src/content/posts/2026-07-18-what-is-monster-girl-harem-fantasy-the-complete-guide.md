@@ -16,8 +16,6 @@ If you've ever read a harem fantasy and thought, *I wish the cast included a dra
 
 Monster girl harem is exactly what it sounds like — and so much more than the name implies. The "monster" label is almost a misnomer. These characters aren't monsters in the horror sense; they're beings from mythologies, folklore, and original world-building who happen to have scales, wings, tails, fangs, or supernatural abilities. What draws readers in isn't the exotic physiology — it's the emotional texture that comes from loving someone genuinely different. A dragon who has lived a thousand years. A dryad tied to an ancient forest. A ghost navigating the strange warmth of being seen again. These relationships have layers that straight human-human romance sometimes can't reach.
 
-According to community data from [Harem-Lit.com](https://harem-lit.com), monster girl titles account for over 18% of all fantasy harem books tracked in our database — making it the third most popular sub-genre behind [LitRPG harem](/blog/what-is-litrpg-harem/) and [isekai harem](/blog/what-is-isekai-harem/). According to reader ratings on Harem-Lit.com, monster girl series maintain an average community score roughly 0.3 stars higher than the overall genre average, suggesting these books consistently punch above their weight in reader satisfaction.
-
 ## Why Readers Love Monster Girl Stories
 
 The appeal is surprisingly deep for a sub-genre that can look like pure escapist fun from the outside (and it absolutely *is* fun — that's part of the point). A few things drive the enduring popularity:
@@ -30,11 +28,11 @@ The appeal is surprisingly deep for a sub-genre that can look like pure escapist
 
 ## Best Monster Girl Harem Books for New Readers
 
-These are our top gateway recommendations, ranked by community rating on Harem-Lit.com and balanced to give you a real feel for what the sub-genre offers:
+These are our top gateway recommendations, balanced to give you a real feel for what the sub-genre offers:
 
-1. **Summoned by Monster Girls series by M. Tress** — *Tumbled Troubles* (Book 4) holds a perfect 5.0★ in our database, and the series earns every bit of it. Tress writes monster girl romance with genuine warmth and humor. An easy first pick for anyone new to the sub-genre.
+1. **Summoned by Monster Girls series by M. Tress** — The series reaches at least four books with *Tumbled Troubles*. Tress writes monster girl romance with genuine warmth and humor. An easy first pick for anyone new to the sub-genre.
 
-2. **Phasmata by William D. Arand** — A 5.0★ standout. Arand is one of the most prolific and respected names in the broader harem fantasy space, and *Phasmata* leans fully into the supernatural companion angle. If you want your monster girls to feel *mythic*, start here.
+2. **Phasmata by William D. Arand** — A standout. Arand is a prolific and respected name in the broader harem fantasy space, and *Phasmata* leans fully into the supernatural companion angle. If you want your monster girls to feel *mythic*, start here.
 
 3. **Monster Girl Doctor by Yoshino Origuchi** — A beloved light novel import that helped introduce Western readers to the gentler, more slice-of-life end of the monster girl spectrum. Think medical drama meets interspecies romance. Charming and genuinely funny.
 
@@ -44,12 +42,14 @@ These are our top gateway recommendations, ranked by community rating on Harem-L
 
 6. **King of the Fae Islands by Adam Lance and Annabelle Hawthorne** — Fae aren't always labeled "monster girls," but in practice the fae companions in this Fateforged series hit every note readers come to the sub-genre for: ancient, powerful, otherworldly, and emotionally compelling.
 
-7. **Damsels of Jormia by Marcus Sloss** — A 5.0★ isekai entry where the non-human cast is front and center from page one. Sloss builds his world around the species diversity, and it shows.
+7. **Damsels of Jormia by Marcus Sloss** — An isekai entry where the non-human cast is front and center from page one. Sloss builds his world around the species diversity, and it shows.
 
 ## Where to Find More Monster Girl Recommendations
 
-This is one of the most active corners of the genre, with new series launching constantly. For deeper lists — including completed series, highest-rated standalone entries, and community-curated picks — check out the [best harem fantasy books](/lists/best-harem-fantasy-books/) list and the [best completed harem series](/lists/best-completed-harem-series/) roundup. Both are updated regularly with reader ratings from Harem-Lit.com.
+There is plenty more to explore in this corner of the genre. For deeper lists — including completed series, standalone entries, and community-curated picks — check out the [best harem fantasy books](/lists/best-harem-fantasy-books/) list and the [best completed harem series](/lists/best-completed-harem-series/) roundup. Both are updated regularly.
 
 If you're new to harem fantasy altogether, our overview at [What Is HaremLit?](/blog/what-is-haremlit/) is the best place to orient yourself before diving into any specific sub-genre.
 
 Monster girl harem is, at its best, fantasy romance that dares to imagine love as genuinely strange, wondrous, and bigger than the human — and that's a pretty great thing to read.
+
+You can look up these books and more on [Harem-Lit.com](https://harem-lit.com).

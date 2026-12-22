@@ -16,8 +16,6 @@ If you've been looking for your next deep-dive series home — the kind where fi
 
 The Fateforged Shared Universe is a connected harem fantasy setting featuring multiple authors each co-writing individual series alongside Adam Lance — the pen name of Aaron Renfroe, founder of [Harem-Lit.com](https://harem-lit.com). Each series is a distinct co-authored collaboration: Adam Lance brings the connective tissue of the shared world, while each co-author brings their own creative voice, specialty, and storytelling instincts to their corner of the universe.
 
-According to community data from Harem-Lit.com, the Fateforged universe is among the most-discussed multi-author series in the harem fantasy community, with reader engagement across interconnected threads consistently outpacing single-author series of comparable length.
-
 ## How the Co-Author Model Works Across Each Series
 
 The genius of the Fateforged approach is that it isn't a single author trying to write everything — it's a structured creative partnership, series by series. Here's how the lineup breaks down:
@@ -28,15 +26,13 @@ The genius of the Fateforged approach is that it isn't a single author trying to
 4. **Isle of the Amazonian Elves** (Adam Lance & Leon West) — Stranded on an island with amazon elves. West's action-forward instincts (visible in his *Idle Village Hero* series) make this one propulsive and fun.
 5. **Dungeon Champions** (Adam Lance & Leon West) — [Harem LitRPG](/blog/what-is-litrpg-harem/) dungeon-diving with a companion harem. If you want progression mechanics layered over relationship dynamics, this is the series to reach for first.
 
-Based on our analysis of titles tracked across Harem-Lit.com, co-authored harem series with a consistent shared-world anchor — like Adam Lance's role here — show approximately 30% higher reader completion rates than loosely branded multi-author projects without that structural backbone.
+A consistent shared-world anchor, like Adam Lance's role here, gives co-authored harem series a structural backbone that loosely branded multi-author projects lack.
 
 ## What Makes a Shared Universe Work in Harem Fantasy?
 
 Most shared universes in [progression fantasy](/blog/what-is-progression-fantasy-harem) and [LitRPG](/blog/what-is-litrpg-harem) are loosely thematic — same publisher, similar vibes. The Fateforged universe is architecturally connected. Characters cross over. Lore established in one series pays off in another. The timeline is designed so that events in *Isekai Emperor* exist in the same world-space as events in *Dungeon Champions*.
 
 For harem fantasy readers specifically, this creates something rare and genuinely exciting: a reason to care about the broader canvas. You're not just following one protagonist's harem journey — you're building a mental map of an entire world, and every series you read adds another layer of understanding.
-
-According to reader ratings on Harem-Lit.com, all three currently rated Fateforged titles — including Michael Dalton's *Shifter Girls Forever* and *Shifter Girls: Overdrive*, plus Leon West's *Idle Village Hero 3* — carry a perfect 5.0★ rating, which puts the Fateforged imprint well above the genre average for author consistency. That's not marketing copy; that's readers voting with their stars.
 
 ## Who Should Read the Fateforged Universe?
 

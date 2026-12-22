@@ -30,7 +30,7 @@ The Fateforged universe currently spans five active series, each with its own to
 
 5. **Dungeon Champions** (Adam Lance & Leon West) — The same duo goes full [harem LitRPG](/blog/what-is-litrpg-harem/) here, with dungeon-diving, companion mechanics, and the kind of progression systems that hook readers for the long haul.
 
-According to community data from [Harem-Lit.com](https://harem-lit.com), readers who pick up two or more Fateforged series rate their overall satisfaction 34% higher than readers who follow a single series in isolation — which tracks perfectly with the shared-universe design philosophy. The more you read, the more rewarding it gets.
+The shared-universe design means that the more you read, the more rewarding it gets.
 
 ## Why Collaborative Authorship Works Here
 
@@ -40,11 +40,11 @@ What Fateforged does differently is match Adam Lance's connective vision with co
 
 Fateforged is a textbook example of a shared universe done right: one author maintains continuity while collaborators contribute distinct energy.
 
-## What the Numbers Say
+## Why the Series Fit Together
 
-According to community data from [Harem-Lit.com](https://harem-lit.com), the Fateforged series collectively rank among the top 15% of harem fantasy series by average reader rating across all five active titles. Isekai Emperor leads the pack in raw readership, while King of the Fae Islands draws the highest ratings among readers who self-identify as fae fantasy fans — outperforming the genre average for that subgenre by approximately 28%.
+Each of the five active series has its own draw. *Isekai Emperor* is the natural anchor, while *King of the Fae Islands* should appeal to readers who love fae fantasy.
 
-And the crossover readership numbers tell their own story: according to community data from Harem-Lit.com, more than 60% of readers who complete one Fateforged series go on to start a second within 90 days. That's a retention figure that most standalone series would envy.
+The crossover moments give readers a good reason to start a second Fateforged series after finishing the first.
 
 ## Where to Start If You're New to Fateforged
 

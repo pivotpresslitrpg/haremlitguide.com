@@ -18,9 +18,7 @@ LitRPG harem fiction sits at the intersection of two of the most energetic commu
 
 What separates good LitRPG harem from a shallow power trip is the same thing that separates good harem fantasy from cheap wish fulfillment — characterization, stakes, and a progression arc that feels *earned*. The best entries in the sub-genre use the RPG scaffolding to give relationships weight. When a character levels up her bond with the hero, it mirrors the emotional arc in a way that just works. Readers who track stats also track feelings. That's not a coincidence.
 
-## Why Is LitRPG Harem So Popular?
-
-LitRPG harem is one of the fastest-growing segments of the harem fantasy market. According to community data from Harem-Lit.com, LitRPG-tagged titles account for more than 30% of all active series tracked in our database — up significantly from roughly 15% five years ago. According to reader ratings on Harem-Lit.com, completed LitRPG harem series average 4.3 stars, which runs approximately 12% higher than the overall harem fantasy genre average.
+## What Makes LitRPG Harem Appealing?
 
 The appeal is layered. Readers who grew up with RPGs — video games, tabletop, all of it — feel immediately at home in worlds where numbers mean something. The progression is *visible*. You can see the hero getting stronger. That satisfying loop of grind, reward, and escalation maps perfectly onto the emotional loop of harem romance: meet someone, earn their trust, watch something real develop.
 
@@ -34,15 +32,15 @@ It's also one of the most beginner-friendly corners of harem fantasy. The RPG st
 
 ## Best LitRPG Harem Books for New Readers
 
-Here are eight gateway recommendations — ranked by community rating on Harem-Lit.com — to get you started. You can also browse our full [best harem fantasy books list](/lists/best-harem-fantasy-books) for deeper cuts.
+Here are eight gateway recommendations to get you started. You can also browse our full [best harem fantasy books list](/lists/best-harem-fantasy-books) for deeper cuts.
 
 1. **Eternal Dungeon Omnibus (Books 1–5) by Keith Strong** — A dungeon-diving power fantasy with a harem that grows as naturally as the hero's abilities. The omnibus format makes this a fantastic binge entry point.
 
-2. **Stone World by Logan Jacobs** — One of the most consistently beloved LitRPG harem series in the community. Jacobs writes companions with real personality, and the world-building earns the RPG mechanics rather than just decorating with them.
+2. **Stone World by Logan Jacobs** — A beloved LitRPG harem series. Jacobs writes companions with real personality, and the world-building earns the RPG mechanics rather than just decorating with them.
 
 3. **After the End by Dante King** — A post-apocalyptic LitRPG harem that hits all the genre highs. Dante King is one of the most prolific voices in the space, and this series shows him at his most focused.
 
-4. **The Fractured World by David Aries** — Deeper lore and more complex stat systems than most, without losing the warmth and momentum that make harem fiction fun. Book 5 in the series holds a 5-star community rating, which tells you everything about reader retention.
+4. **The Fractured World by David Aries** — Deeper lore and more complex stat systems than most, without losing the warmth and momentum that make harem fiction fun. The series has at least five books, so there is plenty to read once you're hooked.
 
 5. **Shifter Mage by Marc Robert** — An apocalypse LitRPG harem with shapeshifting mechanics layered into both the power system and the relationships. Smart, fast-paced, and genuinely funny in places.
 
@@ -54,6 +52,6 @@ Here are eight gateway recommendations — ranked by community rating on Harem-L
 
 ## Where to Explore More
 
-The LitRPG harem shelf is deep and getting deeper every month. According to community data from Harem-Lit.com, new LitRPG harem titles are being added to reader lists at a rate of over 40 per month across all platforms. Check out [new releases](/new-releases) to stay current as the sub-genre keeps expanding.
+The LitRPG harem shelf is deep and getting deeper every month. Check out [new releases](/new-releases) to stay current as the sub-genre keeps expanding.
 
 The community here at [Harem-Lit.com](https://harem-lit.com) has done the hard work of rating and cataloguing the best of what's out there. All you have to do is pick a series and start reading. Trust us — the grind is very much worth it.

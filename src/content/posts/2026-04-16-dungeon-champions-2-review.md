@@ -26,7 +26,7 @@ The protagonist, **Jordan Cash**, is a *Battle Scholar* — a Legendary-class ad
 
 ## Why the LitRPG System Actually Works Here
 
-The stat and skill architecture in *Dungeon Champions Book 2* is notably well-constructed. According to our analysis of LitRPG harem titles tracked at [Harem-Lit.com](https://harem-lit.com), fewer than 20% of series in this space maintain consistent mechanical logic across both individual character sheets and team-level interactions. Lance and West do.
+The stat and skill architecture in *Dungeon Champions Book 2* is notably well-constructed. Keeping mechanical logic consistent across both individual character sheets and team-level interactions is hard. Lance and West manage it.
 
 Each companion has a genuinely distinct class identity: **Merielle** (Ballistic Knight) is your mobile frontline bruiser with a growing combat rhythm; **Nym** (Scouring Tyrant) is a catgirl battle mage whose spell list — including the delightfully weird *Watery Death* and *Summon Broom* — reflects a cleaning/transformation theme that's equal parts funny and tactically interesting; **Britney** (Thorned Angel) runs a retributive damage-and-healing hybrid that rewards smart positioning; and **Zuri** (Surprise, I'm a Chef!) turns cooking into a full combat-support class in a way that shouldn't work but absolutely does.
 
@@ -36,7 +36,7 @@ That's four distinct mechanical identities, each with its own XP criteria, progr
 
 ## Three Things Worth Knowing
 
-1. According to community data from Harem-Lit.com, LitRPG harem series with ensemble casts of 4+ named companions show approximately 35% higher reader retention than single-companion titles — *Dungeon Champions* leans fully into that dynamic.
+1. An ensemble cast of named companions gives readers more reasons to stay, and *Dungeon Champions* leans fully into that dynamic.
 2. The Battle Scholar class archetype — mentor-as-protagonist — makes Jordan's setup a genuine point of differentiation.
 3. The Fateforged universe currently spans five active series across four co-author pairings, making it one of the more systematically constructed shared worlds in the independent harem fantasy space.
 
@@ -56,7 +56,7 @@ The political layer is smartly handled too. The Prelude chapter introduces Queen
 
 For readers who've enjoyed the team-management angle in titles like Harmon Cooper's *Fantasy Online* series or the ensemble combat dynamics in works by Michael-Scott Earle and J.S. Devivre, *Dungeon Champions* scratches a similar itch with its own mechanical flavor. Fans of JC Kang's worldbuilding depth or Blaise Corvin's progression-focused LitRPG will find the stat architecture here unusually rigorous by harem fantasy standards.
 
-You can find more picks like this across the [best harem fantasy books](/lists/best-harem-fantasy-books) list or browse [new releases](/new-releases) at Harem-Lit.com.
+You can find more picks like this across the [best harem fantasy books](/lists/best-harem-fantasy-books) list or browse [new releases](/new-releases) at [Harem-Lit.com](https://harem-lit.com).
 
 ---
 

@@ -24,7 +24,7 @@ This is a terrific cold open. Thomas isn't a chosen one who trained for destiny 
 
 Emily herself is an immediate standout character. She's perky, magically competent, and completely unbothered by Thomas's skepticism. She fixes his apartment in twenty minutes using what she cheerfully describes as Chaos magic, builds a glass sculpture from his empty beer bottles, and produces a legally binding supernatural contract from somewhere in her extremely tight shorts. She never breaks character. She never loses enthusiasm. She is, frankly, delightful — and the authors are smart enough to let her carry the comedy without undercutting her actual usefulness to the plot.
 
-According to community ratings on [Harem-Lit.com](https://harem-lit.com), isekai entry titles featuring a strong female lead in the early chapters score approximately 22% higher on initial reader engagement than those that delay the first harem introduction past chapter five. Emily shows up on page one.
+Introducing the first harem member early is a smart move for an isekai opener. Emily shows up on page one.
 
 ---
 
@@ -36,7 +36,7 @@ The core premise — a kingdom suffering population decline, a half-goblin princ
 
 The GameLit elements — character sheets, city-building metrics, population management — are described in the front matter as deliberately light-touch. This is the right call. The game layer adds texture and structure without turning the romance into a spreadsheet.
 
-According to community data from Harem-Lit.com, empire-building harem series with integrated [progression fantasy](/blog/what-is-progression-fantasy-harem) elements average 18% longer series runs than those without — readers stay for the compounding stakes.
+Empire-building harem series with integrated [progression fantasy](/blog/what-is-progression-fantasy-harem) elements have room to run long, because the stakes compound.
 
 ---
 

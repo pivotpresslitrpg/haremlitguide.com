@@ -30,7 +30,7 @@ The best harem leads earn their position. Gabriel does. What the opening extract
 
 > *"I'm not a walking life support system for my dick."*
 
-That line lands because it's consistent with everything we've seen of him. Gabriel genuinely loves Gemma and Raquel. He cares what Serafina thinks of him. The harem in this series is built relationship by relationship, not handed to him because he's the protagonist. According to reader ratings tracked on Harem-Lit.com, character-driven harem leads score approximately 23% higher in long-term series retention than power-fantasy-only leads — and Gabriel is a textbook example of why.
+That line lands because it's consistent with everything we've seen of him. Gabriel genuinely loves Gemma and Raquel. He cares what Serafina thinks of him. The harem in this series is built relationship by relationship, not handed to him because he's the protagonist. Character-driven harem leads tend to hold up better over a long series than power-fantasy-only leads, and Gabriel is a textbook example of why.
 
 The spanking misfire that closes the first chapter is a perfect comic beat: a man trying to set a firm boundary and accidentally discovering that Ravenna has very specific tastes. It's funny, it's humanizing, and it immediately reframes the Ravenna dynamic from "conquest" to "negotiation between two strong personalities." That's genuinely good romance writing.
 
@@ -42,7 +42,7 @@ City-building [progression fantasy](/blog/what-is-progression-fantasy-harem) hyb
 
 Gabriel's **King of the Fae Islands class** is a twin-class Legendary build centered on crafting, siege engineering, and arcane augmentation — not pure combat. His highest stats are Endurance (66) and Strength (63), but his Glyph of the Craftsman and the Legendary Warlock King Glyph define his real identity: he's a builder who can fight, not a fighter who occasionally builds. The distinction matters enormously for how quests are structured and how the settlement mechanics feel.
 
-Lance and Hawthorne make the smart choice — flagged explicitly in the Authors' Note — of keeping mechanical Milestones in skippable chapters. If you want the full character sheet breakdown, it's there. If you want to skip straight to the next wet tunnel and the maccari sorceress navigating it with aggressive hip swaggering, that's equally valid. According to community data from Harem-Lit.com, readers who cite "good LitRPG balance" as a reason for finishing a series are 31% more likely to leave a five-star review. This series earns that balance.
+Lance and Hawthorne make the smart choice — flagged explicitly in the Authors' Note — of keeping mechanical Milestones in skippable chapters. If you want the full character sheet breakdown, it's there. If you want to skip straight to the next wet tunnel and the maccari sorceress navigating it with aggressive hip swaggering, that's equally valid. This series gets that balance right.
 
 The **Tablet and its guide sprite Lucielle** deserve special mention. Lucielle functions as a floating magical interface — helpful, slightly cheeky, and deeply committed to presenting information in Helvetica. She's one of those side characters who could easily be irritating but instead adds genuine warmth to scenes that might otherwise be pure exposition.
 
@@ -60,7 +60,7 @@ For SEO context: readers who enjoy **JC Kang's Dragon Songs Saga**, **Blaise Cor
 
 ## Top 3 Reasons to Read King of the Fae Islands Book 2
 
-*Ranked by factors community reviewers cite most frequently on Harem-Lit.com:*
+*Our top picks:*
 
 1. **Gabriel is a harem lead worth rooting for.** He's emotionally coherent, morally grounded, and his relationships feel earned rather than assigned.
 2. **The city-building LitRPG loop is genuinely fun.** Crafting schematics, settlement ranking, and siege engineering give the progression system texture beyond stat inflation.

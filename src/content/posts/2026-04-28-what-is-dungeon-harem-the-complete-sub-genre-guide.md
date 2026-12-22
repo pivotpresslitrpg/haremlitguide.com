@@ -16,7 +16,7 @@ If you've ever wanted the satisfaction of a base-builder, the thrill of a dungeo
 
 Dungeon harem stands apart because *the dungeon itself is the anchor*. In standard harem LitRPG, the hero might grind levels anywhere — a city, a war front, an academy. In dungeon harem, either the protagonist *is* the dungeon (the dungeon core variant), or the dungeon is his permanent home territory, the place he returns to, expands, and populates with companions who owe their safety and power to him. That territorial dimension creates a distinct emotional texture: it's not just adventure, it's *world-building at human scale*, which resonates deeply with readers who love the lair-lord or castle-builder fantasy.
 
-According to community data from Harem-Lit.com, dungeon-themed harem titles average roughly 15% higher completion rates than comparable harem LitRPG series without a fixed home base — suggesting readers find it easier to stay invested when there's a persistent "home" to return to across volumes.
+A persistent "home" to return to across volumes can make it easier to stay invested.
 
 ## Who Is Dungeon Harem For?
 
@@ -30,9 +30,9 @@ If you bounced off harem fantasy that felt too episodic or wandering, dungeon ha
 
 ## The Best Dungeon Harem Books for New Readers
 
-Ranked by community rating and gateway accessibility on Harem-Lit.com, these are the titles we recommend starting with. You can find a fuller selection on our [best harem fantasy books list](/lists/best-harem-fantasy-books).
+These are the titles we recommend starting with. You can find a fuller selection on our [best harem fantasy books list](/lists/best-harem-fantasy-books).
 
-1. **Eternal Dungeon Omnibus (Books 1–5) by Keith Strong** — The omnibus format makes this an exceptional entry point. Strong leans hard into the dungeon core concept while keeping the romance warm and character-driven rather than mechanical. According to reader ratings on Harem-Lit.com, this omnibus carries a 5.0★ community score, making it one of the highest-rated dungeon harem titles in the database. If you read nothing else on this list first, read this.
+1. **Eternal Dungeon Omnibus (Books 1–5) by Keith Strong** — The omnibus format makes this an exceptional entry point. Strong leans hard into the dungeon core concept while keeping the romance warm and character-driven rather than mechanical. If you read nothing else on this list first, read this.
 
 2. **Dungeon Champions by Adam Lance and Leon West** — Part of the broader Fateforged universe, *Dungeon Champions* pairs Adam Lance's signature isekai energy with Leon West's combat-focused world-building. The result is a dungeon-diving series with genuine tactical texture and companions who feel earned rather than arbitrary. A strong pick if you want your dungeon harem with a side of strategic depth.
 
@@ -44,10 +44,10 @@ Ranked by community rating and gateway accessibility on Harem-Lit.com, these are
 
 6. **Harmon Cooper's Fantasy Online series** — Cooper writes with a looseness and humor that makes his dungeon sequences feel alive rather than mechanical. The series isn't pure dungeon harem but the dungeon-diving loop is central, and the harem elements are some of the warmest Cooper has written across his catalog.
 
-7. **Stone World by Logan Jacobs** — A prehistoric survival twist on the dungeon/territory-building formula. Jacobs strips the genre back to raw fundamentals — protect your people, expand your territory, grow your bonds — and the result is one of the most propulsive reads in the sub-genre, carrying a 5.0★ rating from community readers.
+7. **Stone World by Logan Jacobs** — A prehistoric survival twist on the dungeon/territory-building formula. Jacobs strips the genre back to raw fundamentals — protect your people, expand your territory, grow your bonds — and the result is one of the most propulsive reads in the sub-genre.
 
-## Why Dungeon Harem Keeps Growing
+## Why Dungeon Harem Works
 
-According to community data from Harem-Lit.com, dungeon-tagged harem titles have seen a 40%+ increase in new releases over the past three years, outpacing most other harem sub-genre growth categories. The formula works because it solves a core reader desire: give me a powerful protagonist with a home worth fighting for and companions worth protecting. The dungeon is just the most elegant structural expression of that idea the genre has yet invented.
+The formula works because it solves a core reader desire: give me a powerful protagonist with a home worth fighting for and companions worth protecting. The dungeon is just the most elegant structural expression of that idea the genre has yet invented.
 
 Whether you start with Keith Strong's omnibus, dive into Dungeon Champions, or go back to Blaise Corvin's foundational work, you're stepping into one of the most satisfying corners of the [harem fantasy shelf](/lists/best-harem-fantasy-books). Welcome to the dungeon. The torches are already lit.

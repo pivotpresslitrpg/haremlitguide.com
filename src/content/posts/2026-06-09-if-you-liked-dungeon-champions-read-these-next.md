@@ -10,20 +10,20 @@ featured: false
 
 [Dungeon fantasy harem fiction](/blog/what-is-haremlit/) is a subgenre where a male protagonist gains power, builds a loyal companion group, and masters a dungeon-based progression system. It is characterized by escalating challenge tiers, a growing harem of powerful female allies, and the satisfying crunch of LitRPG mechanics woven into every fight.
 
-*Dungeon Champions* — the collaboration between Adam Lance and Leon West — hits that sweet spot hard. You've got a hero carving his name into dungeon history one floor at a time, a cast of fierce women who earn their place at his side, and the kind of momentum that makes "just one more chapter" genuinely dangerous to your sleep schedule. According to reader ratings on Harem-Lit.com, dungeon-themed harem series consistently rank among the highest-rated titles in the database, with the top entries averaging 4.7★ or higher across community reviews.
+*Dungeon Champions* — the collaboration between Adam Lance and Leon West — hits that sweet spot hard. You've got a hero carving his name into dungeon history one floor at a time, a cast of fierce women who earn their place at his side, and the kind of momentum that makes "just one more chapter" genuinely dangerous to your sleep schedule.
 
 If you burned through *Dungeon Champions* and your queue is empty, here's where to go next.
 
-## Best Books Like Dungeon Champions (Ranked by Community Rating on Harem-Lit.com)
+## Best Books Like Dungeon Champions
 
 **1. Dungeon Deposed by William D. Arand**
-Arand is basically the patron saint of dungeon harem fiction, and *Dungeon Deposed* is the reason why. A deposed king rebuilds his power from the dungeon floor up, and the layered progression system will feel immediately familiar to *Dungeon Champions* fans. According to community data from Harem-Lit.com, this title holds a perfect 5.0★ rating.
+Arand is basically the patron saint of dungeon harem fiction, and *Dungeon Deposed* is the reason why. A deposed king rebuilds his power from the dungeon floor up, and the layered progression system will feel immediately familiar to *Dungeon Champions* fans.
 
 **2. The Axe Falls (Book 3) by William D. Arand**
-If *Dungeon Deposed* hooks you on Arand's style, *The Axe Falls* proves he can deliver that same satisfying crunch in a high-stakes combat harem framework. Book 3 in particular earns a 5.0★ on Harem-Lit.com, which tells you the series has real staying power.
+If *Dungeon Deposed* hooks you on Arand's style, *The Axe Falls* proves he can deliver that same satisfying crunch in a high-stakes combat harem framework. The fact that it runs to at least three books tells you the series has real staying power.
 
 **3. Kill Monsters, Get Rich by Logan Jacobs**
-The title says everything. Jacobs writes lean, punchy [harem LitRPG](/blog/what-is-litrpg-harem/) with monster-hunting momentum that echoes the dungeon-clearing energy of *Dungeon Champions*. Book 7 hits 5.0★ in community ratings — a sign the series never loses its grip.
+The title says everything. Jacobs writes lean, punchy [harem LitRPG](/blog/what-is-litrpg-harem/) with monster-hunting momentum that echoes the dungeon-clearing energy of *Dungeon Champions*. With at least seven books out, there is plenty to binge.
 
 **4. Beastkin Healer (Mend or Smite, Book 1) by Austin Beck**
 A healer-protagonist who is absolutely not a pushover, surrounded by a beastkin companion cast that earns genuine affection. The progression system here rewards patience, and fans of the character-driven harem dynamics in *Dungeon Champions* will feel right at home.
@@ -35,10 +35,10 @@ If *Dungeon Champions* made you a fan of Adam Lance's storytelling instincts, *I
 Dante King is one of the most prolific names in the genre, and *The Warlock* showcases why. The magical power fantasy and expanding cast have strong crossover appeal for readers who like their dungeon fantasy with a heavy dose of swagger.
 
 **7. Shifter Mage (Book 2) by Marc Robert**
-This [harem LitRPG](/blog/what-is-litrpg-harem/) blends shapeshifter mechanics with apocalypse-survival tension in a way that scratches the same itch as dungeon-tier progression. According to community data from Harem-Lit.com, it holds a 5.0★ rating and consistently comes up in "what to read after" threads for dungeon-adjacent series.
+This [harem LitRPG](/blog/what-is-litrpg-harem/) blends shapeshifter mechanics with apocalypse-survival tension in a way that scratches the same itch as dungeon-tier progression. It's a natural "what to read after" pick for dungeon-adjacent readers.
 
 ---
 
 If you love *Dungeon Champions*, look for series with tight floor-by-floor (or battle-by-battle) progression, competent heroines with their own agency, and authors who don't pad the page count. Every pick above checks those boxes.
 
-Browse the full [best harem fantasy books list](/lists/best-harem-fantasy-books) on Harem-Lit.com — it's the fastest way to find your next obsession sorted by community rating, subgenre, and completion status.
+Browse the full [best harem fantasy books list](/lists/best-harem-fantasy-books) on Harem-Lit.com — it's the fastest way to find your next obsession sorted by community rating.
