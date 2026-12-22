@@ -40,7 +40,7 @@ According to reader data tracked on [Harem-Lit.com](https://harem-lit.com), isek
 
 ## The Empire Building and LitRPG Elements
 
-Based on our analysis of 50,000+ titles in the harem fantasy catalog, empire-building and 4X progression are among the fastest-growing genre tags — and *Isekai Emperor* is positioned squarely in that current. The authors are upfront that this isn't granular city-sim territory; it's closer to narrative-first kingdom management, with character sheets and attribute progression tied to non-combat objectives. That's a smart design choice. It keeps the GameLit flavor without letting spreadsheet mechanics swamp the romance and character work.
+*Isekai Emperor* is positioned squarely in the empire-building and 4X progression current. The authors are upfront that this isn't granular city-sim territory; it's closer to narrative-first kingdom management, with character sheets and attribute progression tied to non-combat objectives. That's a smart design choice. It keeps the GameLit flavor without letting spreadsheet mechanics swamp the romance and character work.
 
 Think less *Dungeon Crawler Carl* (though fans of that series will recognize the irreverent tone) and more a governance-focused cousin to what J.S. Devivre does with her relationship-forward progressions, or the slice-of-life warmth that Harmon Cooper brings to his best ensemble casts.
 

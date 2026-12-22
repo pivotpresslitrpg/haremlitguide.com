@@ -8,7 +8,7 @@ tags: ["new releases", "harem fantasy", "LitRPG", "kingdom building", "academy f
 featured: false
 ---
 
-[Harem fantasy](https://harem-lit.com) is a subgenre of men's adventure fiction in which a male protagonist builds romantic and often magical bonds with multiple female companions. It is characterized by power progression, found-family dynamics, and deeply wish-fulfillment-driven storytelling. Based on our analysis of 50,000+ titles tracked across the community, the genre is releasing faster than ever — and this month's batch has some genuinely interesting new directions worth flagging.
+[Harem fantasy](https://harem-lit.com) is a subgenre of men's adventure fiction in which a male protagonist builds romantic and often magical bonds with multiple female companions. It is characterized by power progression, found-family dynamics, and deeply wish-fulfillment-driven storytelling. This month's batch has some genuinely interesting new directions worth flagging.
 
 ## What Are the Best New Harem Fantasy Releases Right Now?
 

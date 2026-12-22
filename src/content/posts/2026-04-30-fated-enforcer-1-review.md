@@ -37,7 +37,7 @@ The dungeon recruitment sequence is doing a lot of heavy lifting, and it handles
 
 That last beat — Matthew explicitly saying "this isn't an isekai story" — is a neat piece of genre self-awareness that fans of [progression fantasy](/blog/what-is-progression-fantasy-harem) will appreciate. Lance knows his readership. He's not trying to be coy about the genre DNA; he's just playing it with more wit and grounding than average.
 
-Based on our analysis of 50,000+ titles reviewed and tracked at Harem-Lit.com, series that establish a protagonist's non-combat skill set in the first chapter — alongside combat ability — receive approximately 23% higher long-term series completion rates from readers. Alex being a *lawyer* who thinks about what people want isn't flavor text. It's setup for the social and romantic dynamics to come.
+Alex being a *lawyer* who thinks about what people want isn't flavor text. It's setup for the social and romantic dynamics to come.
 
 ---
 

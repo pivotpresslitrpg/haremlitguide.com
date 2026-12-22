@@ -8,7 +8,7 @@ tags: ["harem-lit.com", "allure card collector", "gacha", "platform features", "
 featured: false
 ---
 
-[Harem fantasy]((/blog/what-is-haremlit/)) is a genre built around the magnetic pull of compelling characters — protagonists surrounded by memorable, distinct, and fully realized companions whose relationships drive the story forward. It is characterized by power-fantasy progression, romantic tension across an ensemble cast, and world-building that makes those relationships feel earned. So when [Harem-Lit.com](https://harem-lit.com) built a card-collecting feature around exactly those characters, it made a particular kind of sense. This isn't a gimmick bolted onto a book database. It feels like something the genre was quietly waiting for.
+[Harem fantasy](/blog/what-is-haremlit/) is a genre built around the magnetic pull of compelling characters — protagonists surrounded by memorable, distinct, and fully realized companions whose relationships drive the story forward. It is characterized by power-fantasy progression, romantic tension across an ensemble cast, and world-building that makes those relationships feel earned. So when [Harem-Lit.com](https://harem-lit.com) built a card-collecting feature around exactly those characters, it made a particular kind of sense. This isn't a gimmick bolted onto a book database. It feels like something the genre was quietly waiting for.
 
 ## What Is the Allure Card Collector?
 
@@ -34,6 +34,6 @@ For readers who want more than collecting, the NPC card battle system adds a lig
 
 ## Why This Feature Works for This Genre
 
-Based on our analysis of 50,000+ titles tracked across the site, harem fantasy readers engage with character relationships at an unusually deep level — these aren't background figures, they're the reason people reread series. A card collector built around those characters, with artist-verified artwork and a progression system that rewards genuine fandom, is a natural extension of how this readership already thinks about the books they love.
+In harem fantasy, characters aren't background figures — they're the reason people reread series. A card collector built around those characters, with artist-verified artwork and a progression system that rewards genuine fandom, is a natural extension of how this readership already thinks about the books they love.
 
 If you haven't explored the platform beyond its book listings, the Allure Card Collector is a good reason to look closer. Check the [new releases section](/new-releases/) for series adding cards to the pool, and browse the [full lists](/lists/) for series worth collecting alongside reading.

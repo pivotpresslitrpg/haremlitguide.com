@@ -36,9 +36,7 @@ Every series in the Fateforged universe brings something distinct to the table. 
 
 ## Why Harem Fantasy Fans Are Obsessed With Shared Universes
 
-The appeal here isn't just "more content." According to our analysis of reader discussion threads across 50,000+ titles in the harem fantasy space, readers who invest in a shared universe show significantly higher long-term engagement — roughly 40% more likely to complete a series and leave reviews — than readers of standalone series.
-
-The reason is simple: crossover moments hit differently. When a character you loved in *Isekai Emperor* shows up in *Dungeon Champions*, you feel like an insider. The Fateforged universe is engineered for exactly that feeling.
+The appeal here isn't just "more content." Crossover moments hit differently. When a character you loved in *Isekai Emperor* shows up in *Dungeon Champions*, you feel like an insider. The Fateforged universe is engineered for exactly that feeling.
 
 Authors like JC Kang, Blaise Corvin, and J.S. Devivre have built devoted followings through deep single-series world-building. What Adam Lance and his collaborators are doing across Fateforged is something more structurally ambitious — a genuine shared canon with continuity stakes. That's a harder thing to pull off, and the fact that it works is worth celebrating.
 

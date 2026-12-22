@@ -18,7 +18,7 @@ Isekai romance sits at the intersection of two of the most powerful engines in g
 
 According to community data from Harem-Lit.com, isekai-tagged titles account for more than 30% of the highest-rated harem fantasy series in our database. That's a staggering share for a single sub-genre. Reader reviews consistently flag two reasons: the inherent dramatic tension of a hero who doesn't belong — and must *earn* his place — and the freedom a secondary world gives authors to build romance without the constraints of the mundane. When your protagonist arrives in a world of dragon riders, dungeon crawlers, or warring kingdoms, the stakes for every relationship feel genuinely epic.
 
-Based on our analysis of 50,000+ titles tracked at Harem-Lit.com, isekai romance series also show roughly 18% higher series completion rates among readers than contemporary harem settings. Once readers buy into a world, they want to stay in it.
+Once readers buy into a world, they want to stay in it.
 
 ## What Makes Isekai Harem Different From Other Harem Fantasy
 

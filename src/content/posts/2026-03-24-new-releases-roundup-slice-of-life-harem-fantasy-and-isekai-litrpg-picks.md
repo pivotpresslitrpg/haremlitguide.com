@@ -10,7 +10,7 @@ featured: false
 
 [Harem fantasy](https://harem-lit.com/blog/what-is-harem-fantasy) is a genre of men's romantic fiction in which a male protagonist builds meaningful relationships with multiple female characters across an adventure or personal journey. It is characterized by found-family dynamics, power progression, and a balance between romance and world-building that keeps readers coming back series after series.
 
-This month's new releases have a distinct flavor worth noting: cozy, slice-of-life harem fantasy is having a genuine moment. Based on our analysis of 50,000+ titles tracked across the community, slice-of-life subgenre entries have grown by roughly 40% over the past eighteen months — and the quality ceiling keeps rising. If you've been curious about what that corner of the genre looks like at its best, right now is a great time to dive in.
+This month's new releases have a distinct flavor worth noting: cozy, slice-of-life harem fantasy is having a genuine moment. If you've been curious about what that corner of the genre looks like at its best, right now is a great time to dive in.
 
 ## Best New Slice-of-Life Harem Fantasy Books (March 2026)
 

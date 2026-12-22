@@ -14,7 +14,7 @@ If you've been curious but haven't known where to jump in, this guide is for you
 
 [Harem fantasy](/blog/what-is-haremlit) is men's romantic adventure fiction built around a single protagonist forming genuine bonds — romantic, emotional, often magical — with multiple companions. The power fantasy is real, but in the best books it's never the only thing happening. The relationships feel earned. The worlds are richly constructed. The protagonist grows into someone worth following. That's the genre working as intended.
 
-Based on our analysis of 50,000+ titles tracked on [Harem-Lit.com](https://harem-lit.com), reader retention in harem fantasy is highest when new readers enter through titles that match their existing taste profile — meaning your starting point matters. Here's how to find yours.
+Your starting point matters. Here's how to find yours.
 
 ---
 

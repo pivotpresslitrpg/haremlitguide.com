@@ -10,7 +10,7 @@ featured: false
 
 [Harem fantasy](/blog/what-is-haremlit/) is a genre in which a central male protagonist builds meaningful bonds — romantic, adventurous, or both — with a cast of compelling female characters. It is characterized by wish-fulfillment worldbuilding, power progression, and a strong emphasis on relationship dynamics over combat alone.
 
-The shelves have been busy this month. Based on our analysis of 50,000+ titles tracked across the community, isekai slow-life and monster-focused series are seeing a notable surge in new entries — and several releases this month land squarely in that sweet spot readers keep coming back for. Here's what's worth your attention from the latest wave of [new releases](/new-releases).
+The shelves have been busy this month. Several releases this month land squarely in the isekai slow-life and monster-focused sweet spot readers keep coming back for. Here's what's worth your attention from the latest wave of [new releases](/new-releases).
 
 ## Best New Harem Fantasy Releases This Month
 

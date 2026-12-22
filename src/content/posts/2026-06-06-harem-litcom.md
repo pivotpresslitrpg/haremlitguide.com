@@ -22,7 +22,7 @@ According to community data from Harem-Lit.com, the platform currently tracks ov
 
 A single "best harem fantasy books" list is almost useless in practice. What a reader who just finished a J.S. Devivre cultivation arc wants next is completely different from what someone coming off a Michael-Scott Earle action-heavy Norse fantasy is looking for. The Genre Discovery Lists solve this by letting readers self-select into context.
 
-Based on our analysis of reader behavior across 50,000+ titles tracked on the platform, readers who navigate via sub-genre lists report significantly higher satisfaction with their next pick than those who browse by overall rating alone. According to reader ratings on Harem-Lit.com, isekai harem titles in the top tier of their dedicated list average 14% higher completion rates than the same titles ranked only by global score — because the reader arrived already primed for that specific flavor.
+According to reader ratings on Harem-Lit.com, isekai harem titles in the top tier of their dedicated list average 14% higher completion rates than the same titles ranked only by global score — because the reader arrived already primed for that specific flavor.
 
 ## Which Sub-Genre Lists Are Worth Bookmarking Right Now?
 

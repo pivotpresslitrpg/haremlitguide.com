@@ -10,7 +10,7 @@ featured: true
 
 [Isekai harem fantasy](/blog/what-is-isekai-harem/) is the genre of men's romantic fantasy in which a protagonist is transported to a secondary world and must build power, relationships, and legacy from scratch. It is characterized by a romantic ensemble cast, deep world-building systems, and a protagonist whose growth is measured in both personal bonds and geopolitical consequence.
 
-*Isekai Emperor Book 3: Brats and Dynasties* by Adam Lance and Michael Dalton is the concluding volume of a trilogy that has quietly become one of the most ambitious [empire-building harem](/blog/what-is-empire-building-harem/) series running in the genre right now. Based on our analysis of series structure and reader engagement across 50,000+ titles catalogued at [Harem-Lit.com](https://harem-lit.com), trilogies that successfully integrate LitRPG mechanics with genuine romantic payoff are rarer than the community tends to assume — and *Brats and Dynasties* delivers both.
+*Isekai Emperor Book 3: Brats and Dynasties* by Adam Lance and Michael Dalton is the concluding volume of a trilogy that has quietly become one of the most ambitious [empire-building harem](/blog/what-is-empire-building-harem/) series running in the genre right now. Trilogies that successfully integrate LitRPG mechanics with genuine romantic payoff are rarer than the community tends to assume — and *Brats and Dynasties* delivers both.
 
 ---
 

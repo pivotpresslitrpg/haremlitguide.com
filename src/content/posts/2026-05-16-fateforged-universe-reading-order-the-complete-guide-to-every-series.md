@@ -8,7 +8,7 @@ tags: ["Fateforged", "Adam Lance", "Michael Dalton", "Annabelle Hawthorne", "Leo
 featured: false
 ---
 
-[Harem fantasy]((/blog/what-is-haremlit/)) is a subgenre of romantic fantasy fiction in which a single male protagonist builds meaningful relationships with multiple female companions over the course of an ongoing story. It is characterized by adventure-driven plots, power progression, and deeply developed relationship arcs that reward long-term readers.
+[Harem fantasy](/blog/what-is-haremlit/) is a subgenre of romantic fantasy fiction in which a single male protagonist builds meaningful relationships with multiple female companions over the course of an ongoing story. It is characterized by adventure-driven plots, power progression, and deeply developed relationship arcs that reward long-term readers.
 
 Most harem fantasy series stand alone. The Fateforged universe is different — and that difference is exactly what makes it worth talking about.
 
@@ -18,14 +18,14 @@ The Fateforged universe is a shared harem fantasy setting spanning five intercon
 
 At the center of it all is **Adam Lance** — the pen name of Aaron Renfroe, founder of [Harem-Lit.com](https://harem-lit.com) and the connective tissue of the entire project. Every Fateforged series carries Adam Lance as a co-author, each paired with a different collaborator who brings their own voice and strengths. The result is a universe that feels cohesive without feeling repetitive.
 
-According to community data from Harem-Lit.com, the Fateforged universe is among the most-discussed shared-world projects in harem fantasy, with reader threads tracking crossover appearances and timeline placement across all five series. Based on our analysis of 50,000+ titles in the genre, interconnected shared universes of this scale remain genuinely rare in harem fiction — which is a big part of why this one has developed such a dedicated following.
+According to community data from Harem-Lit.com, the Fateforged universe is among the most-discussed shared-world projects in harem fantasy, with reader threads tracking crossover appearances and timeline placement across all five series. Interconnected shared universes of this scale remain genuinely rare in harem fiction — which is a big part of why this one has developed such a dedicated following.
 
 ## Every Fateforged Series, Explained
 
 Here are all five active Fateforged series, ranked by recommended entry point for new readers — based on accessibility, standalone appeal, and community ratings at Harem-Lit.com.
 
 **1. Isekai Emperor** *(Adam Lance & Michael Dalton)*
-The flagship series and most natural starting point. A modern man gets transported to a sprawling fantasy empire and has to claw his way to power — politically, militarily, and romantically. **Michael Dalton** brings strong worldbuilding instincts to the co-write, and the result is a series with serious scope. If you've enjoyed isekai titles from authors like [J.S. Devivre]((/lists/best-harem-fantasy-books)) or Michael-Scott Earle, this one belongs on your list immediately.
+The flagship series and most natural starting point. A modern man gets transported to a sprawling fantasy empire and has to claw his way to power — politically, militarily, and romantically. **Michael Dalton** brings strong worldbuilding instincts to the co-write, and the result is a series with serious scope. If you've enjoyed isekai titles from authors like [J.S. Devivre](/lists/best-harem-fantasy-books) or Michael-Scott Earle, this one belongs on your list immediately.
 
 **2. Trailer Park Elves** *(Adam Lance & Michael Dalton)*
 The tonal wildcard of the universe — and one of its most charming entries. Elves living in modern rural America. Yes, really. **Michael Dalton** returns as co-author, and the fish-out-of-water premise plays beautifully against the grounded Americana setting. Readers who think harem fantasy has to be high-serious epic fantasy will find this a delightful corrective.

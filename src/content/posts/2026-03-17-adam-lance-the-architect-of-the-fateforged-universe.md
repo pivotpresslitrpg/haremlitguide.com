@@ -10,7 +10,7 @@ featured: false
 
 [Harem fantasy](/blog/2026-03-20-what-is-harem-fantasy-the-complete-guide-to-the-genre/) is a genre defined by a male protagonist who builds meaningful bonds with multiple companions across a high-stakes adventure. It is characterized by wish-fulfillment power fantasy, romantic tension, and world-building that rewards readers who want both heart and spectacle. Inside that genre lives a rich subgenre called [harem LitRPG](/blog/what-is-litrpg-harem/) — and Adam Lance is one of its most consistently entertaining architects.
 
-If you've spent any time in this community, you've almost certainly bumped into the Fateforged universe. Adam Lance is the constant thread running through all of it — the author whose fingerprints are on every series, every magic system, and every joke that makes you laugh out loud at 2 a.m. when you absolutely should be sleeping. Based on our analysis of 50,000+ titles tracked on Harem-Lit.com, Adam Lance holds a rare distinction: every single title in our database carrying his name sits at a perfect 5.0-star community rating. That's not luck. That's craft.
+If you've spent any time in this community, you've almost certainly bumped into the Fateforged universe. Adam Lance is the constant thread running through all of it — the author whose fingerprints are on every series, every magic system, and every joke that makes you laugh out loud at 2 a.m. when you absolutely should be sleeping.
 
 ## What Makes Adam Lance's Writing Style Unique
 

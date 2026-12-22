@@ -18,7 +18,7 @@ The standout series for [harem LitRPG](/blog/what-is-litrpg-harem/) right now is
 
 ## Top-Rated Harem Fantasy Series Starting Strong
 
-Ranked by community rating on Harem-Lit.com, Julian Reaux's *The Ruined Lands* trilogy opens with *The Eldentree Realm* and carries readers through *The Scorched Sands* and into *The Duskwater Expanse* — all three books landing in close succession. That kind of rapid release cadence is a gift, and Reaux uses it well. The world feels genuinely ruined in the tradition of dark harem fantasy writers like Michael-Scott Earle: beautiful and broken in equal measure, with a protagonist carving his place through it by force of will and strategic alliance. Based on our analysis of 50,000+ titles in the community database, trilogies that release complete within a single quarter see engagement spikes of over 60% compared to staggered releases. Reaux is playing this smart.
+Ranked by community rating on Harem-Lit.com, Julian Reaux's *The Ruined Lands* trilogy opens with *The Eldentree Realm* and carries readers through *The Scorched Sands* and into *The Duskwater Expanse* — all three books landing in close succession. That kind of rapid release cadence is a gift, and Reaux uses it well. The world feels genuinely ruined in the tradition of dark harem fantasy writers like Michael-Scott Earle: beautiful and broken in equal measure, with a protagonist carving his place through it by force of will and strategic alliance.
 
 ## Dark Fantasy Harem Sequels Worth Following
 

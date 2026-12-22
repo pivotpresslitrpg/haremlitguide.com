@@ -12,7 +12,7 @@ faq:
   - q: "Does HaremLit always have explicit content?"
     a: "Not at all. HaremLit spans a wide spectrum from fade-to-black romance to fully explicit scenes. Many popular series like Mage Heir by Wolfe Locke keep things clean, while others lean into spicier territory. Most retailers and community sites label heat levels so you can find your comfort zone easily."
   - q: "Where can I find and track HaremLit books?"
-    a: "Harem-Lit.com is the largest dedicated database for the genre, tracking over 50,000 titles with ratings, reviews, and personalized recommendations. You can browse by subgenre, trope, heat level, and more."
+    a: "Harem-Lit.com is a dedicated database for the genre, with ratings, reviews, and personalized recommendations. You can browse by subgenre, trope, heat level, and more."
 ---
 
 # What Is HaremLit? The Complete Guide to Harem Fantasy Books

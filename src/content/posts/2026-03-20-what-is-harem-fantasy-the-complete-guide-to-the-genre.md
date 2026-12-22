@@ -16,7 +16,7 @@ If you've stumbled onto this page wondering what the genre is actually about, yo
 
 Harem fantasy is fundamentally protagonist-driven wish fulfillment fantasy with romantic depth. Where traditional fantasy romance follows a single couple, harem fantasy expands that emotional core outward — the hero isn't choosing between love interests, he's building a found family, a team, a bond. The best books in the genre make you care about *each* relationship, not just the central one.
 
-Based on our analysis of 50,000+ titles in the HaremLit Guide database, the most consistently high-rated harem fantasy series share three traits: a compelling male lead with genuine agency, female characters with distinct personalities and motivations, and a world interesting enough to sustain a long series.
+The best harem fantasy series share three traits: a compelling male lead with genuine agency, female characters with distinct personalities and motivations, and a world interesting enough to sustain a long series.
 
 The genre sits at a busy crossroads. You'll find harem fantasy bleeding into [harem LitRPG](/blog/what-is-litrpg-harem/), [cultivation novels](/lists/best-cultivation-novels), isekai adventure, and classic sword-and-sorcery. That range is part of what makes it so addictive — there's a corner of this genre for almost every fantasy reader.
 

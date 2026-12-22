@@ -12,7 +12,7 @@ featured: true
 
 [Harem fantasy](/blog/2026-03-20-what-is-harem-fantasy-the-complete-guide-to-the-genre/) is a genre built on male protagonists who earn the loyalty, affection, and partnership of multiple compelling women across an adventure arc. It is characterized by power progression, world-building ambition, and romantic tension that rewards investment over time. *Isekai Emperor* by Adam Lance and Michael Dalton hits every one of those notes — and then adds goblin population management on top, which sounds absurd but absolutely works.
 
-Based on our analysis of 50,000+ titles indexed across the genre, the books that consistently outperform in reader retention are the ones that nail the opening hook inside the first three chapters. *Isekai Emperor* does this with uncommon confidence.
+The books that grab you are the ones that nail the opening hook inside the first three chapters. *Isekai Emperor* does this with uncommon confidence.
 
 ---
 

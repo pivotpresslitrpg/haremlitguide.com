@@ -16,7 +16,7 @@ If you're new to the genre and wondering whether it's for you, the short answer 
 
 Harem fantasy fiction places the romantic multi-partner dynamic inside a speculative fiction frame — most often high fantasy, isekai (portal fantasy), LitRPG, or urban fantasy settings. The genre sits at the intersection of power fantasy and relationship-driven storytelling. The protagonist isn't just collecting companions; he's usually building something — a kingdom, a party, a dungeon, a legacy — and the women around him are genuine characters who shape that journey.
 
-According to community data from [Harem-Lit.com](https://harem-lit.com), harem fantasy accounts for more than 60% of all titles tracked in the haremlit database, making it the dominant subgenre by volume. Based on our analysis of 50,000+ titles across the platform, series with strong worldbuilding and clear protagonist-driven progression earn 23% higher average reader ratings than titles focused primarily on romance without an adventure spine.
+According to community data from [Harem-Lit.com](https://harem-lit.com), harem fantasy accounts for more than 60% of all titles tracked in the haremlit database, making it the dominant subgenre by volume.
 
 For a broader orientation on the parent genre, our explainer on [what is haremlit](/blog/what-is-haremlit/) is the best place to start.
 

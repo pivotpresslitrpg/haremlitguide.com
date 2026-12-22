@@ -22,7 +22,7 @@ According to community data from Harem-Lit.com, modern supernatural romance titl
 
 ## Who Is Modern Supernatural Romance For?
 
-Based on our analysis of 50,000+ titles in the harem and men's romance space, modern supernatural romance consistently attracts two overlapping reader groups: fans of classic paranormal romance who want a male-protagonist, power-fantasy angle, and harem fantasy readers who prefer grounded contemporary settings over full secondary-world world-building.
+Modern supernatural romance appeals to two overlapping reader groups: fans of classic paranormal romance who want a male-protagonist, power-fantasy angle, and harem fantasy readers who prefer grounded contemporary settings over full secondary-world world-building.
 
 According to reader ratings on Harem-Lit.com, the sub-genre skews toward readers who prioritize character chemistry and escalating relationship dynamics — which tracks, because the supernatural harem structure gives authors an almost limitless toolkit of otherworldly personality types to work with. A werewolf pack princess and an ancient vampire noble don't just bring different powers to the table — they bring entirely different worldviews, loyalties, and emotional textures.
 

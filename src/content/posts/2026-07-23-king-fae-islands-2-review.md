@@ -28,7 +28,7 @@ Book 2 picks up exactly where it should: deeper into the tunnels, deeper into th
 
 ### Why Gabriel Burke Is a Refreshing Harem Protagonist
 
-Based on our analysis of 50,000+ titles in the harem fantasy space at [Harem-Lit.com](https://harem-lit.com), one of the most consistent reader complaints is a passive protagonist — a hero who accumulates women the way he accumulates loot, with roughly the same emotional engagement. Gabriel is a direct answer to that criticism.
+A familiar reader complaint is the passive protagonist — a hero who accumulates women the way he accumulates loot, with roughly the same emotional engagement. Gabriel is a direct answer to that criticism.
 
 The scene that establishes this arrives early and earns its place. Ravenna — the newly-freed maccari Sorceress, gorgeous, brash, and competitive to her core — makes her play within minutes of joining the party. She steps close, places her hand on his chest, and essentially proposes intimacy as a dominance audition. Gabriel's response is not what the genre has trained readers to expect. He pulls her hand away, tells her he doesn't share his bed with anyone he doesn't care for, and then — in a moment of genuine frustration — threatens to bend her over his lap and spank her until she apologizes.
 

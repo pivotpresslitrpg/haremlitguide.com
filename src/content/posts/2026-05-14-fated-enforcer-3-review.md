@@ -18,7 +18,7 @@ featured: true
 
 *Fated Enforcer* is exactly the kind of series that makes you grateful the harem fantasy genre has room for genuine craft. The premise is tighter than most: Alexander Colin is a mortal man granted the role of Fate's Enforcer — essentially a supernatural investigator and arbiter of fae law on Earth. He operates in a Las Vegas that hides a thriving fae underworld beneath the neon, and his growing household of bonded companions isn't just romantic window dressing. They're integral to how he does his job.
 
-By Book 3, *Fate's Enforcer*, the series has settled into a confident rhythm. According to community data from Harem-Lit.com, urban harem fantasy titles that successfully blend a [GameLit or LitRPG system](https://litrpg-critic.com/blog/what-is-litrpg) with fae-world lore consistently rank among the highest-rated entries in the genre — and this series is a clear example of why. The Fateforged universe (shared across Adam Lance's broader catalog) gives the world a structural backbone that most standalone harem titles simply don't have.
+By Book 3, *Fate's Enforcer*, the series has settled into a confident rhythm. According to community data from Harem-Lit.com, urban harem fantasy titles that successfully blend a [GameLit or LitRPG system](https://litrpgcritic.com/blog/what-is-litrpg) with fae-world lore consistently rank among the highest-rated entries in the genre — and this series is a clear example of why. The Fateforged universe (shared across Adam Lance's broader catalog) gives the world a structural backbone that most standalone harem titles simply don't have.
 
 ---
 
@@ -26,7 +26,7 @@ By Book 3, *Fate's Enforcer*, the series has settled into a confident rhythm. Ac
 
 The character sheet on Alexander Colin is genuinely fun to dig into. His *Echo Parasite* class is one of the more inventive [progression fantasy](/blog/what-is-progression-fantasy-harem) mechanics in the harem space: he can duplicate any magical effect used against him, effectively turning enemy abilities into his own toolkit — and at his level, he takes 80% less damage from sources he's already Echoed. It's a class design that rewards both tactical thinking and narrative variety, since every new enemy type is also a potential power-up.
 
-The *Fated Enforcer* template layers on top of this with abilities that feel thematically coherent rather than mechanically arbitrary. *Fate's Justice* — a mode that grants 10 bonus levels and +10 to all attributes when Fate's law is conclusively broken — is the kind of escalation button that makes action sequences feel earned. *Eternal Ties*, his soul-bond mechanic, is the in-world justification for the harem dynamic itself, and it's handled with more structural elegance than you typically see. Based on our analysis of 50,000+ titles catalogued on Harem-Lit.com, fewer than 15% of harem fantasy series integrate their romantic mechanics this cleanly into the core power system.
+The *Fated Enforcer* template layers on top of this with abilities that feel thematically coherent rather than mechanically arbitrary. *Fate's Justice* — a mode that grants 10 bonus levels and +10 to all attributes when Fate's law is conclusively broken — is the kind of escalation button that makes action sequences feel earned. *Eternal Ties*, his soul-bond mechanic, is the in-world justification for the harem dynamic itself, and it's handled with more structural elegance than you typically see.
 
 ---
 

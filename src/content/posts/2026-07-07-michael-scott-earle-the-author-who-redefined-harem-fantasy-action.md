@@ -14,7 +14,7 @@ If you've spent any time in the harem fantasy space, you've heard the name Micha
 
 ## Who Is Michael-Scott Earle?
 
-Michael-Scott Earle is one of the most prolific and influential authors in harem fantasy and men's adventure romance. He burst onto the scene with a writing pace and intensity that felt almost superhuman, building out multiple long-running series simultaneously while maintaining a devoted reader base. Based on our analysis of 50,000+ titles in the men's romance and harem fantasy space, Earle consistently ranks among the top five most-searched authors in the genre — a position he's held for years.
+Michael-Scott Earle is one of the most prolific and influential authors in harem fantasy and men's adventure romance. He burst onto the scene with a writing pace and intensity that felt almost superhuman, building out multiple long-running series simultaneously while maintaining a devoted reader base.
 
 His voice is unmistakable: fast, punchy, viscerally cinematic. Earle writes action the way a great director frames a fight scene — tight, purposeful, and charged with momentum. But what separates him from pure action writers is the emotional current running underneath. His protagonists are powerful, yes, but they're also fiercely loyal, and the bonds they form with their companions feel earned rather than convenient.
 

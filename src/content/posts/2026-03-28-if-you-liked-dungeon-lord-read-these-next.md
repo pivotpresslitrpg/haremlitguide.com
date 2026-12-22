@@ -12,7 +12,7 @@ featured: false
 
 Dungeon Lord sits in a sweet spot that a lot of readers fall hard for: dark-edged world-building, a morally complex protagonist claiming his domain, and a harem that feels earned rather than handed to him. If that's the experience you're chasing again, you're in the right place.
 
-Based on our analysis of 50,000+ titles in the harem and [harem LitRPG](/blog/what-is-litrpg-harem/) space, readers who rate Dungeon Lord highly return overwhelmingly to three sub-flavors: dungeon-building power fantasy, isekai conquest narratives, and dark magic progression stories. According to community data from Harem-Lit.com, dungeon-builder titles have a 34% higher completion rate than the genre average — readers don't just start them, they devour them. The picks below are ranked by reader rating on Harem-Lit.com and editorial fit to Dungeon Lord's specific vibe.
+Three sub-flavors scratch the same itch: dungeon-building power fantasy, isekai conquest narratives, and dark magic progression stories. According to community data from Harem-Lit.com, dungeon-builder titles have a 34% higher completion rate than the genre average — readers don't just start them, they devour them. The picks below are ranked by reader rating on Harem-Lit.com and editorial fit to Dungeon Lord's specific vibe.
 
 ## What to Read After Dungeon Lord (Ranked by Community Rating)
 

@@ -18,7 +18,7 @@ The Fateforged universe is a multi-series, multi-author harem fantasy shared wor
 
 According to community data from Harem-Lit.com, the Fateforged series collectively represent one of the highest reader-retention shared universes in the genre, with readers who start one series purchasing into a second at a rate significantly above the harem fantasy average. That crossover loyalty is the real proof of concept: the world is doing its job.
 
-Based on our analysis of 50,000+ titles tracked across the harem fantasy space, true shared universes — ones with genuine lore continuity rather than just a shared brand — are vanishingly rare. The Fateforged universe is one of fewer than a handful that fully qualifies.
+True shared universes — ones with genuine lore continuity rather than just a shared brand — are vanishingly rare. The Fateforged universe fully qualifies.
 
 ## How the Five Series Connect
 

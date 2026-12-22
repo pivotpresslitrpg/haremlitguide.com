@@ -20,7 +20,7 @@ According to community data from [Harem-Lit.com](https://harem-lit.com), fae-tag
 
 ## Who Is Fae Harem Fantasy For?
 
-Fae harem fantasy is for readers who want their power fantasy wrapped in something older and stranger than a standard dungeon crawl. Based on our analysis of 50,000+ titles catalogued at Harem-Lit.com, readers who gravitate toward fae harem tend to also love cultivation-adjacent progression stories (see [cultivation novels](/lists/best-cultivation-novels)) and lyrical fantasy writing. If you're coming from urban fantasy romance, paranormal romance, or even classic epic fantasy and want something with more romantic heat and a male-POV lead, this sub-genre is an exceptionally natural landing spot.
+Fae harem fantasy is for readers who want their power fantasy wrapped in something older and stranger than a standard dungeon crawl. Readers who gravitate toward fae harem may also love cultivation-adjacent progression stories (see [cultivation novels](/lists/best-cultivation-novels)) and lyrical fantasy writing. If you're coming from urban fantasy romance, paranormal romance, or even classic epic fantasy and want something with more romantic heat and a male-POV lead, this sub-genre is an exceptionally natural landing spot.
 
 Three traits mark out the ideal fae harem reader: you enjoy mythology-rich settings, you like romantic tension that builds slowly before it pays off hard, and you don't mind a hero who has to *earn* the respect of beings who have been alive for centuries.
 

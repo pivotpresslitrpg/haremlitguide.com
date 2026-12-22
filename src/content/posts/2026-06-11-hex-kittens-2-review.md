@@ -30,8 +30,6 @@ The banter in this book is genuinely funny. Not sitcom-funny, not "haha, quirky 
 
 Tiffany is the standout of this extract. She's not a passive love interest — she's pulling up Wikipedia and Reddit threads, doing field research, clocking supernatural cover-up patterns in comment sections, and still finding time to offer road head on a switchback. She's competent and funny and interested in Nick as a *person*, not just a plot device. That dynamic — a harem lead whose women are genuinely capable partners — is what separates good harem fantasy from the [best harem fantasy books](/lists/best-harem-fantasy-books/) in the genre, and Hex Kittens earns its place in the latter category.
 
-Based on our analysis of 50,000+ titles catalogued on [Harem-Lit.com](https://harem-lit.com), supernatural harem series that invest in distinct female characterization in the first 10% of a book see approximately 40% higher series completion rates among readers. Hex Kittens is making exactly the right investment.
-
 ---
 
 ## The World-Building: Appalachian Gothic Done Smart

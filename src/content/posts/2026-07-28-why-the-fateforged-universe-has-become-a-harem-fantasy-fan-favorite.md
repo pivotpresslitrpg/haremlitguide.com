@@ -34,7 +34,7 @@ This is where the universe really earns its reputation. Rather than cloning a si
 
 Most shared universes in genre fiction live or die on lore consistency. In harem fantasy specifically — where readers are deeply invested in individual character relationships — the challenge is even harder: you need the crossover moments to feel earned, not forced.
 
-Based on our analysis of 50,000+ titles in the harem fantasy space, shared universe series succeed when each entry works as a standalone experience *and* rewards readers who've done the homework. Fateforged threads this needle. You can pick up King of the Fae Islands without having read Isekai Emperor and have a complete, satisfying experience. But if you have read Isekai Emperor, the crossover threads hit differently — a name, a faction reference, a lore detail that suddenly means twice as much.
+Shared universe series succeed when each entry works as a standalone experience *and* rewards readers who've done the homework. Fateforged threads this needle. You can pick up King of the Fae Islands without having read Isekai Emperor and have a complete, satisfying experience. But if you have read Isekai Emperor, the crossover threads hit differently — a name, a faction reference, a lore detail that suddenly means twice as much.
 
 According to community data from Harem-Lit.com, readers who engage with two or more Fateforged series show significantly higher series-completion rates than single-series readers in comparable harem fantasy franchises. The universe creates its own gravity.
 

@@ -26,7 +26,7 @@ It's a portal fantasy [base-building harem](/blog/what-is-base-building-harem/) 
 
 ### Why This Book Works: Gabriel Is the Rare Hero You Actually Root For
 
-Based on our analysis of 50,000+ titles indexed on [Harem-Lit.com](https://harem-lit.com), the single most common reader complaint about harem fantasy protagonists is passivity — men who acquire power and women through circumstance rather than character. Gabriel sidesteps this almost entirely. Within the first two chapters, he's already bled for a stranger, fought through magical electrocution with nothing but boat shears and a dive knife, and cracked a dry joke about cannibal crabs. He doesn't agonize about whether to help — he helps, and figures out the consequences later.
+A familiar complaint about harem fantasy protagonists is passivity — men who acquire power and women through circumstance rather than character. Gabriel sidesteps this almost entirely. Within the first two chapters, he's already bled for a stranger, fought through magical electrocution with nothing but boat shears and a dive knife, and cracked a dry joke about cannibal crabs. He doesn't agonize about whether to help — he helps, and figures out the consequences later.
 
 That decisiveness pairs well with Lucielle, his newly bonded Mana Guide, who is funny in a specific, earned way. The tablet-pairing sequence — where she goes from desperate squeaking to a warm, honeyed voice projecting from a glass device — lands the genre's classic "comic sidekick gets upgraded" beat without feeling rote. The authors earned that moment.
 

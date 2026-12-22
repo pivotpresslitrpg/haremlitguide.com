@@ -8,7 +8,7 @@ tags: ["new releases", "harem fantasy", "HaremLit", "isekai", "LitRPG", "monster
 featured: false
 ---
 
-[Harem fantasy]((/blog/what-is-haremlit/)) is a subgenre of men's romance and power fantasy fiction in which a male protagonist builds deep bonds — romantic, magical, or both — with multiple female characters across an adventure-driven narrative. It is characterized by wish-fulfillment mechanics, rapid power progression, and richly realized companion casts that grow alongside the hero's journey.
+[Harem fantasy](/blog/what-is-haremlit/) is a subgenre of men's romance and power fantasy fiction in which a male protagonist builds deep bonds — romantic, magical, or both — with multiple female characters across an adventure-driven narrative. It is characterized by wish-fulfillment mechanics, rapid power progression, and richly realized companion casts that grow alongside the hero's journey.
 
 According to community data from [Harem-Lit.com](https://harem-lit.com), the harem fantasy shelf has seen a surge of series continuations in Q1–Q2 2026, with ongoing series entries outnumbering debut novels by roughly 3 to 1 among this month's community-tracked releases. That's a sign of a healthy genre — readers are staying loyal, and authors are delivering. Let's dig into what landed on shelves worth your attention.
 
@@ -31,7 +31,7 @@ The strongest new entries this month span isekai, [harem LitRPG](/blog/what-is-l
 
 ## Julie Law's Isekai Harem Fantasy Series Is Quietly Stacking Up
 
-Four entries in the community database this month alone — *Monster Girl IV* through *VII* — signals that Julie Law's *Isekai Harem Fantasy* series is in full swing and finding its readership fast. Based on our analysis of 50,000+ titles tracked across Harem-Lit.com, rapid multi-volume releases like this typically indicate an author in a strong creative groove. Readers who love the isekai-meets-monster-girl formula that authors like J.S. Devivre helped popularize will feel right at home here. Start at book one and plan to binge.
+Four entries in the community database this month alone — *Monster Girl IV* through *VII* — signals that Julie Law's *Isekai Harem Fantasy* series is in full swing and finding its readership fast. Rapid multi-volume releases like this typically indicate an author in a strong creative groove. Readers who love the isekai-meets-monster-girl formula that authors like J.S. Devivre helped popularize will feel right at home here. Start at book one and plan to binge.
 
 ## Simon Archer and Necromancer Power Fantasy
 

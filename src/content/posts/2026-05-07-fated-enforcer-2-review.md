@@ -33,7 +33,7 @@ Alex's class — Echo Parasite (Legendary) — is genuinely inventive. The core 
 Three specific things the system does well:
 1. **Eternal Ties** — the bonding mechanic that lets Alex deputize companions — creates natural harem structure with in-world logic, not contrivance.
 2. **Fate's Justice** — a ten-level power spike triggered by conclusive law-breaking evidence — is a storytelling pressure valve that promises explosive setpieces without requiring constant escalation.
-3. **The Fated Enforcer template** is built around negotiation, investigation, and law — making this a rare [LitRPG](https://litrpggcritic.com/blog/what-is-litrpg) protagonist whose intelligence stats matter as much as combat ones.
+3. **The Fated Enforcer template** is built around negotiation, investigation, and law — making this a rare [LitRPG](https://litrpgcritic.com/blog/what-is-litrpg) protagonist whose intelligence stats matter as much as combat ones.
 
 ---
 

@@ -8,7 +8,7 @@ tags: ["new releases", "harem fantasy", "LitRPG", "cultivation", "sci-fi harem",
 featured: false
 ---
 
-[Harem fantasy](https://harem-lit.com) is a subgenre of men's romance and fantasy fiction in which the male protagonist builds meaningful bonds — romantic, adventurous, or both — with multiple female characters across the course of a series. It is characterized by power-fantasy progression, a strong found-family dynamic, and an emphasis on male wish fulfillment done right. Based on our analysis of 50,000+ titles tracked across the genre, [harem fantasy](/blog/what-is-haremlit/) is one of the fastest-growing corners of indie fiction — and this week's new releases are a pretty great argument for why.
+[Harem fantasy](https://harem-lit.com) is a subgenre of men's romance and fantasy fiction in which the male protagonist builds meaningful bonds — romantic, adventurous, or both — with multiple female characters across the course of a series. It is characterized by power-fantasy progression, a strong found-family dynamic, and an emphasis on male wish fulfillment done right. This week's new releases are a pretty great showcase for [harem fantasy](/blog/what-is-haremlit/).
 
 Let's get into what's fresh on the shelf.
 

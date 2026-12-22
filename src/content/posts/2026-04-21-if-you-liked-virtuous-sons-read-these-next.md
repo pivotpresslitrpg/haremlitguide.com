@@ -12,7 +12,7 @@ featured: false
 
 Virtuous Sons sits at a fascinating intersection of those traits. It's a [cultivation novel](/lists/best-cultivation-novels) wrapped in ancient Greek mythology — Lio Aetos climbing toward godhood through stoic discipline, philosophy, and hard-won power — and it has developed one of the most devoted fanbases in the entire genre. According to reader ratings on Harem-Lit.com, cultivation-influenced titles with strong world-building score approximately 18% higher in long-term series retention than the genre average, and Virtuous Sons is a textbook example of why.
 
-So you've finished what's available, you're hungry for that same slow-burn mythic energy, and you don't know where to turn. Based on our analysis of 50,000+ titles in the harem and progression fantasy space, here are the books most likely to scratch that exact itch.
+So you've finished what's available, you're hungry for that same slow-burn mythic energy, and you don't know where to turn. Here are the books most likely to scratch that exact itch.
 
 ## Best Books Like Virtuous Sons (Ranked by Community Rating)
 
