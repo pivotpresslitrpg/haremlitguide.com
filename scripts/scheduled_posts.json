@@ -144,6 +144,14 @@
       "manifest": "research_sources/spacecats-are-easy-review.json",
       "status": "published",
       "published_at": "2026-12-19"
+    },
+    {
+      "publish_date": "2026-12-24",
+      "slug": "choose-harem-fantasy-series-holiday-break",
+      "post_type": "guide",
+      "draft": "scheduled_posts/choose-harem-fantasy-series-holiday-break.md",
+      "manifest": "research_sources/choose-harem-fantasy-series-holiday-break.json",
+      "status": "scheduled"
     }
   ]
 }

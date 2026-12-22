@@ -1,0 +1,17 @@
+{
+  "researched_at": "2026-12-22",
+  "source_artifacts": [
+    {
+      "label": "editorial advice, no outside facts; list of published titles",
+      "sha256": "1cd6a1661a51ce03ca318c1b576eb02c56d81b658add76241fc62a60b183fabb"
+    }
+  ],
+  "allowed_numbers": [],
+  "required_phrases": [],
+  "forbidden_phrases": [
+    "according to"
+  ],
+  "required_links": [
+    "https://harem-lit.com"
+  ]
+}
