@@ -8,7 +8,7 @@ tags: ["Fateforged", "Adam Lance", "Michael Dalton", "Annabelle Hawthorne", "Leo
 featured: false
 ---
 
-[Harem fantasy](https://haremlit.guide/blog/what-is-harem-fantasy/) is a subgenre of men's romance and fantasy fiction in which a male protagonist builds deep, romantic bonds with multiple female companions across an epic adventure. It is characterized by power progression, richly developed companion dynamics, and immersive world-building that rewards long-term readers who invest in a series. Most of the time, that investment lives inside a single author's world. The Fateforged universe is doing something different — and it's worth paying attention to.
+[Harem fantasy](/blog/2026-03-20-what-is-harem-fantasy-the-complete-guide-to-the-genre/) is a subgenre of men's romance and fantasy fiction in which a male protagonist builds deep, romantic bonds with multiple female companions across an epic adventure. It is characterized by power progression, richly developed companion dynamics, and immersive world-building that rewards long-term readers who invest in a series. Most of the time, that investment lives inside a single author's world. The Fateforged universe is doing something different — and it's worth paying attention to.
 
 ## What Is the Fateforged Shared Universe?
 

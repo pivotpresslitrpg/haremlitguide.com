@@ -8,7 +8,7 @@ tags: ["Fateforged", "Adam Lance", "Michael Dalton", "Annabelle Hawthorne", "Leo
 featured: false
 ---
 
-[Harem fantasy](https://haremlit.guide/blog/what-is-harem-fantasy/) is a subgenre of men's romance and progression fiction in which a male protagonist builds deep, romantic bonds with multiple female companions across an epic adventure. It is characterized by power fantasy wish fulfillment, relationship-driven storytelling, and richly built secondary worlds. The Fateforged shared universe takes all of that and turns the dial up — threading five distinct series through a single interlocking timeline and shared lore bible that rewards dedicated readers in ways few harem fantasy universes even attempt.
+[Harem fantasy](/blog/2026-03-20-what-is-harem-fantasy-the-complete-guide-to-the-genre/) is a subgenre of men's romance and progression fiction in which a male protagonist builds deep, romantic bonds with multiple female companions across an epic adventure. It is characterized by power fantasy wish fulfillment, relationship-driven storytelling, and richly built secondary worlds. The Fateforged shared universe takes all of that and turns the dial up — threading five distinct series through a single interlocking timeline and shared lore bible that rewards dedicated readers in ways few harem fantasy universes even attempt.
 
 If you've been browsing [Harem-Lit.com](https://harem-lit.com) and kept seeing Fateforged titles pop up in recommendations, there's a reason. This is one of the most ambitiously constructed shared universes in indie harem fiction, and it has the reader ratings to back it up.
 
@@ -22,7 +22,7 @@ The five series are:
 2. **Trailer Park Elves** (Adam Lance & Michael Dalton) — elves living quietly in rural modern America, blending fish-out-of-water comedy with genuine heart
 3. **King of the Fae Islands** (Adam Lance & Annabelle Hawthorne) — deep fae realm world-building with some of the most lushly written romance in the universe
 4. **Isle of the Amazonian Elves** (Adam Lance & Leon West) — survival fantasy with a stranded protagonist discovering an island civilization of warrior women
-5. **Dungeon Champions** (Adam Lance & Leon West) — classic dungeon-diving [harem LitRPG](https://haremlit.guide/blog/what-is-harem-litrpg/) with a tightly bonded companion group
+5. **Dungeon Champions** (Adam Lance & Leon West) — classic dungeon-diving [harem LitRPG](/blog/what-is-litrpg-harem/) with a tightly bonded companion group
 
 ## What's the Best Fateforged Series to Start With?
 

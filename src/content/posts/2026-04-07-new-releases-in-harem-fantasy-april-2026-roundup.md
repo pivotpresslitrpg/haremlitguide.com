@@ -8,7 +8,7 @@ tags: ["new releases", "harem fantasy", "LitRPG", "science fiction harem", "mons
 featured: false
 ---
 
-[Harem fantasy]((/blog/what-is-haremlit/)) is a subgenre of men's romantic adventure fiction in which a male protagonist builds deep bonds — romantic, magical, or otherwise — with a growing cast of compelling female characters. It is characterized by power progression, richly built worlds, and an emotional core that rewards long-series investment.
+[Harem fantasy](/blog/what-is-haremlit/) is a subgenre of men's romantic adventure fiction in which a male protagonist builds deep bonds — romantic, magical, or otherwise — with a growing cast of compelling female characters. It is characterized by power progression, richly built worlds, and an emotional core that rewards long-series investment.
 
 April is shaping up to be one of the stronger release months of 2026. Whether you're a longtime devotee of the genre or just finding your footing, there's a lot here to get excited about. Head over to [/new-releases](/new-releases) for the full catalogue, but let's dig into the highlights worth talking about right now.
 

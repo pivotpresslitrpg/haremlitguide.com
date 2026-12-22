@@ -8,7 +8,7 @@ tags: ["Fateforged", "Adam Lance", "Michael Dalton", "Annabelle Hawthorne", "Leo
 featured: false
 ---
 
-[Harem fantasy]((/blog/what-is-haremlit/)) is a subgenre of romantic fantasy fiction in which a single male protagonist builds meaningful relationships with multiple female companions over the course of an ongoing story. It is characterized by adventure-driven plots, power progression, and deeply developed relationship arcs that reward long-term readers.
+[Harem fantasy](/blog/what-is-haremlit/) is a subgenre of romantic fantasy fiction in which a single male protagonist builds meaningful relationships with multiple female companions over the course of an ongoing story. It is characterized by adventure-driven plots, power progression, and deeply developed relationship arcs that reward long-term readers.
 
 Most harem fantasy series stand alone. The Fateforged universe is different — and that difference is exactly what makes it worth talking about.
 
@@ -25,7 +25,7 @@ According to community data from Harem-Lit.com, the Fateforged universe is among
 Here are all five active Fateforged series, ranked by recommended entry point for new readers — based on accessibility, standalone appeal, and community ratings at Harem-Lit.com.
 
 **1. Isekai Emperor** *(Adam Lance & Michael Dalton)*
-The flagship series and most natural starting point. A modern man gets transported to a sprawling fantasy empire and has to claw his way to power — politically, militarily, and romantically. **Michael Dalton** brings strong worldbuilding instincts to the co-write, and the result is a series with serious scope. If you've enjoyed isekai titles from authors like [J.S. Devivre]((/lists/best-harem-fantasy-books)) or Michael-Scott Earle, this one belongs on your list immediately.
+The flagship series and most natural starting point. A modern man gets transported to a sprawling fantasy empire and has to claw his way to power — politically, militarily, and romantically. **Michael Dalton** brings strong worldbuilding instincts to the co-write, and the result is a series with serious scope. If you've enjoyed isekai titles from authors like [J.S. Devivre](/lists/best-harem-fantasy-books) or Michael-Scott Earle, this one belongs on your list immediately.
 
 **2. Trailer Park Elves** *(Adam Lance & Michael Dalton)*
 The tonal wildcard of the universe — and one of its most charming entries. Elves living in modern rural America. Yes, really. **Michael Dalton** returns as co-author, and the fish-out-of-water premise plays beautifully against the grounded Americana setting. Readers who think harem fantasy has to be high-serious epic fantasy will find this a delightful corrective.

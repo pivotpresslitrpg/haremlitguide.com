@@ -8,7 +8,7 @@ tags: ["harem-lit.com", "allure card collector", "gacha", "platform features", "
 featured: false
 ---
 
-[Harem fantasy]((/blog/what-is-haremlit/)) is a genre built around the magnetic pull of compelling characters — protagonists surrounded by memorable, distinct, and fully realized companions whose relationships drive the story forward. It is characterized by power-fantasy progression, romantic tension across an ensemble cast, and world-building that makes those relationships feel earned. So when [Harem-Lit.com](https://harem-lit.com) built a card-collecting feature around exactly those characters, it made a particular kind of sense. This isn't a gimmick bolted onto a book database. It feels like something the genre was quietly waiting for.
+[Harem fantasy](/blog/what-is-haremlit/) is a genre built around the magnetic pull of compelling characters — protagonists surrounded by memorable, distinct, and fully realized companions whose relationships drive the story forward. It is characterized by power-fantasy progression, romantic tension across an ensemble cast, and world-building that makes those relationships feel earned. So when [Harem-Lit.com](https://harem-lit.com) built a card-collecting feature around exactly those characters, it made a particular kind of sense. This isn't a gimmick bolted onto a book database. It feels like something the genre was quietly waiting for.
 
 ## What Is the Allure Card Collector?
 
