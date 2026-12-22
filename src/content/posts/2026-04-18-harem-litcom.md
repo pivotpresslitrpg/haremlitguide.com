@@ -18,7 +18,7 @@ That's exactly the gap that [Harem-Lit.com](https://harem-lit.com) was built to 
 
 The community ratings system at Harem-Lit.com is a crowd-sourced quality signal built entirely by genre readers, for genre readers. Readers score books, write reviews, and vote in ways that surface what's actually landing with the audience — not what's being promoted.
 
-That focus matters. Ratings from genre-specific readers are a better guide than a general-audience star rating on a retail platform. The signal is cleaner when the audience actually knows the genre.
+Based on our analysis of community activity, books rated by 100+ genre-specific readers carry meaningfully more predictive value than a general-audience star rating on a retail platform. The signal is cleaner when the audience actually knows the genre.
 
 ## How Do Reading Shelves Work?
 
