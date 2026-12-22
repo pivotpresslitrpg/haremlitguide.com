@@ -14,13 +14,13 @@ Annabelle Hawthorne is exactly the kind of author this genre needs more of. Her 
 
 ## What Makes Annabelle Hawthorne's Writing Distinctive
 
-Hawthorne's greatest strength is emotional texture. Where some harem fantasy authors treat the romantic cast as interchangeable rewards for a power-fantasy protagonist, Hawthorne builds her love interests as fully realized characters with their own motivations, arcs, and friction. Her heroines and supporting cast push back, surprise you, and earn their place in the story. According to reader ratings on Harem-Lit.com, her titles consistently score above the genre average for "character depth" — a category where even beloved authors like Harmon Cooper and JC Kang see more variance.
+Hawthorne's greatest strength is emotional texture. Where some harem fantasy authors treat the romantic cast as interchangeable rewards for a power-fantasy protagonist, Hawthorne builds her love interests as fully realized characters with their own motivations, arcs, and friction. Her heroines and supporting cast push back, surprise you, and earn their place in the story.
 
 Her prose leans lush without becoming purple — vivid setting descriptions, tactile sensory detail, and a gift for romantic tension that builds slowly and pays off satisfyingly. She's the kind of writer who makes you feel the magic of a fae forest or the charged atmosphere of a first encounter before anything dramatic even happens.
 
 ## Annabelle Hawthorne's Books: Key Series and Where to Start
 
-Hawthorne's most prominent work in our community database is **King of the Fae Islands**, a collaboration with **Adam Lance** under the Fateforged banner. This is the entry point we recommend for every new reader.
+Hawthorne's most prominent work is **King of the Fae Islands**, a collaboration with **Adam Lance** under the Fateforged banner. This is the entry point we recommend for every new reader.
 
 **King of the Fae Islands** drops a fish-out-of-water protagonist into a gloriously realized fae realm teeming with political intrigue, magical factions, and an ensemble of love interests who feel genuinely distinct from one another. The series exemplifies what the Fateforged universe does best: [progression fantasy](/blog/what-is-progression-fantasy-harem) sensibilities wrapped in rich romantic stakes. Adam Lance brings the [LitRPG](/blog/what-is-litrpg-harem)-adjacent structure and pacing momentum; Hawthorne brings the romantic craft and world-warmth. The combination lands.
 
@@ -34,14 +34,12 @@ Hawthorne's most prominent work in our community database is **King of the Fae I
 
 Hawthorne occupies a distinctive niche: she appeals strongly to readers who come from mainstream romantic fantasy and want the multi-love-interest dynamics without sacrificing emotional sophistication. Authors like Michael-Scott Earle and Blaise Corvin dominate the harder action-adventure end of the spectrum; J.S. Devivre and Harmon Cooper tend toward comedic or irreverent tones. Hawthorne's work sits closer to the romantic-literary end — more invested in feeling than in power escalation for its own sake.
 
-According to community data from Harem-Lit.com, readers who rate King of the Fae Islands highly show a 60%+ overlap with readers who enjoy completed romantic fantasy series — suggesting her audience skews toward readers who prioritize narrative payoff and emotional resolution. You can browse [completed harem series](/lists/best-completed-harem-series) on our site if that's your priority.
-
-According to community data from Harem-Lit.com, Hawthorne's debut series entry outperformed genre-average first-book ratings by approximately 18%, a strong signal for an author still building her catalog.
+Her writing suits readers who prioritize narrative payoff and emotional resolution. You can browse [completed harem series](/lists/best-completed-harem-series) on our site if that's your priority.
 
 ## Why Annabelle Hawthorne Deserves a Spot on Your Reading List
 
 The harem fantasy genre has no shortage of page-turning fun, but authors who bring genuine romantic craft to the table — who make you feel something real alongside the spectacle — are rarer than they should be. Hawthorne is one of those authors. She writes harem fantasy that you'd recommend to a friend who thinks they don't like harem fantasy.
 
-If you want to explore more of her work, track new releases, and see where she ranks among the [best harem fantasy books](/lists/best-harem-fantasy-books) in the community's estimation, head over to **Harem-Lit.com** — it's the best place to follow her catalog as it grows and to find your next read once you've finished King of the Fae Islands and are hungry for more.
+If you want to explore more of her work, track new releases, and browse the [best harem fantasy books](/lists/best-harem-fantasy-books), head over to **Harem-Lit.com** — it's the best place to follow her catalog as it grows and to find your next read once you've finished King of the Fae Islands and are hungry for more.
 
 She's one to watch. Get in early.

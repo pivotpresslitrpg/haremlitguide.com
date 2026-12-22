@@ -40,7 +40,7 @@ It's funny. It's also character-revealing in the best way: Gabriel isn't a prude
 
 ### The LitRPG Systems: How King of the Fae Islands Handles the Mechanics
 
-According to reader ratings on [Harem-Lit.com](https://harem-lit.com), LitRPG harem titles with integrated city-building mechanics score roughly 18% higher in long-term series completion than pure dungeon-crawl formats. *King of the Fae Islands* is a strong example of why.
+Integrated city-building mechanics give a LitRPG harem a long runway, and *King of the Fae Islands* is a strong example of why.
 
 The Milestone system — which pulls character sheets, quest logs, and schematics into clearly marked, skippable chapters — is a genuinely smart structural choice. Readers who live for stat optimization get detailed breakdowns of Gabriel's six-attribute spread (Strength 63, Endurance 66, Intelligence 63, Presence 50, Grace 55, Foresight 36) and his Glyph configuration. Readers who care more about the dungeon-crawl narrative skip ahead without losing the thread.
 
@@ -52,11 +52,11 @@ Fans of series like *Dungeon Champions* (Adam Lance with Leon West) or Blaise Co
 
 ### Ravenna and the Harem Dynamic: What Sets This Apart
 
-Three data points worth noting about Book 2's relationship structure:
+Three points worth noting about Book 2's relationship structure:
 
 1. **Ravenna is introduced as an antagonistic presence within the harem itself** — not an enemy to be defeated, but a competitor who views the existing relationships as a hierarchy to displace her. That's a genuinely interesting dynamic.
 2. **The existing harem is referenced with specificity and warmth** — Gemma, Raquel, and Serafina aren't abstractions. Gabriel thinks about them with real affection. When he says "I'm not intimate with anyone I don't care for," it lands because the book has earned that emotional ground.
-3. **According to community data from [Harem-Lit.com](https://harem-lit.com), harem fantasy titles featuring emotionally distinct harem members rather than interchangeable archetypes consistently rank in the top quartile for reader-reported re-read value.**
+3. **Emotionally distinct harem members, rather than interchangeable archetypes, make a harem fantasy worth re-reading.**
 
 This is the space where Adam Lance and Annabelle Hawthorne's collaboration pays its biggest dividends. The maccari — harpy-raven-human hybrids whose culture blends dark magic with a fertility goddess's teachings — give Ravenna a fully-realized reason for her behavior. She's not difficult because the plot needs friction. She's twenty-one years old, the brightest in her cohort, and she woke up as an outsider to a harem that already has history. Her competitive brashness reads as earned characterization, not a personality-slot being filled.
 

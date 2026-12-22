@@ -29,15 +29,13 @@ Recurring themes across his work include:
 3. **Found family dynamics** — the harem as a genuine unit, not just a collection of love interests
 4. **Morally textured worlds** — politics, betrayal, and competing factions that give the action real stakes
 
-According to community data from [Harem-Lit.com](https://harem-lit.com), Earle's titles average approximately 18% higher reader ratings than the genre baseline — a consistent signal that his books deliver on their promises.
-
 ## Michael-Scott Earle's Best Series: A Ranked Reading Guide
 
-Ranked by community rating on Harem-Lit.com and overall series completion, here are the essential entry points:
+Here are the essential entry points:
 
 1. **Star Justice** — Science fiction harem at its most propulsive. A genetically engineered supersoldier, a galaxy full of enemies, and a growing crew of fierce women. This is Earle's most celebrated work and the best starting point for new readers.
 2. **Lion's Quest** — Pure fantasy harem with a [progression fantasy](/blog/what-is-progression-fantasy-harem/) backbone. A slave who becomes something far greater. The power fantasy here is deeply satisfying, and the world-building rewards binge readers.
-3. **Tamer: King of Dinosaurs** — Exactly as wild as it sounds. A man stranded on a prehistoric alien world building a survival empire with powerful female companions. According to reader ratings on Harem-Lit.com, this series has one of the highest "binge completion" rates of any harem series in the database.
+3. **Tamer: King of Dinosaurs** — Exactly as wild as it sounds. A man stranded on a prehistoric alien world building a survival empire with powerful female companions.
 4. **Dragon Atlas** — A more recent series that leans into [empire-building harem](/blog/what-is-empire-building-harem/) territory, showcasing Earle's growth as a world-builder.
 
 ## Where Should New Readers Start?
@@ -54,6 +52,6 @@ It's also worth noting that newer authors working in the [shared universe harem]
 
 ## Discover More at Harem-Lit.com
 
-If this spotlight has you ready to dive in, head over to [Harem-Lit.com](https://harem-lit.com) to browse the full community database, read reader reviews, and find your next series. You can also explore our [best harem fantasy books](/lists/best-harem-fantasy-books/) list and our roundup of [best completed harem series](/lists/best-completed-harem-series/) to find Earle's work alongside other genre standouts.
+If this spotlight has you ready to dive in, head over to [Harem-Lit.com](https://harem-lit.com) to browse the full catalog, read reader reviews, and find your next series. You can also explore our [best harem fantasy books](/lists/best-harem-fantasy-books/) list and our roundup of [best completed harem series](/lists/best-completed-harem-series/) to find Earle's work alongside other genre standouts.
 
 Michael-Scott Earle is one of those authors where you don't need to be sold — you just need to start. Pick up Star Justice and find out for yourself why this community keeps coming back.

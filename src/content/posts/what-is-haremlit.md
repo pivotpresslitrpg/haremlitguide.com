@@ -19,7 +19,7 @@ faq:
 
 **HaremLit is a subgenre of fantasy and science fiction in which a protagonist builds genuine romantic relationships with multiple partners who all remain together as a committed, loving group.** It blends power fantasy with romantic wish fulfillment, creating stories where adventure, emotional connection, and found family sit at the heart of the experience.
 
-If you've stumbled across the term on a book forum or Amazon listing and wondered what it actually means, you're in the right place. HaremLit has grown from a niche corner of self-published fantasy into one of the most vibrant and fastest-growing reader communities in genre fiction — and it's far more varied than most people expect.
+If you've stumbled across the term on a book forum or Amazon listing and wondered what it actually means, you're in the right place. HaremLit started as a niche corner of self-published fantasy, and it's far more varied than most people expect.
 
 ## What Makes HaremLit Different?
 
@@ -65,7 +65,7 @@ They share DNA but differ in perspective. HaremLit centers on a male protagonist
 Not at all. HaremLit spans a wide spectrum from fade-to-black romance to fully explicit scenes. Many popular series keep things clean, while others lean into spicier territory. Most retailers and community sites label heat levels so you can find your comfort zone easily.
 
 **Where can I find and track HaremLit books?**
-[Harem-Lit.com](https://harem-lit.com) is the largest dedicated database for the genre, tracking thousands of titles with ratings, reviews, and personalized recommendations. You can browse by subgenre, trope, heat level, and more.
+[Harem-Lit.com](https://harem-lit.com) is a dedicated database for the genre, with ratings, reviews, and personalized recommendations. You can browse by subgenre, trope, heat level, and more.
 
 ---
 

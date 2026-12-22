@@ -14,7 +14,7 @@ That last part — *long-term series investment* — is exactly why knowing when
 
 ## What Is the Author Follow System on Harem-Lit.com?
 
-The author follow system on [Harem-Lit.com](https://harem-lit.com) lets registered readers subscribe to individual author profiles with a single click. Once you follow an author, you receive notifications for new releases, series updates, and community activity tied to that author — no newsletter signups, no third-party trackers, no hoping the algorithm surfaces the announcement. According to community data from Harem-Lit.com, readers who follow three or more authors log 47% more on-platform reading activity than unfollowing users, and average four fewer missed release windows per year.
+The author follow system on [Harem-Lit.com](https://harem-lit.com) lets registered readers subscribe to individual author profiles with a single click. Once you follow an author, you receive notifications for new releases, series updates, and community activity tied to that author — no newsletter signups, no third-party trackers, no hoping the algorithm surfaces the announcement.
 
 The feature is straightforward in the best way: find an author profile, hit follow, and the platform handles the rest.
 
@@ -22,23 +22,23 @@ The feature is straightforward in the best way: find an author profile, hit foll
 
 The follow graph is the part that genuinely surprised us. The barrier to discovering great new harem fantasy series isn't quality — it's visibility. Readers with similar follow lists tend to love similar books, and the follow graph makes that connection visible.
 
-When you follow an author like JC Kang or Michael-Scott Earle, the platform surfaces other authors with high follow-overlap in your reader cohort. According to community data from Harem-Lit.com, follow-graph recommendations convert to new series starts at a rate 3.2x higher than genre browse pages — meaning readers actually follow through and read what the graph suggests.
+When you follow an author like JC Kang or Michael-Scott Earle, the platform surfaces other authors with high follow-overlap in your reader cohort. It's a simple way to find your next series through readers who share your taste.
 
 For a genre as prolific as this one, that signal-to-noise filtering is genuinely useful.
 
 ## Which Authors Are Worth Following Right Now?
 
-Ranked by community follow velocity on Harem-Lit.com over the past 90 days, these are the author profiles generating the most activity:
+Here are some author profiles worth following:
 
-1. **JC Kang** — perennially one of the most-followed names in harem fantasy, with deep catalog depth
-2. **Blaise Corvin** — high engagement across both [LitRPG](/blog/what-is-litrpg-harem) and harem-adjacent titles
-3. **Michael-Scott Earle** — author profiles with extensive back catalogs tend to anchor new reader discovery paths
+1. **JC Kang** — a familiar name in harem fantasy, with deep catalog depth
+2. **Blaise Corvin** — writes both [LitRPG](/blog/what-is-litrpg-harem) and harem-adjacent titles
+3. **Michael-Scott Earle** — an extensive back catalog to explore
 4. **Adam Lance** — the connective author across the Fateforged universe, including *Isekai Emperor* (with Michael Dalton) and *King of the Fae Islands* (with Annabelle Hawthorne)
-5. **Harmon Cooper** — strong follow counts driven by series completion rates
-6. **J.S. Devivre** — steady follow growth, particularly from readers coming from [progression fantasy](/blog/what-is-progression-fantasy-harem)
-7. **Leon West** — co-author with Adam Lance on both *Isle of the Amazonian Elves* and *Dungeon Champions*, with follow numbers climbing fast
+5. **Harmon Cooper** — a distinctive voice and a deep set of series
+6. **J.S. Devivre** — a good follow for readers coming from [progression fantasy](/blog/what-is-progression-fantasy-harem)
+7. **Leon West** — co-author with Adam Lance on both *Isle of the Amazonian Elves* and *Dungeon Champions*
 
-According to community data from Harem-Lit.com, authors in shared universes like Fateforged see 28% higher cross-follow rates — readers who follow one series author tend to follow the others within the same universe.
+Shared universes like Fateforged give readers a natural reason to follow more than one author in the same universe.
 
 ## How to Get Started
 

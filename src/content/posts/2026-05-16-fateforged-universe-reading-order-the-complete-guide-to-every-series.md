@@ -18,11 +18,11 @@ The Fateforged universe is a shared harem fantasy setting spanning five intercon
 
 At the center of it all is **Adam Lance** — the pen name of Aaron Renfroe, founder of [Harem-Lit.com](https://harem-lit.com) and the connective tissue of the entire project. Every Fateforged series carries Adam Lance as a co-author, each paired with a different collaborator who brings their own voice and strengths. The result is a universe that feels cohesive without feeling repetitive.
 
-According to community data from Harem-Lit.com, the Fateforged universe is among the most-discussed shared-world projects in harem fantasy, with reader threads tracking crossover appearances and timeline placement across all five series. Interconnected shared universes of this scale remain genuinely rare in harem fiction — which is a big part of why this one has developed such a dedicated following.
+Interconnected shared universes of this scale remain genuinely rare in harem fiction, which is a big part of why this one has developed such a dedicated following.
 
 ## Every Fateforged Series, Explained
 
-Here are all five active Fateforged series, ranked by recommended entry point for new readers — based on accessibility, standalone appeal, and community ratings at Harem-Lit.com.
+Here are all five active Fateforged series, ranked by recommended entry point for new readers — based on accessibility and standalone appeal.
 
 **1. Isekai Emperor** *(Adam Lance & Michael Dalton)*
 The flagship series and most natural starting point. A modern man gets transported to a sprawling fantasy empire and has to claw his way to power — politically, militarily, and romantically. **Michael Dalton** brings strong worldbuilding instincts to the co-write, and the result is a series with serious scope. If you've enjoyed isekai titles from authors like [J.S. Devivre](/lists/best-harem-fantasy-books) or Michael-Scott Earle, this one belongs on your list immediately.
@@ -43,7 +43,7 @@ A stranded-on-an-island setup that goes exactly where you hope it will. **Leon W
 
 The best reading order for the Fateforged universe is: *Isekai Emperor* → *Trailer Park Elves* → *King of the Fae Islands* → *Isle of the Amazonian Elves* → *Dungeon Champions*.
 
-That said, every series is designed to function as an entry point. According to reader feedback tracked on Harem-Lit.com, more than 60% of Fateforged fans entered the universe through a series other than *Isekai Emperor* — and the majority report no confusion jumping in mid-universe. The shared lore rewards in-order reading, but it doesn't punish newcomers who start wherever looks most interesting.
+That said, every series is designed to function as an entry point. You don't have to enter through *Isekai Emperor*, and jumping in mid-universe works. The shared lore rewards in-order reading, but it doesn't punish newcomers who start wherever looks most interesting.
 
 If you're a genre newcomer, *Isekai Emperor* is your on-ramp. If you're already deep in the genre and want to taste the universe's range, *King of the Fae Islands* is an excellent sampler of what makes Fateforged feel distinct from typical standalone harem series.
 

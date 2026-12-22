@@ -24,7 +24,7 @@ That's the pitch. It's a very good pitch.
 
 By Book 3, Colton is Level 5, he's got six permanent repair giraffes, a snarky Tablet that complains about not getting enough compliments, and a growing constellation of girlfriends ranging from a dragon-kin junkyard operator to a cat-girl succubus tattoo artist. He has also, entirely by accident, disrupted a fae criminal booze-laundering operation — and the people behind it are now very much aware of that.
 
-According to community data from Harem-Lit.com, cozy-tone urban fantasy harem series with a strong comedy thread consistently rate among the most re-read entries in the genre, with reader retention rates approximately 30% higher than grimdark equivalents. *Trailer Park Elves* is exhibit A for why.
+Cozy-tone urban fantasy harem with a strong comedy thread invites rereading, and *Trailer Park Elves* is exhibit A for why.
 
 ---
 
@@ -58,7 +58,7 @@ The opening "Visit from Management" chapter — featuring Not-Agitha, a four-arm
 
 *Trailer Park Elves* sits inside the wider Fateforged shared universe — which also includes *Isekai Emperor* (co-authored by Adam Lance and Michael Dalton), *Dungeon Champions* (Adam Lance and Leon West), *King of the Fae Islands* (Adam Lance and Annabelle Hawthorne), and *Isle of the Amazonian Elves* (Adam Lance and Leon West). The authors are transparent that you do not need to read the other series to enjoy this one — crossovers are Easter eggs, not prerequisites. That's the right call, and it shows a series confident enough in its own premise to stand alone.
 
-According to community ratings tracked at Harem-Lit.com, standalones within shared universes that maintain full narrative independence consistently rate 15–20% higher in new-reader acquisition than tightly gated crossover arcs.
+A standalone within a shared universe is easier for new readers to pick up than a tightly gated crossover arc.
 
 ---
 
@@ -66,7 +66,7 @@ According to community ratings tracked at Harem-Lit.com, standalones within shar
 
 If *Trailer Park Elves* hits your sweet spot, you're probably also going to enjoy Harmon Cooper's *The Feedback Loop* for its genre-aware humor and LitRPG irreverence, or JC Kang's work for its robust world-building within romance-forward fantasy. Fans of Michael-Scott Earle's ensemble-building approach and Blaise Corvin's progression-focused harem mechanics will find familiar pleasures in the way Colton's character sheet evolves to reflect actual narrative growth. And if you want more from the Fateforged family, Neil Bimbeau and Sean Oswald are worth a look as the community around these authors continues to grow.
 
-Discover more series like this in our [new releases](/new-releases) section or browse the community's top-rated picks on Harem-Lit.com.
+Discover more series like this in our [new releases](/new-releases) section or browse community picks on Harem-Lit.com.
 
 ---
 

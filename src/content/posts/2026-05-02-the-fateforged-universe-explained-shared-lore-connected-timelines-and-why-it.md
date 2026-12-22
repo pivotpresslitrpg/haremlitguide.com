@@ -16,8 +16,6 @@ Most harem fantasy series are islands unto themselves — great books, but with 
 
 The Fateforged Shared Universe is a multi-series harem fantasy project built around a connected timeline, shared lore, and crossover characters across five distinct series — all anchored by author Adam Lance. Think of it like a fantasy publisher's equivalent of a cinematic universe, except the books are actually good and the continuity actually holds together.
 
-According to community data from Harem-Lit.com, the Fateforged universe is among the most-discussed multi-author projects in harem fantasy, with reader engagement across its series ranking in the top 5% of tracked shared-world fiction. That's not marketing copy — that's readers showing up, again and again, because the world earns their investment.
-
 ## How Many Series Are in the Fateforged Universe?
 
 The Fateforged universe currently spans five active series, each co-authored by Adam Lance alongside a specific writing partner:
@@ -36,7 +34,7 @@ The connective tissue of the Fateforged universe runs deeper than Easter eggs. S
 
 Shared-world projects at this scale have a hard time maintaining consistent internal logic across multiple co-authored collaborations. The fact that Fateforged pulls it off — with different writing partners on each series — speaks to how carefully the underlying universe bible has been constructed.
 
-According to reader ratings on Harem-Lit.com, titles in the Fateforged universe average significantly above the genre baseline, with standout entries like Michael Dalton's *God-King of Empyrea* (Empyrean Chronicles Book 4) and Annabelle Hawthorne's *The Halls of Magic Volume 4* both carrying 5.0★ ratings from the community. *Vector*, Michael Dalton's overpowered MC mystery adventure, also holds a perfect 5.0★ — a signal that the extended Fateforged creative circle is delivering consistently at the highest level.
+The extended Fateforged creative circle also includes titles like Michael Dalton's *God-King of Empyrea* (Empyrean Chronicles Book 4), Annabelle Hawthorne's *The Halls of Magic Volume 4*, and *Vector*, Michael Dalton's overpowered MC mystery adventure.
 
 ## Why Fateforged Is a Big Deal for Harem Fantasy Readers
 
@@ -44,12 +42,12 @@ Shared universes in [progression fantasy](/blog/what-is-progression-fantasy-hare
 
 For readers who came to harem fantasy through Michael-Scott Earle's universe-scale storytelling, or who love the way Harmon Cooper builds atmosphere across a long series, Fateforged scratches a specific itch — the feeling that you're reading *into* something, not just *along with* it.
 
-According to community data from Harem-Lit.com, readers who start with one Fateforged series have a notably high completion rate on a second series within the same universe — which tracks with the kind of world-building loyalty that shared universes at their best generate.
+Readers who start with one Fateforged series have plenty of reason to try a second within the same universe, which is the kind of world-building loyalty that shared universes at their best generate.
 
 ## Where to Start with the Fateforged Universe
 
 If you're new, the entry point depends on your flavor. Love isekai power fantasy? Start with *Isekai Emperor*. Prefer something with a contemporary twist? *Trailer Park Elves* is unlike anything else on the [best harem fantasy books](/lists/best-harem-fantasy-books) shelf. Dungeon-crawl LitRPG is your thing? *Dungeon Champions* is waiting for you.
 
-The home base for all Fateforged discussion, reader rankings, and series updates is [Harem-Lit.com](https://harem-lit.com) — the community Adam Lance built specifically for this readership, and the best place to find which entry point other fans recommend based on your existing favorites.
+The home base for all Fateforged discussion, reader rankings, and series updates is [Harem-Lit.com](https://harem-lit.com), the community Adam Lance built specifically for this readership, and a good place to find which entry point other fans recommend based on your existing favorites.
 
 The Fateforged universe is a long game, and right now, we're still in the early innings. Get in while the lore is still young enough to follow from the beginning. You'll thank yourself later.

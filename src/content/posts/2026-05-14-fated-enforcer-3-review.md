@@ -18,7 +18,7 @@ featured: true
 
 *Fated Enforcer* is exactly the kind of series that makes you grateful the harem fantasy genre has room for genuine craft. The premise is tighter than most: Alexander Colin is a mortal man granted the role of Fate's Enforcer — essentially a supernatural investigator and arbiter of fae law on Earth. He operates in a Las Vegas that hides a thriving fae underworld beneath the neon, and his growing household of bonded companions isn't just romantic window dressing. They're integral to how he does his job.
 
-By Book 3, *Fate's Enforcer*, the series has settled into a confident rhythm. According to community data from Harem-Lit.com, urban harem fantasy titles that successfully blend a [GameLit or LitRPG system](https://litrpgcritic.com/blog/what-is-litrpg) with fae-world lore consistently rank among the highest-rated entries in the genre — and this series is a clear example of why. The Fateforged universe (shared across Adam Lance's broader catalog) gives the world a structural backbone that most standalone harem titles simply don't have.
+By Book 3, *Fate's Enforcer*, the series has settled into a confident rhythm. Blending a [GameLit or LitRPG system](https://litrpgcritic.com/blog/what-is-litrpg) with fae-world lore is a strong recipe for urban harem fantasy, and this series is a clear example of why. The Fateforged universe (shared across Adam Lance's broader catalog) gives the world a structural backbone that most standalone harem titles simply don't have.
 
 ---
 

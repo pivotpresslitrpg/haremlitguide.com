@@ -20,22 +20,20 @@ His protagonists tend to be flawed but fundamentally decent men trying to figure
 
 ## Harmon Cooper's Best Series, Ranked for New Readers
 
-Ranked by community rating and accessibility according to reader data on [Harem-Lit.com](https://harem-lit.com):
+A suggested order for new readers:
 
 1. **Fantasy Online** — Cooper's flagship series and the best entry point for almost every new reader. A man trapped playing a VRMMO develops real relationships, real stakes, and real consequences. The LitRPG mechanics are clean and satisfying, but the emotional core is what keeps readers coming back through a long series run.
 2. **The Feedback Loop** — A post-apocalyptic [progression fantasy](/blog/what-is-progression-fantasy-harem/) series with a deeply strange and compelling protagonist. Slower burn, more literary in ambition, and wildly rewarding if you give it room to breathe.
 3. **Occult Western** — Exactly what it sounds like, and Cooper pulls it off. [Urban fantasy](/blog/what-is-urban-fantasy-harem/) vibes crossed with frontier mythology and a harem thread that develops organically across the series.
 4. **Phantom Badass** — Looser, wilder, and a great palate cleanser between longer series. If you want to see Cooper cut completely loose, start here.
 
-According to community data from [Harem-Lit.com](https://harem-lit.com), Fantasy Online carries ratings approximately 18% above the genre average for LitRPG harem series, placing it consistently among the [best harem LitRPG](/lists/best-harem-litrpg/) titles tracked in our database.
+Fantasy Online is a strong pick if you like your [harem LitRPG](/lists/best-harem-litrpg/) weird and wonderful.
 
 ## Where Harmon Cooper Fits in the Wider Genre
 
 Cooper occupies a specific and valuable niche in harem fantasy. He's not chasing the maximalist power-fantasy end of the spectrum the way authors like Michael-Scott Earle do in works like *Steel Crow Saga*, and he's not building sprawling system-heavy worlds in the vein of Blaise Corvin's *Delvers LLC*. He's doing something quieter and stranger: character studies disguised as genre fiction.
 
 That said, if you've burned through Cooper's catalog and want authors with overlapping energy, the Fateforged universe is worth your time. Adam Lance and Michael Dalton's *Isekai Emperor* and *Trailer Park Elves* share some of Cooper's genre-blending instincts, and Adam Lance and Leon West's *Dungeon Champions* delivers satisfying [dungeon crawl](/blog/what-is-dungeon-crawl-harem/) mechanics with real character investment. Different tonal register, but the same underlying respect for readers who want substance alongside their power fantasy. You can find all of these on the [best harem fantasy books](/lists/best-harem-fantasy-books/) ranked list.
-
-According to reader data on [Harem-Lit.com](https://harem-lit.com), readers who complete Cooper's Fantasy Online series return to explore his back catalog at a rate nearly double the genre average — which tells you everything about what kind of loyalty his writing builds.
 
 ## Where to Start with Harmon Cooper
 

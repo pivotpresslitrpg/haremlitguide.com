@@ -28,7 +28,7 @@ By Book 3, that ambition has teeth. Thomas controls multiple settlements, comman
 
 The opening chapter of *Brats and Dynasties* drops us straight into a prophetic chess-dream sequence that functions as a masterclass in efficient fantasy worldbuilding. Thomas watches shadowy players — potentially the Fates themselves — move pieces across a grand board while King Reginald smirks from across the table. It's atmospheric, genuinely unsettling, and does real narrative work: we learn about the Chaos Core threat, Reginald's hidden patron, and Thomas's strategic blind spots, all before page twenty.
 
-That balance between the mechanical and the mythic is where Lance and Dalton consistently earn their stars. The character sheets, settlement status dashboards, and experience tallies never feel like padding — they feel like the actual stakes. When the *Lotta Tot* capital sits at "Overwhelmingly Happy" and that happiness translates directly into population efficiency and troop effectiveness, the game layer isn't decoration. It's the point. According to community data from Harem-Lit.com, empire-building [progression fantasy](/blog/what-is-progression-fantasy-harem/) hybrids with consistent LitRPG mechanics score roughly 18% higher in long-term reader retention than titles that treat their systems as set dressing — and *Isekai Emperor* demonstrates exactly why.
+That balance between the mechanical and the mythic is where Lance and Dalton consistently earn their stars. The character sheets, settlement status dashboards, and experience tallies never feel like padding — they feel like the actual stakes. When the *Lotta Tot* capital sits at "Overwhelmingly Happy" and that happiness translates directly into population efficiency and troop effectiveness, the game layer isn't decoration. It's the point. Empire-building [progression fantasy](/blog/what-is-progression-fantasy-harem/) hybrids work best when their systems are more than set dressing, and *Isekai Emperor* demonstrates exactly why.
 
 ---
 
@@ -50,7 +50,7 @@ Readers coming from **Harmon Cooper**'s *Fantasy Online* or **Blaise Corvin**'s 
 
 Within the broader **Fateforged** universe, the series shares Adam Lance's DNA with titles like *King of the Fae Islands* (Lance with **Annabelle Hawthorne**) and *Isle of the Amazonian Elves* (Lance with **Leon West**), but *Isekai Emperor* is the most mechanically complex of the group — the one that most fully commits to the city-building simulation alongside its romance.
 
-According to reader ratings on Harem-Lit.com, *Isekai Emperor* holds one of the stronger completion rates among active isekai harem series — a meaningful data point in a genre where series abandonment is common. Book 3 should be the capstone that cements that reputation.
+Series abandonment is common in this genre, and Book 3 gives readers a capstone worth finishing for.
 
 ---
 

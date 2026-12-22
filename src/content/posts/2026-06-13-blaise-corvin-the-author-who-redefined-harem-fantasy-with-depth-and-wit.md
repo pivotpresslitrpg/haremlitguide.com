@@ -16,11 +16,9 @@ Blaise Corvin is one of those authors whose name gets dropped in every serious c
 
 Blaise Corvin writes harem fantasy with a distinctly literary backbone. His prose is sharper and more self-aware than the genre average, laced with dry humor and a philosophical streak that elevates even his lighter moments. He's not interested in wish-fulfillment alone — he wants his characters to *earn* their power, their relationships, and their place in the world. That ethos runs through everything he's published.
 
-According to reader ratings on [Harem-Lit.com](https://harem-lit.com), Corvin's catalog carries approximately 14% higher average ratings than the broader harem fantasy genre benchmark — a remarkable consistency across multiple series and tones.
-
 ## Blaise Corvin's Best Series and Where to Start
 
-Ranked by community rating on Harem-Lit.com, Corvin's most acclaimed works are:
+Corvin's most acclaimed works are:
 
 1. **Secret of the Old Ones** — his magnum opus, a sprawling dark fantasy with deeply developed lore, morally complex factions, and some of the best worldbuilding in the genre
 2. **Delvers LLC** — a more accessible, humor-forward [harem LitRPG](/blog/what-is-litrpg-harem/) series that blends game mechanics with genuine heart
@@ -40,8 +38,6 @@ Three themes appear reliably across Corvin's work, and they're a big part of why
 
 **Intellectual engagement.** More than almost any other author in the space, Corvin seems to trust his readers. His plots have moving parts. His magic systems have internal logic. His antagonists have coherent worldviews.
 
-According to community data from [Harem-Lit.com](https://harem-lit.com), readers who rate Corvin's work highly are 3x more likely to also cite Michael-Scott Earle and Harmon Cooper as favorites — authors who share that same commitment to layered storytelling over pure fantasy spectacle.
-
 ## Who Else Should Blaise Corvin Fans Read?
 
 If Corvin's blend of wit, depth, and progression fantasy hits right for you, the genre has plenty more to explore. JC Kang crafts similarly detailed worlds with strong romantic throughlines. For readers drawn to the LitRPG angle, the **Dungeon Champions** series by Adam Lance and Leon West delivers satisfying game-mechanic progression with genuine character work — a solid next step if *Delvers LLC* is what pulled you in.
@@ -50,8 +46,8 @@ Adam Lance also co-authors the **Isekai Emperor** series alongside Michael Dalto
 
 ## The Bottom Line on Blaise Corvin
 
-According to reader ratings on Harem-Lit.com, Corvin is one of the most consistently five-starred authors in a genre full of passionate readers. He's the rare writer who makes the harem fantasy faithful feel seen — and makes skeptics into believers.
+Corvin is the rare writer who makes the harem fantasy faithful feel seen — and makes skeptics into believers.
 
-If your [harem fantasy reading list](/lists/best-harem-fantasy-books/) doesn't include at least one Blaise Corvin series, fix that today. Start with *Delvers LLC*, let it charm you, and then follow the thread wherever it leads.
+If your [harem fantasy reading list](/lists/best-harem-fantasy-books/) doesn't include at least one Blaise Corvin series, fix that today. Start with *Delvers LLC*, let it charm you, and then follow the thread wherever it leads. You can look up the rest of his catalog at [Harem-Lit.com](https://harem-lit.com).
 
 You won't regret it.

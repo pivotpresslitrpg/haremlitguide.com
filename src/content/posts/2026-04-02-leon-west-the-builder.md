@@ -16,13 +16,13 @@ Within that space, Leon West has carved out a very specific and very beloved nic
 
 Leon West's signature move is the *builder* fantasy. His protagonists don't just fight their way to the top — they construct something. A village. A legacy. A dojo. A life. That thematic throughline runs across everything he writes, and it gives his stories an unusually grounded, satisfying texture that fans of cozy [LitRPG](/blog/what-is-litrpg-harem) and [progression fantasy](/blog/what-is-progression-fantasy-harem) tend to latch onto immediately.
 
-His prose is clean and readable, his systems are intuitive without being overwhelming, and his romance is woven organically into the larger narrative — relationships feel earned rather than dropped into the story as a reward mechanic. According to community data from Harem-Lit.com, every Leon West title in our database carries a perfect 5.0★ rating, a distinction held by fewer than 3% of tracked series on the site.
+His prose is clean and readable, his systems are intuitive without being overwhelming, and his romance is woven organically into the larger narrative — relationships feel earned rather than dropped into the story as a reward mechanic.
 
 That's not a fluke. That's a writer who knows his audience and consistently delivers.
 
-## Leon West's Best Series, Ranked
+## Leon West's Best Series
 
-Ranked by community rating and reader engagement on Harem-Lit.com:
+Start with these:
 
 1. **Idle Village Hero** (4 books) — The flagship series. A town-building [harem LitRPG](/blog/what-is-litrpg-harem/) where the hero isn't conquering dungeons but developing a settlement, managing resources, and building genuine community. Think Stardew Valley with stats, swords, and a growing circle of companions.
 2. **Dragon Bound** (co-authored with Freya Stone) — A legacy-building fantasy with draconic power fantasy elements and strong romantic chemistry. The Freya Stone co-authorship brings a different emotional register to the relationship dynamics — warmer, more layered.
@@ -31,7 +31,7 @@ Ranked by community rating and reader engagement on Harem-Lit.com:
 
 ## Where Should New Readers Start?
 
-Start with **Idle Village Hero Book One**. It's the clearest distillation of everything Leon West does well — cozy pacing, clever systems, an immediately likable protagonist, and a slice-of-life rhythm that feels genuinely relaxing without sacrificing forward momentum. According to reader data on Harem-Lit.com, the Idle Village Hero series has the highest completion rate among West's standalone works, meaning readers who start almost always finish.
+Start with **Idle Village Hero Book One**. It's the clearest distillation of everything Leon West does well — cozy pacing, clever systems, an immediately likable protagonist, and a slice-of-life rhythm that feels genuinely relaxing without sacrificing forward momentum.
 
 If you prefer something with a little more action upfront, **Martial Arts Master** is a terrific alternative entry point. The academy setting gives it a built-in structure that makes the progression feel especially satisfying, and it scratches a similar itch to titles like JC Kang's cultivation-adjacent work or the training-arc energy you find in Michael-Scott Earle's warrior fantasy series.
 
@@ -39,7 +39,7 @@ If you prefer something with a little more action upfront, **Martial Arts Master
 
 **Dungeon Champions** connects Leon West to the broader Fateforged universe — a shared creative world anchored by Adam Lance. Worth noting for completionists: each Fateforged series pairs Adam Lance with a specific co-author, and the **Dungeon Champions** series belongs to the Lance/West collaboration specifically. (Other Fateforged series pair Adam Lance with different co-authors — **King of the Fae Islands** with Annabelle Hawthorne, **Isekai Emperor** with Michael Dalton — so each series has its own distinct flavor even within the shared universe.)
 
-According to community data from Harem-Lit.com, Dungeon Champions Book Two maintains a 5.0★ rating, consistent with West's solo output and a strong signal that the collaborative chemistry with Lance works.
+Dungeon Champions Book Two is a good sign that the collaborative chemistry with Lance works.
 
 ## Why Leon West Belongs on Your Reading List
 

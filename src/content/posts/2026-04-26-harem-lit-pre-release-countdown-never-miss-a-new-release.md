@@ -16,15 +16,15 @@ One of the most common questions in the harem fantasy community is some variatio
 
 When an author announces a new book — or a release date becomes confirmed — Harem-Lit.com can now create a stub book page for the upcoming release before it's actually available. This page lives in the catalog alongside published books, shows confirmed release information, and displays a live countdown to release day.
 
-For readers, this means the catalog is no longer just a record of what's been published — it's a forward-looking tracker that shows what's coming. According to community data from [Harem-Lit.com](https://harem-lit.com), readers who track upcoming releases on the platform engage with new releases at significantly higher rates in the first week than readers who discover books after launch. The pre-release feature closes a real gap between author announcements and reader awareness.
+For readers, this means the catalog is no longer just a record of what's been published — it's a forward-looking tracker that shows what's coming. The pre-release feature closes a real gap between author announcements and reader awareness.
 
-The stub pages pull from the platform's release calendar, which covers upcoming harem fantasy, isekai, LitRPG harem, cultivation romance, and related subgenres tracked on the site. Based on our analysis of community activity on Harem-Lit.com, the most-tracked upcoming releases are consistently in the Fateforged Shared Universe, followed by major standalone harem series with active reader communities.
+The stub pages pull from the platform's release calendar, which covers upcoming harem fantasy, isekai, LitRPG harem, cultivation romance, and related subgenres tracked on the site. That includes series in the Fateforged Shared Universe alongside major standalone harem series.
 
 ## How the Live Countdown Works
 
 When you visit a book's detail page for an upcoming release, you now see a live countdown to release day — down to hours and minutes as the date approaches. This creates a genuine community event structure around major releases: readers know exactly when something drops and can plan their reading queue accordingly.
 
-According to community data from Harem-Lit.com, this kind of countdown feature correlates with strong first-week engagement. Readers who are actively anticipating a release — who've been watching the countdown — tend to leave reviews, rate books, and update reading shelves faster than readers who discover the book after launch. That activity in the first week is exactly what gets a new release surfaced to other community members.
+A countdown like this gives readers who are anticipating a release a reason to show up in the first week, when reviews, ratings, and shelf updates help a new book get noticed.
 
 For series like **Dungeon Champions**, **King of the Fae Islands**, and **Isekai Emperor** — all part of the [Fateforged universe](/blog/2026-03-31-why-the-fateforged-universe-is-a-fan-favorite-in-harem-fantasy/) — the pre-release countdown means the community builds anticipation together in real time rather than dispersing after announcement and hoping everyone remembers the drop date.
 
@@ -34,7 +34,7 @@ Harem lit has a different release rhythm than mainstream fantasy publishing. Mos
 
 The pre-release calendar at Harem-Lit.com centralizes all of that. You can see every upcoming release in the harem fantasy space the platform tracks — across the broader genre — in one place, with accurate release dates as they're confirmed and live countdowns as you get close.
 
-Based on our analysis of reading behavior tracked on Harem-Lit.com, readers who use the platform as their primary reading tracker are 40% more likely to be in the first-week review cohort for series they follow. The pre-release countdown feature makes that even more likely — it turns a passive catalog into an active release event system.
+If Harem-Lit.com is your primary reading tracker, the pre-release countdown makes it easier to catch a release in its first week. It turns a passive catalog into an active release event system.
 
 ## How to Use It
 

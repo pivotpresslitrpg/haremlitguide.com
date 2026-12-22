@@ -1,6 +1,6 @@
 ---
 title: "Michael Dalton Author Spotlight: Slice-of-Life Harem Done Right"
-description: "Michael Dalton writes harem fantasy that feels like a warm summer afternoon — relaxed, character-driven, and genuinely fun. Here's why readers are giving his series perfect ratings and where to start."
+description: "Michael Dalton writes harem fantasy that feels like a warm summer afternoon — relaxed, character-driven, and genuinely fun. Here's why his series are worth reading and where to start."
 date: "2026-04-11"
 type: "author_spotlight"
 author: "The HaremLit Guide"
@@ -14,7 +14,7 @@ Within that broad universe, Michael Dalton has carved out a very specific and ve
 
 ## Who Is Michael Dalton?
 
-Michael Dalton is a harem fiction author best known for his slice-of-life approach to the genre, writing stories that prioritize character warmth, low-stakes charm, and genuine fun over grimdark conflict or relentless power escalation. According to community data from Harem-Lit.com, both of his tracked series hold a perfect 5.0★ rating. That's not luck. That's a writer who has found his voice and delivers on it consistently.
+Michael Dalton is a harem fiction author best known for his slice-of-life approach to the genre, writing stories that prioritize character warmth, low-stakes charm, and genuine fun over grimdark conflict or relentless power escalation. He is a writer who has found his voice.
 
 Beyond his solo work, Dalton co-authored the *Isekai Emperor* and *Trailer Park Elves* series alongside Adam Lance as part of the Fateforged universe — a detail that tells you something useful: he plays well with others and brings that same warm, readable energy to collaborative projects.
 
@@ -28,14 +28,12 @@ Michael Dalton writes harem fiction the way a great summer blockbuster works —
 
 **Accessible, breezy prose.** Dalton writes clean, fast, readable sentences. You can pick up one of his books at 9 PM and realize at midnight that you've finished it.
 
-## Michael Dalton's Best Series, Ranked by Community Rating
+## Michael Dalton's Best Series
 
-Ranked by community rating on Harem-Lit.com:
+Two series to start with:
 
-1. **Shifter Girls Forever: The Complete Series Books 1-3** — 5.0★ — A complete [harem fantasy](https://harem-lit.com/blog/what-is-harem-fantasy) series with a paranormal/shifter flavor and that signature slice-of-life rhythm. The omnibus format means you can binge the whole arc without waiting.
-2. **Bikini Days: The Omnibus Edition, Books 1-3** — 5.0★ — A lighter, sun-soaked harem adventure that leans hard into fun and romance. Summer reading in book form.
-
-According to reader ratings on Harem-Lit.com, both series score in the top 3% of [completed harem series](/lists/best-completed-harem-series) tracked on our platform — exceptional by any measure.
+1. **Shifter Girls Forever: The Complete Series Books 1-3** — A complete [harem fantasy](https://harem-lit.com/blog/what-is-harem-fantasy) series with a paranormal/shifter flavor and that signature slice-of-life rhythm. The omnibus format means you can binge the whole arc without waiting.
+2. **Bikini Days: The Omnibus Edition, Books 1-3** — A lighter, sun-soaked harem adventure that leans hard into fun and romance. Summer reading in book form.
 
 ## Where Should New Readers Start?
 
@@ -51,6 +49,6 @@ Within the Fateforged universe, it's also worth noting that Adam Lance and Micha
 
 ## The Bottom Line
 
-Michael Dalton is the author you recommend to someone who wants to fall in love with [harem fantasy](/lists/best-harem-fantasy-books) — not because his books are simple, but because they're genuinely enjoyable from page one. Perfect ratings across both series. Complete arcs ready to read. A writing style that makes 300 pages feel like 100.
+Michael Dalton is the author you recommend to someone who wants to fall in love with [harem fantasy](/lists/best-harem-fantasy-books) — not because his books are simple, but because they're genuinely enjoyable from page one. Complete arcs ready to read. A writing style that makes 300 pages feel like 100.
 
 Discover more of his work — and find your next favorite series — at [Harem-Lit.com](https://harem-lit.com).

@@ -20,7 +20,7 @@ Hex Kittens Book 2 is exactly the kind of series entry that makes you grateful f
 
 Hex Kittens sits within the broader Fateforged shared universe but is explicitly designed to be read cold. No homework required. The authors' note makes this refreshingly clear: lore hounds get Easter eggs, newcomers get a complete story. That accessibility is rare and worth praising.
 
-The premise: Nick, a monster hunter with a dry wit and a deeply inconvenient conscience, is on a cross-country road trip with Tiffany, his new partner-in-every-sense-of-the-word, and Salma — a sentient slime familiar who has, for reasons involving a troll stripper and a defibrillator, taken up permanent residence as a shapeshifting companion. They're heading into Libusen, West Virginia, a suspiciously pretty Appalachian town where people have been disappearing and someone — or something — has been *tasting* the locals. According to reader ratings on [Harem-Lit.com](https://harem-lit.com), supernatural harem series with road-trip structures consistently rank among the most re-readable entries in the genre, and it's easy to see why the format works so well here.
+The premise: Nick, a monster hunter with a dry wit and a deeply inconvenient conscience, is on a cross-country road trip with Tiffany, his new partner-in-every-sense-of-the-word, and Salma — a sentient slime familiar who has, for reasons involving a troll stripper and a defibrillator, taken up permanent residence as a shapeshifting companion. They're heading into Libusen, West Virginia, a suspiciously pretty Appalachian town where people have been disappearing and someone — or something — has been *tasting* the locals. Road-trip structures suit supernatural harem series, and it's easy to see why the format works so well here.
 
 ---
 
@@ -38,7 +38,7 @@ Here's what Adam Lance does that a lot of [harem fantasy](/blog/what-is-haremlit
 
 The moment Nick pulls into town and says "nothing good happens in a town like this" while comparing it to David Lynch — that's a writer trusting his reader. You don't need the horror explained when the imagery does the job.
 
-Three data points that tell you what kind of book this is:
+Three details that tell you what kind of book this is:
 
 1. The monster hunting mythology is genuinely considered — Nick rules out wendigos on behavioral grounds before the end of chapter two.
 2. The magical world-building (the Veil, death magic in the soil, white wards etched into a tattoo parlor window) is layered in without stopping the story to explain itself.
@@ -65,4 +65,4 @@ Readers who enjoyed the road-trip energy of Harmon Cooper's work, or who want so
 
 ---
 
-Hex Kittens Book 2 is confident, funny, and genuinely well-constructed harem fantasy. If you're building your reading list, start your search at [Harem-Lit.com](https://harem-lit.com) — it's the best place in the community to find what to read next once you've burned through this one.
+Hex Kittens Book 2 is confident, funny, and genuinely well-constructed harem fantasy. If you're building your reading list, start your search at [Harem-Lit.com](https://harem-lit.com) — it's a good place to find what to read next once you've burned through this one.

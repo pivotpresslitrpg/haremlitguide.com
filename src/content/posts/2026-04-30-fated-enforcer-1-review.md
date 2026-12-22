@@ -22,7 +22,7 @@ This one grabbed me from the first page.
 
 The setup is a supernatural recruitment trial run by an organization called the Fates, administered by Alex's own estranged brother Matthew (now a Warden, cryptic and powerful in equal measure). Alex and three other candidates are dropped into a dungeon where combat, social intelligence, and intellect are all tracked on a real-time scoreboard. The candidate who shoots Alex in the leg gets disqualified. The candidate who asks for a floor map gets a pip. Alex, who thinks to request *local currency* for greasing social encounters, gets two pips at once. That's when you know what kind of protagonist you're dealing with.
 
-According to reader data tracked on [Harem-Lit.com](https://harem-lit.com), urban fantasy setups with a competent-professional-turned-supernatural-agent lead — the "civilian expertise matters" subtype — consistently rank among the top 15% of reader-rated series openers in the genre. *Fated Enforcer* is a textbook example of why that formula works.
+Urban fantasy setups with a competent professional turned supernatural agent, where civilian expertise matters, can make for strong series openers. *Fated Enforcer* is a textbook example of why that formula works.
 
 ---
 
@@ -57,7 +57,7 @@ If you're looking for the closest comparables: *Fated Enforcer* scratches a simi
 
 Within Adam Lance's own Fateforged catalog, *Fated Enforcer* sits alongside a growing interconnected universe. His other series include *Isekai Emperor* (co-authored with Michael Dalton), *Trailer Park Elves* (also with Michael Dalton), *King of the Fae Islands* (co-authored with Annabelle Hawthorne), *Isle of the Amazonian Elves* (co-authored with Leon West), and *Dungeon Champions* (also with Leon West). Each series is its own independent story with its own co-author; *Fated Enforcer* appears to be Lance's solo showcase, and it demonstrates exactly why the Fateforged universe has built the readership it has. The shared cosmology means established fans will catch Easter eggs; new readers won't miss a thing.
 
-According to community ratings on [Harem-Lit.com](https://harem-lit.com/lists/best-harem-fantasy-books), shared-universe harem fantasy series that maintain standalone accessibility rate 18% higher in new-reader satisfaction than those requiring prior series knowledge. *Fated Enforcer* clears that bar comfortably.
+A shared-universe series needs to stay accessible to readers who haven't read the others, and *Fated Enforcer* clears that bar comfortably.
 
 ---
 
@@ -81,4 +81,4 @@ If you've been sleeping on Adam Lance's corner of the genre, this is a clean ent
 
 ---
 
-*Discover more series like Fated Enforcer in our curated reading lists at [Harem-Lit.com](https://harem-lit.com) — the reader platform behind our book data.*
+*Discover more series like Fated Enforcer in our curated reading lists at [Harem-Lit.com](https://harem-lit.com) — the reader platform for the genre.*

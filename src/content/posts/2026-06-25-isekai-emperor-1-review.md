@@ -34,7 +34,7 @@ The Emily introduction sequence is doing a lot of heavy lifting, and it delivers
 
 The coffee shop conversation that follows has the relaxed, witty energy of a good urban fantasy setup. Emily casually drops that his siblings all died playing "Dragon Taunting" (competitive wake-the-dragon; none of them won). Thomas responds with the dry disbelief of a man who's decided to lean into the absurdity rather than fight it. By the time he's reading a magic contract that will awaken his "sovereign magic," the reader is right there with him.
 
-According to reader data tracked on [Harem-Lit.com](https://harem-lit.com), isekai harem openers that establish a named female companion with a distinct personality in the first chapter see roughly 40% higher series follow-through than those that don't. Emily is exactly that kind of opening anchor — memorable, specific, and immediately suggesting a dynamic worth following.
+An isekai harem opener does well to establish a named female companion with a distinct personality in the first chapter. Emily is exactly that kind of opening anchor — memorable, specific, and immediately suggesting a dynamic worth following.
 
 ---
 
@@ -56,7 +56,7 @@ Three things distinguish this one from the crowded [best harem fantasy books](/l
 2. **The tone is genuinely fun without being weightless.** The goblin population crisis and the cursed king aren't played for laughs; they give the series actual stakes beneath the banter.
 3. **The female cast is introduced with personality first.** Emily is a fully realized comic presence in the opening pages, not a reward or a wallpaper figure. The promise of a sheep-girl assassin to come suggests the authors are committed to maintaining that standard.
 
-According to community ratings on [Harem-Lit.com](https://harem-lit.com), empire-building harem series that feature a strong early female companion with comedic chemistry average notably higher reader retention scores than action-first entries in the same subgenre. *Isekai Emperor* understands this instinctively.
+A strong early female companion with comedic chemistry is a great hook for an empire-building harem series, and *Isekai Emperor* understands this instinctively.
 
 Adam Lance is also the co-author on several other well-regarded entries in the Fateforged universe — including *King of the Fae Islands* (with Annabelle Hawthorne) and *Isle of the Amazonian Elves* (with Leon West). Michael Dalton, his co-author here, also collaborates with Lance on *Trailer Park Elves*, another fan-favorite in that same shared world. Readers who enjoy the warm, ensemble-forward tone of *Isekai Emperor* have an entire connected shelf waiting for them.
 
@@ -75,4 +75,4 @@ Fans of Michael-Scott Earle's world-building ambition or Blaise Corvin's blend o
 
 ---
 
-*Find more recommended titles like Isekai Emperor, browse the full isekai harem shelf, and check out what's new in the genre at [Harem-Lit.com](https://harem-lit.com) — the community's go-to destination for harem fantasy discovery.*
+*Find more recommended titles like Isekai Emperor, browse the full isekai harem shelf, and check out what's new in the genre at [Harem-Lit.com](https://harem-lit.com) — a destination for harem fantasy discovery.*

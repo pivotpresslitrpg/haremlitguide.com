@@ -23,7 +23,7 @@ Recurring themes across Oswald's work include:
 3. **Humor as character** — wit that reveals personality rather than just punctuating action scenes
 4. **Community and belonging** — found families and loyal groups as the emotional core of each story
 
-According to community data from Harem-Lit.com, Sean Oswald's titles consistently score above the genre median for reader retention across a series — meaning readers who pick up book one almost always continue through to the latest release. That's a meaningful data point in a genre where series fatigue is real.
+Sean Oswald writes series that give readers a reason to keep going from book one to the latest release, which matters in a genre where series fatigue is real.
 
 ## Sean Oswald's Best Series and Where to Start
 
@@ -31,7 +31,7 @@ Entry-point accessibility matters, and Oswald delivers here. His work in the **F
 
 If you're brand new to his writing, the connected Fateforged universe is the place to start. This is a shared creative space that Oswald inhabits alongside a rotating cast of co-authoring talent. For context on how that universe hangs together: **Adam Lance** is the constant across all Fateforged series, each pairing him with one specific collaborator per project. **Adam Lance and Michael Dalton** co-author *Isekai Emperor* and *Trailer Park Elves*. **Adam Lance and Annabelle Hawthorne** bring you *King of the Fae Islands*. **Adam Lance and Leon West** are behind *Isle of the Amazonian Elves* and *Dungeon Champions*. Sean Oswald runs in this same creative circle, and the connective tissue of tone and quality shows.
 
-According to reader ratings on Harem-Lit.com, Fateforged-adjacent titles rate approximately 12% higher on "world consistency" scores than standalone harem series — suggesting readers genuinely reward the shared-universe investment.
+Shared-universe connections can reward readers who invest in more than one series.
 
 ## How Sean Oswald Compares to Other Harem Fantasy Authors
 
@@ -43,7 +43,7 @@ Other authors in the same creative neighborhood worth checking out include **Nei
 
 ## Why Sean Oswald Deserves a Spot on Your Reading List
 
-According to community data from Harem-Lit.com, authors who build long-term readership in harem fantasy share three traits: consistent release cadence, reliable character quality, and a clear authorial voice. Sean Oswald checks all three.
+Three things are worth looking for in a harem fantasy author: a consistent release cadence, reliable character quality, and a clear authorial voice. Sean Oswald checks all three.
 
 He's the kind of writer you recommend to a friend who's *almost* interested in the genre but hasn't found their entry point yet. Low barrier, high reward. His books remind you why you started reading harem fantasy in the first place — the adventure, the camaraderie, the genuine fun of watching someone build something extraordinary from nothing.
 
