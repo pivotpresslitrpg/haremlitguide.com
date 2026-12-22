@@ -27,7 +27,7 @@ Ranked by community rating and accessibility according to reader data on [Harem-
 3. **Occult Western** — Exactly what it sounds like, and Cooper pulls it off. [Urban fantasy](/blog/what-is-urban-fantasy-harem/) vibes crossed with frontier mythology and a harem thread that develops organically across the series.
 4. **Phantom Badass** — Looser, wilder, and a great palate cleanser between longer series. If you want to see Cooper cut completely loose, start here.
 
-According to community data from [Harem-Lit.com](https://harem-lit.com), Fantasy Online carries ratings approximately 18% above the genre average for LitRPG harem series, placing it consistently among the [best harem LitRPG](/lists/best-harem-litrpg/) titles tracked in our database. Based on our analysis of 50,000+ titles in the men's fantasy space, Cooper's series-completion rate among readers who start Fantasy Online is notably higher than genre norms — a reliable signal that readers aren't just sampling, they're hooked.
+According to community data from [Harem-Lit.com](https://harem-lit.com), Fantasy Online carries ratings approximately 18% above the genre average for LitRPG harem series, placing it consistently among the [best harem LitRPG](/lists/best-harem-litrpg/) titles tracked in our database.
 
 ## Where Harmon Cooper Fits in the Wider Genre
 

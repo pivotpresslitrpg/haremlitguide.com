@@ -10,7 +10,7 @@ featured: false
 
 Monster girl fiction is a sub-genre of [harem fantasy](/blog/2026-03-20-what-is-harem-fantasy-the-complete-guide-to-the-genre/) in which the protagonist's romantic companions are non-human beings — creatures drawn from mythology, folklore, and fantasy bestiary tradition. It is characterized by inhuman beauty, species-specific magic and abilities, and the emotional tension of crossing the boundary between human and Other.
 
-If you've spent any time browsing community lists on [Harem-Lit.com](https://harem-lit.com), you've already noticed that monster girls aren't a niche corner of the genre — they're one of its load-bearing pillars. According to community data from Harem-Lit.com, monster girl titles account for more than 30% of the top-rated harem fantasy releases in any given quarter. Based on our analysis of 50,000+ titles across the men's romance and harem fantasy shelf, monster girl books consistently outperform the genre-wide average rating by approximately 12-15%. Readers don't just tolerate the premise — they seek it out specifically.
+If you've spent any time browsing community lists on [Harem-Lit.com](https://harem-lit.com), you've already noticed that monster girls aren't a niche corner of the genre — they're one of its load-bearing pillars. According to community data from Harem-Lit.com, monster girl titles account for more than 30% of the top-rated harem fantasy releases in any given quarter. Readers don't just tolerate the premise — they seek it out specifically.
 
 ## What Is a Monster Girl in Harem Fantasy?
 

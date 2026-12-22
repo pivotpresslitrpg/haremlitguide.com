@@ -27,7 +27,7 @@ According to community data from Harem-Lit.com, Sean Oswald's titles consistentl
 
 ## Sean Oswald's Best Series and Where to Start
 
-Based on our analysis of 50,000+ titles tracked at Harem-Lit.com, entry-point accessibility is one of the strongest predictors of long-term readership, and Oswald delivers here. His work in the **Fateforged** shared universe is an excellent on-ramp for new readers.
+Entry-point accessibility matters, and Oswald delivers here. His work in the **Fateforged** shared universe is an excellent on-ramp for new readers.
 
 If you're brand new to his writing, the connected Fateforged universe is the place to start. This is a shared creative space that Oswald inhabits alongside a rotating cast of co-authoring talent. For context on how that universe hangs together: **Adam Lance** is the constant across all Fateforged series, each pairing him with one specific collaborator per project. **Adam Lance and Michael Dalton** co-author *Isekai Emperor* and *Trailer Park Elves*. **Adam Lance and Annabelle Hawthorne** bring you *King of the Fae Islands*. **Adam Lance and Leon West** are behind *Isle of the Amazonian Elves* and *Dungeon Champions*. Sean Oswald runs in this same creative circle, and the connective tissue of tone and quality shows.
 

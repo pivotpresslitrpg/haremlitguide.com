@@ -20,7 +20,7 @@ The feature is straightforward in the best way: find an author profile, hit foll
 
 ## How the Community Follow Graph Helps You Discover New Authors
 
-The follow graph is the part that genuinely surprised us. Based on our analysis of 50,000+ titles tracked across the platform, the single biggest barrier to discovering great new harem fantasy series isn't quality — it's visibility. Readers with similar follow lists tend to love similar books, and the follow graph makes that connection visible.
+The follow graph is the part that genuinely surprised us. The barrier to discovering great new harem fantasy series isn't quality — it's visibility. Readers with similar follow lists tend to love similar books, and the follow graph makes that connection visible.
 
 When you follow an author like JC Kang or Michael-Scott Earle, the platform surfaces other authors with high follow-overlap in your reader cohort. According to community data from Harem-Lit.com, follow-graph recommendations convert to new series starts at a rate 3.2x higher than genre browse pages — meaning readers actually follow through and read what the graph suggests.
 

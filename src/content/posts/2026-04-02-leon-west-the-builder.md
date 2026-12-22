@@ -43,7 +43,7 @@ According to community data from Harem-Lit.com, Dungeon Champions Book Two maint
 
 ## Why Leon West Belongs on Your Reading List
 
-Based on our analysis of 50,000+ titles tracked across Harem-Lit.com, authors who sustain perfect community ratings across four or more distinct series represent a remarkably small group. Leon West sits in that company alongside names like Blaise Corvin, Harmon Cooper, and J.S. Devivre — writers who've built genuine reader loyalty through consistent quality rather than a single breakout title.
+Leon West belongs alongside names like Blaise Corvin, Harmon Cooper, and J.S. Devivre — writers who've built genuine reader loyalty through consistent quality rather than a single breakout title.
 
 What sets West apart is tone. In a genre that often skews toward high-intensity power fantasy, he writes stories that feel *livable*. His worlds are places you want to stay in. His characters are people you'd want in your corner. And his romances develop with a patience that makes the payoffs genuinely feel earned.
 

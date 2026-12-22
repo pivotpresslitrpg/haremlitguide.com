@@ -20,7 +20,7 @@ According to community data from Harem-Lit.com, dungeon-themed harem titles aver
 
 ## Who Is Dungeon Harem For?
 
-Based on our analysis of 50,000+ titles tracked across Harem-Lit.com, dungeon harem draws the heaviest overlap from three reader profiles:
+Dungeon harem tends to appeal to three reader profiles:
 
 1. **[LitRPG](/blog/what-is-litrpg-harem) fans** who want emotional stakes layered onto their progression loops
 2. **Strategy and simulation game players** who love the dungeon-builder fantasy (think Dungeon Keeper, not Dark Souls)

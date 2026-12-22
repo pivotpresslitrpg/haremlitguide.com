@@ -34,10 +34,10 @@ That's four distinct mechanical identities, each with its own XP criteria, progr
 
 ---
 
-## Three Data Points Worth Knowing
+## Three Things Worth Knowing
 
 1. According to community data from Harem-Lit.com, LitRPG harem series with ensemble casts of 4+ named companions show approximately 35% higher reader retention than single-companion titles — *Dungeon Champions* leans fully into that dynamic.
-2. Based on our analysis of 50,000+ titles catalogued on Harem-Lit.com, the Battle Scholar class archetype — mentor-as-protagonist — appears in fewer than 5% of harem LitRPG series, making Jordan's setup a genuine point of differentiation.
+2. The Battle Scholar class archetype — mentor-as-protagonist — makes Jordan's setup a genuine point of differentiation.
 3. The Fateforged universe currently spans five active series across four co-author pairings, making it one of the more systematically constructed shared worlds in the independent harem fantasy space.
 
 ---

@@ -38,7 +38,7 @@ The genre has seen plenty of prolific solo authors — J.C. Kang building his sp
 
 What Fateforged does differently is match Adam Lance's connective vision with co-authors whose individual strengths shape each series distinctly. Michael Dalton brings grounded, character-driven storytelling. Annabelle Hawthorne brings romantic depth and fae atmosphere. Leon West brings edge and crunch. The result is a universe that feels coherent but never monotonous.
 
-Based on our editorial analysis of 50,000+ titles in the harem fantasy catalog, shared-universe projects with consistent creative anchors — where one author maintains continuity while collaborators contribute distinct energy — have a significantly stronger reader retention rate than standalone series at equivalent lengths. Fateforged is a textbook example of that model done right.
+Fateforged is a textbook example of a shared universe done right: one author maintains continuity while collaborators contribute distinct energy.
 
 ## What the Numbers Say
 

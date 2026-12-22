@@ -18,7 +18,7 @@ The Fateforged universe is a shared harem fantasy setting spanning five intercon
 
 At the center of it all is **Adam Lance** — the pen name of Aaron Renfroe, founder of [Harem-Lit.com](https://harem-lit.com) and the connective tissue of the entire project. Every Fateforged series carries Adam Lance as a co-author, each paired with a different collaborator who brings their own voice and strengths. The result is a universe that feels cohesive without feeling repetitive.
 
-According to community data from Harem-Lit.com, the Fateforged universe is among the most-discussed shared-world projects in harem fantasy, with reader threads tracking crossover appearances and timeline placement across all five series. Based on our analysis of 50,000+ titles in the genre, interconnected shared universes of this scale remain genuinely rare in harem fiction — which is a big part of why this one has developed such a dedicated following.
+According to community data from Harem-Lit.com, the Fateforged universe is among the most-discussed shared-world projects in harem fantasy, with reader threads tracking crossover appearances and timeline placement across all five series. Interconnected shared universes of this scale remain genuinely rare in harem fiction — which is a big part of why this one has developed such a dedicated following.
 
 ## Every Fateforged Series, Explained
 

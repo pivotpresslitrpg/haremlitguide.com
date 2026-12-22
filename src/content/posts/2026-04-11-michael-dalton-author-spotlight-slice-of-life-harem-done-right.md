@@ -14,7 +14,7 @@ Within that broad universe, Michael Dalton has carved out a very specific and ve
 
 ## Who Is Michael Dalton?
 
-Michael Dalton is a harem fiction author best known for his slice-of-life approach to the genre, writing stories that prioritize character warmth, low-stakes charm, and genuine fun over grimdark conflict or relentless power escalation. According to community data from Harem-Lit.com, both of his tracked series hold a perfect 5.0★ rating — a distinction shared by fewer than 2% of authors in our database of 50,000+ titles. That's not luck. That's a writer who has found his voice and delivers on it consistently.
+Michael Dalton is a harem fiction author best known for his slice-of-life approach to the genre, writing stories that prioritize character warmth, low-stakes charm, and genuine fun over grimdark conflict or relentless power escalation. According to community data from Harem-Lit.com, both of his tracked series hold a perfect 5.0★ rating. That's not luck. That's a writer who has found his voice and delivers on it consistently.
 
 Beyond his solo work, Dalton co-authored the *Isekai Emperor* and *Trailer Park Elves* series alongside Adam Lance as part of the Fateforged universe — a detail that tells you something useful: he plays well with others and brings that same warm, readable energy to collaborative projects.
 
@@ -45,7 +45,7 @@ Both series are available in omnibus format, which is a meaningful detail: Dalto
 
 ## How Michael Dalton Fits the Broader Harem Fantasy Shelf
 
-Based on our analysis of 50,000+ titles, readers who love Michael Dalton tend to also enjoy authors who prioritize relationship dynamics over brutal power systems. If you're coming from heavier hitters like Michael-Scott Earle or Blaise Corvin, Dalton is a fantastic palate cleanser — lower stakes, higher warmth. Fans of Harmon Cooper's more irreverent, character-driven style often find Dalton immediately comfortable. JC Kang readers who want something lighter between epic fantasy installments frequently name *Bikini Days* as a go-to.
+If you love Michael Dalton, look for authors who prioritize relationship dynamics over brutal power systems. If you're coming from heavier hitters like Michael-Scott Earle or Blaise Corvin, Dalton is a fantastic palate cleanser — lower stakes, higher warmth. Fans of Harmon Cooper's more irreverent, character-driven style often find Dalton immediately comfortable. JC Kang readers who want something lighter between epic fantasy installments should try *Bikini Days*.
 
 Within the Fateforged universe, it's also worth noting that Adam Lance and Michael Dalton's shared work on *Isekai Emperor* and *Trailer Park Elves* carries similar DNA to Dalton's solo output — accessible, fun, and built around characters you actually enjoy spending time with.
 

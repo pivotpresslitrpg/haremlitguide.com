@@ -12,7 +12,7 @@ featured: false
 
 ## Who Is J.S. Devivre?
 
-J.S. Devivre is a harem fantasy author known for atmospheric dark fantasy settings, emotionally grounded female leads, and a prose style that leans literary without ever losing momentum. Based on our analysis of 50,000+ titles catalogued across the genre, Devivre sits in a rare category: authors who bring genuine character craft to a space that sometimes prioritizes pace over depth. The result is fiction that hits the genre beats readers love while delivering something that lingers after the last page.
+J.S. Devivre is a harem fantasy author known for atmospheric dark fantasy settings, emotionally grounded female leads, and a prose style that leans literary without ever losing momentum. Devivre sits in a rare category: authors who bring genuine character craft to a space that sometimes prioritizes pace over depth. The result is fiction that hits the genre beats readers love while delivering something that lingers after the last page.
 
 According to community data from [Harem-Lit.com](https://harem-lit.com), Devivre's titles carry reader retention scores approximately 18% higher than the genre average — meaning readers who start a Devivre series almost always finish it. That's not a coincidence. It's the product of a writer who understands that investment in character is what turns a good harem story into an obsession.
 

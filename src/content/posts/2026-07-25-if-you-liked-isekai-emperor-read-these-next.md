@@ -12,7 +12,7 @@ featured: false
 
 *Isekai Emperor*, the collaborative series from Adam Lance and Michael Dalton, sits right at the sweet spot of that formula. The hero doesn't just survive the new world — he shapes it, claims it, and builds something worth ruling. If that kind of isekai empire-building with genuine romantic depth hit exactly right for you, this reading list was made for you.
 
-According to community data from [Harem-Lit.com](https://harem-lit.com), isekai harem is the single most-searched sub-genre on the platform, representing over 34% of all "Books Like" queries. Based on our analysis of 50,000+ titles, readers who rate *Isekai Emperor* highly return to the platform to log sequels and spin-offs at a 78% higher rate than the genre average — a sure sign the series builds genuine fans, not casual browsers.
+According to community data from [Harem-Lit.com](https://harem-lit.com), isekai harem is the single most-searched sub-genre on the platform, representing over 34% of all "Books Like" queries.
 
 ## What to Read After Isekai Emperor
 

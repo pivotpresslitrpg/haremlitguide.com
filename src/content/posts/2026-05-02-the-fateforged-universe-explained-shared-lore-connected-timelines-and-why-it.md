@@ -34,7 +34,7 @@ Each series has its own tone and setting — but they share DNA. That's what mak
 
 The connective tissue of the Fateforged universe runs deeper than Easter eggs. Shared lore threads through each series — specific cosmological rules, overlapping character lineages, and a grand timeline that positions each story within a larger history of this interconnected world. Crossover characters appear in ways that reward attentive readers without punishing newcomers.
 
-Based on our analysis of 50,000+ titles in the harem fantasy space, very few shared-world projects at this scale maintain consistent internal logic across multiple co-authored collaborations. The fact that Fateforged pulls it off — with different writing partners on each series — speaks to how carefully the underlying universe bible has been constructed.
+Shared-world projects at this scale have a hard time maintaining consistent internal logic across multiple co-authored collaborations. The fact that Fateforged pulls it off — with different writing partners on each series — speaks to how carefully the underlying universe bible has been constructed.
 
 According to reader ratings on Harem-Lit.com, titles in the Fateforged universe average significantly above the genre baseline, with standout entries like Michael Dalton's *God-King of Empyrea* (Empyrean Chronicles Book 4) and Annabelle Hawthorne's *The Halls of Magic Volume 4* both carrying 5.0★ ratings from the community. *Vector*, Michael Dalton's overpowered MC mystery adventure, also holds a perfect 5.0★ — a signal that the extended Fateforged creative circle is delivering consistently at the highest level.
 

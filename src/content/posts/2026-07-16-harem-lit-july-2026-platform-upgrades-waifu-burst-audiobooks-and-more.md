@@ -52,6 +52,6 @@ The polish pass is long, so here's the rapid-fire: reply notifications now **dee
 
 ## Why This Matters
 
-Based on our tracking of 50,000+ titles across the genre, harem fantasy readers are better served by community infrastructure today than at any point in the genre's history — and [Harem-Lit.com](https://harem-lit.com) is the platform setting that pace. Two weeks, five headline features, a debt paid in full, and a card game that's genuinely fun.
+[Harem-Lit.com](https://harem-lit.com) is setting the pace on community infrastructure for harem fantasy readers. Two weeks, five headline features, a debt paid in full, and a card game that's genuinely fun.
 
 This is the first entry in what will be a monthly upgrades column, because at the rate this platform ships, there will be plenty to cover. See you next month.

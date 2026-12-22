@@ -24,8 +24,6 @@ The five series are:
 4. **Isle of the Amazonian Elves** (Adam Lance & Leon West) — survival fantasy with a stranded protagonist discovering an island civilization of warrior women
 5. **Dungeon Champions** (Adam Lance & Leon West) — classic dungeon-diving [harem LitRPG](https://haremlit.guide/blog/what-is-harem-litrpg/) with a tightly bonded companion group
 
-Based on our analysis of 50,000+ titles tracked across the harem fantasy genre, co-authored shared universes with a consistent anchor author outperform single-author series in long-term reader retention by a measurable margin — and Fateforged is the clearest example of why.
-
 ## What's the Best Fateforged Series to Start With?
 
 The best Fateforged entry point depends on what kind of harem fantasy you already love — but **Isekai Emperor** is the most universally recommended first series, according to reader ratings on [Harem-Lit.com](https://harem-lit.com). It hits the isekai power fantasy beats that fans of authors like Michael-Scott Earle and JC Kang will recognize immediately, while establishing the core Fateforged lore that pays off across the other series.

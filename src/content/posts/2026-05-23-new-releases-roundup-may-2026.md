@@ -10,7 +10,7 @@ featured: false
 
 [Harem fantasy](blog/what-is-harem-fantasy) is a subgenre of men's romance and fantasy fiction in which a central male protagonist builds meaningful relationships with multiple female characters. It is characterized by wish-fulfillment storytelling, genre-blending settings (LitRPG, isekai, portal fantasy, contemporary), and a strong focus on character bonds alongside adventure or personal growth.
 
-May 2026 has been a genuinely exciting month for new releases in the space. Based on our analysis of 50,000+ titles tracked across the community, months with this kind of genre variety — cozy contemporary sitting alongside dungeon-crawl LitRPG and isekai academy fiction — tend to draw in the widest mix of readers. Whether you're a longtime fan or just finding your footing, there's something fresh worth picking up right now. Browse the full [new releases](/new-releases) calendar for the complete picture, but here are the titles earning the most attention this month.
+May 2026 has been a genuinely exciting month for new releases in the space. A month with this kind of genre variety — cozy contemporary sitting alongside dungeon-crawl LitRPG and isekai academy fiction — has something for a wide mix of readers. Whether you're a longtime fan or just finding your footing, there's something fresh worth picking up right now. Browse the full [new releases](/new-releases) calendar for the complete picture, but here are the titles earning the most attention this month.
 
 ## What Are the Best New Harem Fantasy Releases This Month?
 

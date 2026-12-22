@@ -10,7 +10,7 @@ featured: false
 
 [Harem fantasy](https://harem-lit.com) is a fiction genre defined by a male protagonist who develops deep romantic and/or intimate bonds with multiple female companions over the course of a larger adventure. It is characterized by power progression, a growing found-family dynamic, and genre mashups that pull from LitRPG, isekai, superhero fiction, and beyond.
 
-Based on our analysis of 50,000+ titles tracked across the community, July 2026 is shaping up to be a genuinely strong month for new releases. According to community data from [Harem-Lit.com](https://harem-lit.com), superhero harem and progression fantasy titles consistently earn 12–18% higher reader engagement than the genre average during summer release windows — and this month's lineup reflects exactly that energy. Here are the releases worth your attention right now.
+July 2026 is shaping up to be a genuinely strong month for new releases. According to community data from [Harem-Lit.com](https://harem-lit.com), superhero harem and progression fantasy titles consistently earn 12–18% higher reader engagement than the genre average during summer release windows — and this month's lineup reflects exactly that energy. Here are the releases worth your attention right now.
 
 ## Best New Harem Fantasy Releases This Week
 

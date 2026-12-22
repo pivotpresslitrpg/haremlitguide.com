@@ -28,7 +28,7 @@ It also plays beautifully with [progression fantasy](/blog/what-is-progression-f
 
 ## Who Is LitRPG Harem For?
 
-LitRPG harem is for readers who want their escapism to have *texture*. If you love the romance and the ensemble cast of harem fantasy but also want to feel the crunch of a leveling system, a dungeon raid, or a skill tree that actually matters to the plot — this is your lane. Based on our analysis of 50,000+ titles and reader preference data, LitRPG harem consistently over-indexes with readers who list action, strategic problem-solving, and slow-burn relationship building as their top three priorities.
+LitRPG harem is for readers who want their escapism to have *texture*. If you love the romance and the ensemble cast of harem fantasy but also want to feel the crunch of a leveling system, a dungeon raid, or a skill tree that actually matters to the plot — this is your lane.
 
 It's also one of the most beginner-friendly corners of harem fantasy. The RPG structure gives new readers a familiar framework, and the genre's serialized nature means there's almost always a long, satisfying run of books waiting for you once you find a series that clicks.
 

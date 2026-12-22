@@ -10,7 +10,7 @@ featured: false
 
 [Harem fantasy](/blog/what-is-haremlit/) is a subgenre of fantasy romance and adventure fiction in which the protagonist builds meaningful relationships with multiple female characters across a single narrative arc. It is characterized by power progression systems, richly constructed worlds, and a blend of action, romance, and found-family dynamics that keeps readers turning pages well past midnight.
 
-Blaise Corvin is one of those authors whose name gets dropped in every serious conversation about the genre. If you've spent any time in harem fantasy communities, you've seen the recommendation appear again and again — and for very good reason. Based on our analysis of 50,000+ titles tracked across the community, Corvin consistently ranks among the most-recommended authors for readers transitioning from mainstream fantasy into the harem subgenre.
+Blaise Corvin is one of those authors whose name gets dropped in every serious conversation about the genre. If you've spent any time in harem fantasy communities, you've seen the recommendation appear again and again — and for very good reason.
 
 ## What Makes Blaise Corvin's Writing Stand Out
 

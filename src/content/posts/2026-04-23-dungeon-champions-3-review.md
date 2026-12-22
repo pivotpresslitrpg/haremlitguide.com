@@ -46,7 +46,7 @@ Three specific characters elevate Book 3 above the genre average:
 
 ## What Sets Dungeon Champions Apart from Other Harem LitRPG Series?
 
-Based on our analysis of 50,000+ titles in the [harem fantasy and LitRPG space](/lists/best-harem-fantasy-books), the series distinguishes itself in three concrete ways:
+The series distinguishes itself in three concrete ways:
 
 1. **The party-as-family framing** — Jordan isn't building a collection. He's building a household, with all the friction and warmth that implies. The cramped guest room scene, everyone piled together on blankets on the floor, Skullie exiled to the kitchen — it reads like a found family, not a fantasy wish-fulfillment roster.
 

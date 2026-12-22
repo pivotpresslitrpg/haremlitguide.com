@@ -31,7 +31,7 @@ The strongest new entries this month span isekai, [harem LitRPG](/blog/what-is-l
 
 ## Julie Law's Isekai Harem Fantasy Series Is Quietly Stacking Up
 
-Four entries in the community database this month alone — *Monster Girl IV* through *VII* — signals that Julie Law's *Isekai Harem Fantasy* series is in full swing and finding its readership fast. Based on our analysis of 50,000+ titles tracked across Harem-Lit.com, rapid multi-volume releases like this typically indicate an author in a strong creative groove. Readers who love the isekai-meets-monster-girl formula that authors like J.S. Devivre helped popularize will feel right at home here. Start at book one and plan to binge.
+Four entries in the community database this month alone — *Monster Girl IV* through *VII* — signals that Julie Law's *Isekai Harem Fantasy* series is in full swing and finding its readership fast. Rapid multi-volume releases like this typically indicate an author in a strong creative groove. Readers who love the isekai-meets-monster-girl formula that authors like J.S. Devivre helped popularize will feel right at home here. Start at book one and plan to binge.
 
 ## Simon Archer and Necromancer Power Fantasy
 

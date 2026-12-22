@@ -14,7 +14,7 @@ Within that broad and exciting genre, Neil Bimbeau has carved out a distinctive 
 
 ## Who Is Neil Bimbeau?
 
-Neil Bimbeau is a harem fantasy author best known for co-authoring the **Humanity Rising** series alongside the prolific Dante King. Based on community data from Harem-Lit.com, the *Humanity Rising Omnibus: Books 1–3* holds a perfect **5.0-star rating** — a rare achievement that reflects genuine reader passion rather than just casual appreciation. According to our analysis of 50,000+ titles tracked across Harem-Lit.com, fewer than 3% of series omnibuses maintain a perfect five-star rating, making Humanity Rising an outlier worth paying serious attention to.
+Neil Bimbeau is a harem fantasy author best known for co-authoring the **Humanity Rising** series alongside the prolific Dante King. Based on community data from Harem-Lit.com, the *Humanity Rising Omnibus: Books 1–3* holds a perfect **5.0-star rating** — a rare achievement that reflects genuine reader passion rather than just casual appreciation.
 
 ## What Is the Humanity Rising Series About?
 

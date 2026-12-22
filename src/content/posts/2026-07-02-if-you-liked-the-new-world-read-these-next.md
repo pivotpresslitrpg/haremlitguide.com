@@ -10,7 +10,7 @@ featured: false
 
 [Harem fantasy]((/blog/what-is-haremlit/) is a subgenre of men's romance and fantasy fiction in which a male protagonist builds meaningful bonds with multiple female love interests across the course of an epic adventure. It is characterized by wish-fulfillment power fantasy, genuine relationship development, and high-stakes world-building that rewards readers who stick around for the long haul.
 
-If *The New World* hooked you — and honestly, how could it not — you already know exactly what that combination feels like at its best. The question is: what do you read the moment you close that final page? Based on our analysis of 50,000+ titles in the [harem fantasy](https://harem-lit.com) space, here are the recommendations readers of *The New World* consistently love most.
+If *The New World* hooked you — and honestly, how could it not — you already know exactly what that combination feels like at its best. The question is: what do you read the moment you close that final page? Here are the recommendations for readers of *The New World*.
 
 ## Books Like The New World Ranked by Community Rating
 

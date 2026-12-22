@@ -20,7 +20,7 @@ What separates portal fantasy from general harem adventure is the *displacement*
 
 ## Why Readers Love Portal Fantasy Harem
 
-According to community data from [Harem-Lit.com](https://harem-lit.com), portal fantasy and isekai-tagged titles account for roughly 30% of all harem fantasy series tracked on the platform — making it comfortably the largest identifiable sub-genre cluster in the database. Based on our analysis of 50,000+ titles, portal fantasy series also show approximately 18% higher series-completion rates than the genre average, suggesting readers don't just sample these books — they *commit*.
+According to community data from [Harem-Lit.com](https://harem-lit.com), portal fantasy and isekai-tagged titles account for roughly 30% of all harem fantasy series tracked on the platform — making it comfortably the largest identifiable sub-genre cluster in the database.
 
 The appeal is easy to understand once you've read a few. The new-world setup gives authors a clean slate to build imaginative magic systems, exotic species, and political intrigue without the constraints of secondary-world consistency. And for the harem dynamic specifically, another world offers natural in-universe reasons for the hero to bond deeply and quickly with a tight circle of women: they're often literally all each other has.
 

@@ -10,7 +10,7 @@ featured: false
 
 [Harem fantasy](https://harem-lit.com) is a subgenre of men's romance and fantasy fiction in which a single male protagonist builds meaningful relationships with multiple women across the course of a series. It is characterized by power-fantasy progression, romantic and intimate development, and immersive worldbuilding — whether that world is a medieval kingdom, a digital game system, or a college campus on spring break.
 
-Based on our analysis of 50,000+ titles tracked across the community, June 2026 has been a notably strong month for the genre. New entries are landing across multiple subgenres at once, which means whether you're a [LitRPG devotee](/blog/what-is-litrpg-harem/) or a slice-of-life enthusiast, something on this list is probably your next read.
+June 2026 has been a notably strong month for the genre. New entries are landing across multiple subgenres at once, which means whether you're a [LitRPG devotee](/blog/what-is-litrpg-harem/) or a slice-of-life enthusiast, something on this list is probably your next read.
 
 ## Best New Harem Fantasy Releases This Month
 

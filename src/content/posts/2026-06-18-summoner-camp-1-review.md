@@ -32,7 +32,7 @@ According to community data from [Harem-Lit.com](https://harem-lit.com), magical
 
 The humor here is specific and earned, not just genre-wallpaper banter. The scene where Reggie runs a Temple of Doom–style pillow substitution to escape a jackalope girl who's making out with it in her sleep is exactly the kind of set piece that lands because it's grounded in character logic. Tizzy *would* do that. The scene where Reggie receives a letter from his Gen-X dad — who wants his Netflix password (696969420LOL, all caps, possible exclamation point) and is apparently already flirting with a ground sprite smaller than his hand — shouldn't work as well as it does. It works because Adam Lance trusts his comedic timing and doesn't over-explain the joke.
 
-That balance of absurdist humor and genuine warmth is harder to pull off than it looks. Based on our analysis of 50,000+ titles reviewed and catalogued in the harem fantasy space, series that sustain reader loyalty past book three almost always have this quality: the comedy and the heart occupy the same space without undercutting each other.
+That balance of absurdist humor and genuine warmth is harder to pull off than it looks. That quality is what carries a series past book three: the comedy and the heart occupy the same space without undercutting each other.
 
 ---
 

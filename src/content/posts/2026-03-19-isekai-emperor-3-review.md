@@ -40,7 +40,7 @@ The bedroom scene after Thomas wakes from his prophetic dream is a small thing, 
 
 Lorelai, the bratty Elven Princess sleeping at the edge of the bed under strict terms, is another highlight. The authors resist the easy route of either making her immediately loveable or cartoonishly insufferable. Her father's line — *"She has a good heart, when she makes the effort to listen to it"* — is earned characterization, and Thomas's patience with her arc reads as genuine rather than obligatory.
 
-Based on our analysis of 50,000+ titles tracked across the genre, the series that achieve the strongest reader loyalty are those where the [harem dynamic](/blog/2026-03-20-what-is-harem-fantasy-the-complete-guide-to-the-genre/) feels like a chosen family rather than a reward list. *Isekai Emperor* gets this right in a way that earns it a place beside **JC Kang**'s character-rich fantasy romances and **Michael-Scott Earle**'s ensemble-driven series.
+The series that stick are the ones where the [harem dynamic](/blog/2026-03-20-what-is-harem-fantasy-the-complete-guide-to-the-genre/) feels like a chosen family rather than a reward list. *Isekai Emperor* gets this right in a way that earns it a place beside **JC Kang**'s character-rich fantasy romances and **Michael-Scott Earle**'s ensemble-driven series.
 
 ---
 

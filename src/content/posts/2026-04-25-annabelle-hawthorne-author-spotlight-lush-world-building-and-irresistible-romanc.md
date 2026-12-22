@@ -32,7 +32,7 @@ Hawthorne's most prominent work in our community database is **King of the Fae I
 
 ## How Hawthorne Compares to Other Harem Fantasy Authors
 
-Based on our analysis of 50,000+ titles tracked across Harem-Lit.com, Hawthorne occupies a distinctive niche: she appeals strongly to readers who come from mainstream romantic fantasy and want the multi-love-interest dynamics without sacrificing emotional sophistication. Authors like Michael-Scott Earle and Blaise Corvin dominate the harder action-adventure end of the spectrum; J.S. Devivre and Harmon Cooper tend toward comedic or irreverent tones. Hawthorne's work sits closer to the romantic-literary end — more invested in feeling than in power escalation for its own sake.
+Hawthorne occupies a distinctive niche: she appeals strongly to readers who come from mainstream romantic fantasy and want the multi-love-interest dynamics without sacrificing emotional sophistication. Authors like Michael-Scott Earle and Blaise Corvin dominate the harder action-adventure end of the spectrum; J.S. Devivre and Harmon Cooper tend toward comedic or irreverent tones. Hawthorne's work sits closer to the romantic-literary end — more invested in feeling than in power escalation for its own sake.
 
 According to community data from Harem-Lit.com, readers who rate King of the Fae Islands highly show a 60%+ overlap with readers who enjoy completed romantic fantasy series — suggesting her audience skews toward readers who prioritize narrative payoff and emotional resolution. You can browse [completed harem series](/lists/best-completed-harem-series) on our site if that's your priority.
 

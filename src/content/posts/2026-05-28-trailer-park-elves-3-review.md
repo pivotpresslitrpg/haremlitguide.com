@@ -40,7 +40,7 @@ That is a supervillain roster assembled by someone who loves this genre and is a
 
 ### The LitRPG Mechanics Are Genuinely Integrated
 
-Based on our analysis of 50,000+ titles catalogued through Harem-Lit.com, one of the most common reader complaints about LitRPG harem crossovers is stat-bloat — character sheets that exist as padding rather than gameplay. *Trailer Park Elves* avoids this cleanly. Colton's class is **Trailer Park Manager [Epic]**, and every mechanic reflects it: his *Fixin' Things*, *Talkin' Good*, and *Keep 'em Safe* skills map directly to how he solves problems in the narrative. His *Storin' Shit* ability (extra-dimensional tool-belt storage) and *Doin' Shit Faster* passive aren't just flavor — they're how he manages a community of 400+ residents with zero formal training.
+A familiar reader complaint about LitRPG harem crossovers is stat-bloat — character sheets that exist as padding rather than gameplay. *Trailer Park Elves* avoids this cleanly. Colton's class is **Trailer Park Manager [Epic]**, and every mechanic reflects it: his *Fixin' Things*, *Talkin' Good*, and *Keep 'em Safe* skills map directly to how he solves problems in the narrative. His *Storin' Shit* ability (extra-dimensional tool-belt storage) and *Doin' Shit Faster* passive aren't just flavor — they're how he manages a community of 400+ residents with zero formal training.
 
 The Druid spells are where the authors really have fun. *Growin' Hooch and Hops* — a spell that fast-forwards plant fermentation at twice the normal range — is both mechanically coherent and a perfect reflection of the setting's trailer park energy.
 

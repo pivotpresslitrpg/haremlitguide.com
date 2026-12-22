@@ -20,7 +20,7 @@ The core loop is deeply satisfying: struggle, breakthrough, bond, repeat. It scr
 
 ## Who Is Cultivation Harem For?
 
-Based on our analysis of 50,000+ titles in the HaremLit Guide database, cultivation harem readers share a few consistent preferences. They love:
+Cultivation harem readers tend to love:
 
 - **Long series with genuine progression.** Not a power fantasy where the hero wins everything immediately — cultivation readers want to *see* the climb.
 - **Lore-rich worlds.** Sect politics, ancient bloodlines, forbidden techniques, rival clans — the deeper the world-building, the better.
