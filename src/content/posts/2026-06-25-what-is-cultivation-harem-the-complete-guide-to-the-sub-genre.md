@@ -61,3 +61,5 @@ If you want to explore what's arriving right now, check out our [new releases](/
 For readers who want to start with a complete story before committing to an ongoing mega-series, our [best completed harem series](/lists/best-completed-harem-series/) list has you covered. And for the deepest cut into the sub-genre's roots, our [best cultivation novels](/lists/best-cultivation-novels/) list is exactly what you need.
 
 The bottom line: if you've never tried cultivation harem, you're sitting on one of the most rewarding reading experiences the genre has to offer. Pick any title from the list above and clear your weekend.
+
+You can look up these books and more on [Harem-Lit.com](https://harem-lit.com).

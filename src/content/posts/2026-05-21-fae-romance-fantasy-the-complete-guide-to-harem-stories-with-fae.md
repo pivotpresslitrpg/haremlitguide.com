@@ -55,3 +55,5 @@ If you want to stay current, check the [new releases](/new-releases) page regula
 For readers who love diving into a complete story without waiting on sequels, the [best completed harem series](/lists/best-completed-harem-series) list includes several fae entries worth bingeing start to finish.
 
 The fae have always been the most compelling creatures in fantasy mythology — beautiful, dangerous, bound by rules we don't fully understand, and utterly impossible to ignore. Harem fantasy just figured out how to make that personal.
+
+You can look up these books and more on [Harem-Lit.com](https://harem-lit.com).

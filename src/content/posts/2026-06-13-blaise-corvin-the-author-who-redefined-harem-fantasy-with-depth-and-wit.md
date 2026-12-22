@@ -51,3 +51,5 @@ Corvin is the rare writer who makes the harem fantasy faithful feel seen — and
 If your [harem fantasy reading list](/lists/best-harem-fantasy-books/) doesn't include at least one Blaise Corvin series, fix that today. Start with *Delvers LLC*, let it charm you, and then follow the thread wherever it leads.
 
 You won't regret it.
+
+You can look up these books and more on [Harem-Lit.com](https://harem-lit.com).

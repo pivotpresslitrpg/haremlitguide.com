@@ -51,3 +51,5 @@ There is plenty more to explore in this corner of the genre. For deeper lists â€
 If you're new to harem fantasy altogether, our overview at [What Is HaremLit?](/blog/what-is-haremlit/) is the best place to orient yourself before diving into any specific sub-genre.
 
 Monster girl harem is, at its best, fantasy romance that dares to imagine love as genuinely strange, wondrous, and bigger than the human â€” and that's a pretty great thing to read.
+
+You can look up these books and more on [Harem-Lit.com](https://harem-lit.com).
