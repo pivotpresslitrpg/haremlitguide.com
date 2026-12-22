@@ -56,7 +56,7 @@ The political layer is smartly handled too. The Prelude chapter introduces Queen
 
 For readers who've enjoyed the team-management angle in titles like Harmon Cooper's *Fantasy Online* series or the ensemble combat dynamics in works by Michael-Scott Earle and J.S. Devivre, *Dungeon Champions* scratches a similar itch with its own mechanical flavor. Fans of JC Kang's worldbuilding depth or Blaise Corvin's progression-focused LitRPG will find the stat architecture here unusually rigorous by harem fantasy standards.
 
-You can find more picks like this across the [best harem fantasy books](/lists/best-harem-fantasy-books) list or browse [new releases](/new-releases) at [Harem-Lit.com](https://harem-lit.com).
+You can find more picks like this across the [best harem fantasy books](/lists/best-harem-fantasy-books) list or browse [new releases](/new-releases) at Harem-Lit.com.
 
 ---
 

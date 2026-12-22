@@ -50,7 +50,7 @@ Here are fae harem series worth starting today — see the full [best harem fant
 
 ## Where to Find More Fae Harem Recommendations
 
-If you want to stay current, check the [new releases](/new-releases) page regularly — there is always something new to try. You can also browse the catalog at [Harem-Lit.com](https://harem-lit.com).
+If you want to stay current, check the [new releases](/new-releases) page regularly — there is always something new to try.
 
 For readers who love diving into a complete story without waiting on sequels, the [best completed harem series](/lists/best-completed-harem-series) list includes several fae entries worth bingeing start to finish.
 

@@ -50,4 +50,4 @@ Harem fantasy is the umbrella. Inside it, you'll find tighter niches: [LitRPG ha
 
 The diversity of flavors is one of harem fantasy's great strengths. Whatever your baseline fantasy preference, there's almost certainly a harem subgenre shaped to fit it.
 
-Browse the full [best harem fantasy books](/lists/best-harem-fantasy-books/) list and the complete [ranked lists directory](/lists/) to find your next series. You can also browse the catalog at [Harem-Lit.com](https://harem-lit.com).
+Browse the full [best harem fantasy books](/lists/best-harem-fantasy-books/) list and the complete [ranked lists directory](/lists/) to find your next series.

@@ -40,7 +40,7 @@ Authors like JC Kang, Blaise Corvin, and J.S. Devivre have built devoted followi
 
 ## Where to Start With Fateforged
 
-If you're new to the universe, start with *Isekai Emperor* — it's the most accessible entry point and the one that establishes the most foundational lore. From there, branch into *King of the Fae Islands* for tonal contrast, then circle back to the LitRPG entries once they're fully invested in the connected world.
+If you're new to the universe, start with *Isekai Emperor* — it's the most accessible entry point and the one that establishes the most foundational lore. From there, branch into *King of the Fae Islands* for tonal contrast, then circle back to the LitRPG entries once you're fully invested in the connected world.
 
 The full [best harem fantasy books list](/lists/best-harem-fantasy-books) on this site includes Fateforged entries alongside other top-tier series in the genre, and it's worth a browse if you're building out your reading queue.
 

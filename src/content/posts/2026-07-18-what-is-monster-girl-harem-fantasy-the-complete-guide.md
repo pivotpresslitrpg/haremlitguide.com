@@ -46,7 +46,7 @@ These are our top gateway recommendations, balanced to give you a real feel for 
 
 ## Where to Find More Monster Girl Recommendations
 
-There is plenty more to explore in this corner of the genre. For deeper lists — including completed series, standalone entries, and community-curated picks — check out the [best harem fantasy books](/lists/best-harem-fantasy-books/) list and the [best completed harem series](/lists/best-completed-harem-series/) roundup. Both are updated regularly. See also our guides to [LitRPG harem](/blog/what-is-litrpg-harem/) and [isekai harem](/blog/what-is-isekai-harem/), or browse the catalog at [Harem-Lit.com](https://harem-lit.com).
+There is plenty more to explore in this corner of the genre. For deeper lists — including completed series, standalone entries, and community-curated picks — check out the [best harem fantasy books](/lists/best-harem-fantasy-books/) list and the [best completed harem series](/lists/best-completed-harem-series/) roundup. Both are updated regularly.
 
 If you're new to harem fantasy altogether, our overview at [What Is HaremLit?](/blog/what-is-haremlit/) is the best place to orient yourself before diving into any specific sub-genre.
 

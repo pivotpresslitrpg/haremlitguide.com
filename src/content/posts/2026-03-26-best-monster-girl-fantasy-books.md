@@ -12,7 +12,7 @@ featured: false
 
 The subgenre centers on a protagonist who builds relationships with characters who are part human, part mythological creature — catgirls, dragon maidens, kitsune, lamias, slime girls, and hundreds of other archetypes drawn from folklore, mythology, and pure creative invention. It is characterized by fantastical world-building, genuinely distinctive companion personalities (the dragon girl and the slime girl have very different ways of being in the world), and a particular tenderness in how good authors handle the "different-but-connected" dynamic at the heart of every relationship.
 
-"Charming" is a fitting word for monster girl fantasy. That tells you something about the emotional register they tend to operate in.
+"Charming" is a fitting word for monster girl fantasy. That tells you something about the emotional register these books tend to operate in.
 
 ---
 

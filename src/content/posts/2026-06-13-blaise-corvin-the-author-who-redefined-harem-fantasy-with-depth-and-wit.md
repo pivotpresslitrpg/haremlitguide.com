@@ -48,6 +48,6 @@ Adam Lance also co-authors the **Isekai Emperor** series alongside Michael Dalto
 
 Corvin is the rare writer who makes the harem fantasy faithful feel seen — and makes skeptics into believers.
 
-If your [harem fantasy reading list](/lists/best-harem-fantasy-books/) doesn't include at least one Blaise Corvin series, fix that today. Start with *Delvers LLC*, let it charm you, and then follow the thread wherever it leads. You can look up the rest of his catalog at [Harem-Lit.com](https://harem-lit.com).
+If your [harem fantasy reading list](/lists/best-harem-fantasy-books/) doesn't include at least one Blaise Corvin series, fix that today. Start with *Delvers LLC*, let it charm you, and then follow the thread wherever it leads.
 
 You won't regret it.

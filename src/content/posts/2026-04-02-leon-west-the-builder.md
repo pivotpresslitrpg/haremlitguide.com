@@ -18,7 +18,7 @@ Leon West's signature move is the *builder* fantasy. His protagonists don't just
 
 His prose is clean and readable, his systems are intuitive without being overwhelming, and his romance is woven organically into the larger narrative — relationships feel earned rather than dropped into the story as a reward mechanic.
 
-That's not a fluke. That's a writer who knows his audience and consistently delivers.
+That's a writer who knows his audience and consistently delivers.
 
 ## Leon West's Best Series
 

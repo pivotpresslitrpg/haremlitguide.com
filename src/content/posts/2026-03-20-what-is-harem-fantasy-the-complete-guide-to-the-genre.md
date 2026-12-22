@@ -22,7 +22,7 @@ The genre sits at a busy crossroads. You'll find harem fantasy bleeding into [ha
 
 ## Who Reads Harem Fantasy
 
-The genre is written mainly with men in mind, but it's broader than that stereotype suggests. If you come from LitRPG or progression fantasy, you'll feel at home. The appeal isn't just the romance — it's the power fantasy, the world-building, and the long-form serial storytelling that keeps readers coming back book after book.
+The genre is written mainly with men in mind, but it's broader than that suggests. If you come from LitRPG or progression fantasy, you'll feel at home. The appeal isn't just the romance — it's the power fantasy, the world-building, and the long-form serial storytelling that keeps readers coming back book after book.
 
 This audience rewards authors who stick the landing. If you want the satisfaction of a finished story, check out our [best completed harem series list](/lists/best-completed-harem-series).
 

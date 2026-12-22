@@ -43,6 +43,6 @@ Sarah Hawke's *Dragon Centurion Book 5: Supremacy* delivers exactly what fans of
 
 Empire themes are a natural fit for this genre, so Dean's timing looks good.
 
-Whether you're a veteran of the genre who's read everything from Blaise Corvin's early harem LitRPG work to the latest releases, or you're just finding your footing, there's something in this month's drop for you. Browse the full [new releases tracker](/new-releases) and the [best harem fantasy books list](/lists/best-harem-fantasy-books) over at [Harem-Lit.com](https://harem-lit.com) to find your next series.
+Whether you're a veteran of the genre who's read everything from Blaise Corvin's early harem LitRPG work to the latest releases, or you're just finding your footing, there's something in this month's drop for you. Browse the full [new releases tracker](/new-releases) and the [best harem fantasy books list](/lists/best-harem-fantasy-books) over at Harem-Lit.com to find your next series.
 
 The shelf is full. Dive in.

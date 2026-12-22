@@ -54,6 +54,6 @@ Here are accessible places to start:
 
 ## Where to Find More Portal Fantasy Harem Recommendations
 
-If this sub-genre is calling your name, the best next step is our curated [best harem fantasy books list](/lists/best-harem-fantasy-books/), which has a dedicated portal/isekai filter. If you're specifically hunting for series you can binge start-to-finish without waiting on new releases, the [best completed harem series](/lists/best-completed-harem-series/) list is worth bookmarking too. You can also browse the catalog at [Harem-Lit.com](https://harem-lit.com).
+If this sub-genre is calling your name, the best next step is our curated [best harem fantasy books list](/lists/best-harem-fantasy-books/), which has a dedicated portal/isekai filter. If you're specifically hunting for series you can binge start-to-finish without waiting on new releases, the [best completed harem series](/lists/best-completed-harem-series/) list is worth bookmarking too.
 
 Portal fantasy romance rewards readers who give it more than one book. Find your world, find your series, and fall in.
