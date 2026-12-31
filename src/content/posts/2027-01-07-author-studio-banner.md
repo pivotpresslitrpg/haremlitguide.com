@@ -30,4 +30,4 @@ Now look at the image at phone width. Cover the outer edges with your thumbs. Ca
 
 Download the PNG for posting and keep the project file with your series artwork. Try reopening the project while you still remember where everything belongs. A flattened image makes a poor starting point for book three.
 
-You decide where to share the finished banner. For a scene readers can open on the site itself, see the [creator guides](/tools/) and choose the follower library instead.
+Save your banner, then come back to the [creator guides](/tools/) for a scene you can share with followers.

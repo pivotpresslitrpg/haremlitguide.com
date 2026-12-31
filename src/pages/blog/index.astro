@@ -18,7 +18,7 @@ const posts = (await getCollection('posts'))
     <p class="eyebrow mb-3">The reading room</p>
     <h1 class="text-3xl font-bold text-ink mb-8">All Posts</h1>
     {posts.some(post => post.data.tags.includes('Creator guides')) && (
-      <a href="/tools/" class="block mb-6 text-brand underline underline-offset-4">From the writing desk to the dungeon</a>
+      <a href="/tools/" class="block mb-6 text-brand underline underline-offset-4">From dialogue to bonus chapters</a>
     )}
     {posts.length > 0 ? (
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">

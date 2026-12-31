@@ -38,4 +38,4 @@ You can hear the difference even without a speech tag. The captain takes charge,
 
 Later, let the apprentice tell the captain “As you wish” before disobeying her. That's a match I'd fight to keep. It shows the two women have spent enough time together to pick up each other's tricks.
 
-The [writing and games guides](/tools/) continue with a bonus chapter that keeps the ending secret.
+Try the exchange with a different speaker. Come back to the [creator guides](/tools/) for a bonus chapter that keeps the ending secret.
