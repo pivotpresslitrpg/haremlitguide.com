@@ -1,16 +1,18 @@
 ---
 title: "A series banner that survives the second book"
 description: "Build a reusable banner in Author Studio and test the crop with a longer sequel title before you export the first image."
-date: "2026-12-31"
+date: "2027-01-07"
 type: "guide"
 tags: ["Creator guides", "Author Studio"]
 ---
+
+Design a Patreon banner in [Author Studio](https://harem-lit.com/authors/studio?utm_source=haremlitguide.com). The paid workspace requires Author Site Supporter and an eligible author or approved narrator profile.
 
 My favorite test for a series banner is to put the longest title I can think of on it. A lovely little space between two faces will hold *Moon Lodge*. Try squeezing *The Last Midwinter Wedding at Moon Lodge* into the same gap.
 
 If you write a growing household, the next cover has another complication. Somebody new deserves a place in the picture. A fixed row of portraits can leave you choosing between shrinking everyone's face and cutting off a perfectly good pair of horns.
 
-[Author Studio](https://harem-lit.com/authors/studio?utm_source=haremlitguide.com) on [Harem Lit](https://harem-lit.com) gives eligible authors and approved narrators with an active Author Site Supporter membership a private workspace for designs like this. Here's how I'd build a Patreon banner for our imaginary lodge.
+Author Studio on [Harem Lit](https://harem-lit.com) keeps each project private until you choose to share it. Here's how I'd build a Patreon banner for our imaginary lodge.
 
 ## Reserve the part that stays
 

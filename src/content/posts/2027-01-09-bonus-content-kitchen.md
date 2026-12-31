@@ -1,16 +1,18 @@
 ---
 title: "The bonus chapter I want after a harem finale"
 description: "Plan a follower extra that rewards readers who finished the book while keeping the public teaser safe for newcomers."
-date: "2027-01-02"
+date: "2027-01-09"
 type: "guide"
 tags: ["Creator guides", "Follower Bonus Content"]
 ---
+
+Follow a creator for free [bonus chapters](https://harem-lit.com/bonus-content?utm_source=haremlitguide.com). Eligible creators can draft a safe-for-work extra in [Bonus Content Studio](https://harem-lit.com/authors/bonus-content/studio).
 
 Give me the morning after the victory feast. I want to see who stayed to wash the dishes.
 
 By the end of a long harem adventure, I've watched the household risk everything for each other. Now I'm curious about smaller things. Does the proud court mage know how to scrub a pot? Who saved a piece of cake for the guard on the late shift? Those questions make wonderful material for a bonus chapter.
 
-[Follower Bonus Content](https://harem-lit.com/bonus-content?utm_source=haremlitguide.com) on [Harem Lit](https://harem-lit.com) gives eligible creators a place to share extra scenes. Readers can discover a teaser and follow the creator to open the full post for free. Those two audiences need different invitations.
+Follower Bonus Content on [Harem Lit](https://harem-lit.com) gives eligible creators a place to share extra scenes. Readers can discover a teaser and follow the creator to open the full post for free. Those two audiences need different invitations.
 
 ## Work backward from a secret
 

@@ -1,16 +1,18 @@
 ---
 title: "Give each heroine a voice with Scriptorium"
 description: "Use a phrase limit to catch borrowed dialogue habits, then test whether three members of a fantasy household still sound distinct."
-date: "2026-12-29"
+date: "2027-01-05"
 type: "guide"
 tags: ["Creator guides", "Scriptorium"]
 ---
+
+Find repeated dialogue with [Scriptorium](https://harem-lit.com/scriptorium?utm_source=haremlitguide.com). Guests can explore the example book on [Harem Lit](https://harem-lit.com). Uploading your own work requires an approved author account and age and rights checks.
 
 Take the names off the dialogue in a breakfast scene. Can you tell who is buttering the toast, who came home with a knife wound and who has already figured out where the blood came from?
 
 I love a crowded kitchen in harem fantasy. It's where a reader finds out which relationships have grown while the hero was away. It's also where a writer can accidentally give the entire household the same dry wit.
 
-For an author revising an ensemble, [Scriptorium](https://harem-lit.com/scriptorium?utm_source=haremlitguide.com) on [Harem Lit](https://harem-lit.com) can help locate a verbal habit across a draft. The useful part comes after you find it. You get to decide who owns it.
+For this pass, give one speaker first claim on a favorite phrase.
 
 ## Give one phrase a job
 
@@ -18,7 +20,7 @@ Suppose the captain says, “As you wish,” whenever she thinks an order is foo
 
 Now suppose the healer says it when asked to pass the jam. The new apprentice says it at the gate. Even the dragon says it when someone scratches her chin. Somewhere between the gate and the dragon, the captain lost her best line.
 
-In the full book editor, open Wingman Lite, then Writing rules and Director mode. Choose Add a rule and select Phrase limit. Enter “as you wish” and choose a low limit for this pass. Read the surrounding exchange for each match you inspect. I keep a short list on paper with the speaker and what she wants from the other person.
+If you have full editor access, open Wingman Lite, then Writing rules and Director mode. Otherwise, search your draft for “as you wish” and tally each speaker's uses on paper. In Director mode, choose Add a rule and select Phrase limit. Enter “as you wish” and choose a low limit for this pass. Read the surrounding exchange for each match you inspect. I keep a short list on paper with the speaker and what she wants from the other person.
 
 ## Try the exchange again
 
@@ -36,4 +38,4 @@ You can hear the difference even without a speech tag. The captain takes charge,
 
 Later, let the apprentice tell the captain “As you wish” before disobeying her. That's a match I'd fight to keep. It shows the two women have spent enough time together to pick up each other's tricks.
 
-For the next pass, try the [writing and games guides](/tools/) and pick a scene worth sharing with readers.
+The [writing and games guides](/tools/) continue with a bonus chapter that keeps the ending secret.
