@@ -11,6 +11,7 @@ on:
     - cron: '0 11 * * 2'   # Tuesday at 11am UTC
     - cron: '0 11 * * 4'   # Thursday at 11am UTC
     - cron: '0 11 * * 6'   # Saturday at 11am UTC
+    - cron: '7 13 1 1 *'   # January 1 at 8:07am Eastern: the New Year article (dated posts stay hidden until a build on their day)
   workflow_dispatch:
 
 concurrency:
