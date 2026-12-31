@@ -12,7 +12,7 @@ featured: true
 
 [Harem fantasy](/blog/2026-03-20-what-is-harem-fantasy-the-complete-guide-to-the-genre/) is a genre built on male protagonists who earn the loyalty, affection, and partnership of multiple compelling women across an adventure arc. It is characterized by power progression, world-building ambition, and romantic tension that rewards investment over time. *Isekai Emperor* by Adam Lance and Michael Dalton hits every one of those notes — and then adds goblin population management on top, which sounds absurd but absolutely works.
 
-Based on our analysis of 50,000+ titles indexed across the genre, the books that consistently outperform in reader retention are the ones that nail the opening hook inside the first three chapters. *Isekai Emperor* does this with uncommon confidence.
+The books that grab you are the ones that nail the opening hook inside the first three chapters. *Isekai Emperor* does this with uncommon confidence.
 
 ---
 
@@ -24,7 +24,7 @@ This is a terrific cold open. Thomas isn't a chosen one who trained for destiny 
 
 Emily herself is an immediate standout character. She's perky, magically competent, and completely unbothered by Thomas's skepticism. She fixes his apartment in twenty minutes using what she cheerfully describes as Chaos magic, builds a glass sculpture from his empty beer bottles, and produces a legally binding supernatural contract from somewhere in her extremely tight shorts. She never breaks character. She never loses enthusiasm. She is, frankly, delightful — and the authors are smart enough to let her carry the comedy without undercutting her actual usefulness to the plot.
 
-According to community ratings on [Harem-Lit.com](https://harem-lit.com), isekai entry titles featuring a strong female lead in the early chapters score approximately 22% higher on initial reader engagement than those that delay the first harem introduction past chapter five. Emily shows up on page one.
+Introducing the first harem member early is a smart move for an isekai opener. Emily shows up on page one.
 
 ---
 
@@ -36,7 +36,7 @@ The core premise — a kingdom suffering population decline, a half-goblin princ
 
 The GameLit elements — character sheets, city-building metrics, population management — are described in the front matter as deliberately light-touch. This is the right call. The game layer adds texture and structure without turning the romance into a spreadsheet.
 
-According to community data from Harem-Lit.com, empire-building harem series with integrated [progression fantasy](/blog/what-is-progression-fantasy-harem) elements average 18% longer series runs than those without — readers stay for the compounding stakes.
+Empire-building harem series with integrated [progression fantasy](/blog/what-is-progression-fantasy-harem) elements have room to run long, because the stakes compound.
 
 ---
 

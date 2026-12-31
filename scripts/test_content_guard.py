@@ -28,7 +28,7 @@ featured: false
 {body}
 """
 
-    def validate(self, content: str) -> list[str]:
+    def validate(self, content: str, *, allow_sourced_claims: bool = False) -> list[str]:
         return validate_generated_content(
             content,
             content_dir=self.content_dir,
@@ -36,6 +36,7 @@ featured: false
             expected_type="guide",
             platform_url="https://example.com",
             allowed_internal_links={"/blog/", "/new-releases/"},
+            allow_sourced_claims=allow_sourced_claims,
         )
 
     def test_accepts_supported_well_formed_draft(self):
@@ -71,6 +72,44 @@ featured: false
         self.assertTrue(any("percentage claim" in issue for issue in issues))
         self.assertTrue(any("community-data attribution" in issue for issue in issues))
         self.assertTrue(any("audience-performance metric" in issue for issue in issues))
+
+    def test_rejects_claims_credited_to_our_sites_even_when_sourced(self):
+        rejected = (
+            "According to community data, readers finish these series.",
+            "Our database shows this is the pick.",
+            "These numbers are data from [Harem-Lit.com](https://harem-lit.com).",
+            "Our tracking puts this series first.",
+            "The opener holds a perfect 5.0 on the site.",
+            "It sits at 4.5 stars among Harem-Lit readers.",
+            "The sequel earns 5.0★ this month.",
+            "It has a community rating of 4.8 right now.",
+        )
+        for line in rejected:
+            for sourced in (False, True):
+                with self.subTest(line=line, sourced=sourced):
+                    body = f"[Example](https://example.com). {line} " + "Useful editorial context. " * 180
+                    issues = self.validate(self.draft(body), allow_sourced_claims=sourced)
+                    self.assertTrue(
+                        any("our own sites" in issue or "community star rating" in issue for issue in issues),
+                        issues,
+                    )
+
+    def test_accepts_plain_links_and_opinions(self):
+        accepted = (
+            "Browse the catalog at [Harem-Lit.com](https://harem-lit.com).",
+            "Readers can leave community ratings on the site.",
+            "Our pick for a first series is the one with the warmest cast.",
+            "The data model in this story is a tablet that tracks five stars in the sky.",
+            "Check the reviews before you buy, then decide for yourself.",
+        )
+        for line in accepted:
+            with self.subTest(line=line):
+                body = f"[Example](https://example.com). {line} " + "Useful editorial context. " * 180
+                self.assertEqual([], self.validate(self.draft(body)))
+
+    def test_sourced_posts_may_still_quote_percentages(self):
+        body = "[Example](https://example.com). The linked study found 11.27%. " + "Useful editorial context. " * 180
+        self.assertEqual([], self.validate(self.draft(body), allow_sourced_claims=True))
 
     def test_rejects_unknown_internal_route(self):
         body = (

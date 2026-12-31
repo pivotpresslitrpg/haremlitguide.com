@@ -20,7 +20,7 @@ featured: true
 
 *Hex Kittens* is a supernatural harem fantasy set in a hidden-monster-hunters world where paramedic-turned-field-operative Nick runs contracts for a mysterious French priestess named Anastasia, with a self-aware magical slime named Salma riding his shoulder like a snarky magical familiar. The story drops you into an already-functioning world — no lengthy origin-story hand-holding — and trusts you to catch up as Nick races through abandoned high schools, dispatches sparkly non-vampire monsters, and collides (literally) with a capable blonde cheerleader who insists she's the Chosen One and works alone. She does not work alone for long.
 
-According to community data from Harem-Lit.com, supernatural harem titles with a monster-hunter action framework consistently rank among the top 15% of reader-rated series in the genre — and *Hex Kittens* is built squarely in that sweet spot.
+A monster-hunter action framework is a sweet spot for supernatural harem fiction, and *Hex Kittens* is built squarely in it.
 
 ---
 
@@ -28,7 +28,7 @@ According to community data from Harem-Lit.com, supernatural harem titles with a
 
 The first thing you notice is the banter. Not the written-in-a-vacuum kind where characters crack jokes into empty air, but the kind that tells you exactly who these people are in real time. Nick deflecting Anastasia's mission briefing by chewing gum loudly into the phone. Salma, the slime, casually dropping encyclopedic monster lore like an excited Wikipedia article while Nick tries to drive eighty-five on a fifty-five. The defeated cheerleader creature's surviving implant screaming *"HOW DO YOU GIVE A TITTY JOB WITH ONE BOOB, TILDE? TELL ME."* These moments land because Adam Lance commits to them fully rather than winking at the reader.
 
-The action writing is clean and spatial. The alley fight in the prelude — Nick improvising a defibrillator as an offensive weapon against a troll — gives you an immediate read on the protagonist: resourceful, physically capable, completely unwilling to die quietly, and possessed of exactly the kind of gallows humor that makes a monster-of-the-week format sustainable across a long series. Based on our analysis of 50,000+ titles in the [harem fantasy space](/lists/best-harem-fantasy-books), the protagonist's competence floor in the opening pages is one of the single strongest predictors of long-term series engagement — and Nick clears it easily.
+The action writing is clean and spatial. The alley fight in the prelude — Nick improvising a defibrillator as an offensive weapon against a troll — gives you an immediate read on the protagonist: resourceful, physically capable, completely unwilling to die quietly, and possessed of exactly the kind of gallows humor that makes a monster-of-the-week format sustainable across a long series. A protagonist's competence floor in the opening pages matters, and Nick clears it easily.
 
 ---
 
@@ -38,7 +38,7 @@ The romance architecture here is episodic by design. The author's note upfront i
 
 Salma, the slime companion, earns her place in the cast within the first chapter. She's not a pet or a prop — she's a perspective with opinions, history, and a dry wit that plays beautifully off Nick's bruised pragmatism. The blonde cheerleader introduced in Chapter 2 gets a proper combatant's entrance: she's already mid-hunt, she correctly identifies that Nick isn't a civilian within thirty seconds, and she only pretends to need his protection as a social reflex. That's a character with layers baked in from the first scene. The groundwork for a harem dynamic built on mutual competence rather than helpless adoration is clearly intentional.
 
-According to reader ratings on Harem-Lit.com, harem series where the female leads demonstrate independent capability before the romantic arc develops rate approximately 22% higher in long-term series completion than those built on a rescue dynamic alone.
+Female leads who show independent capability before the romantic arc develops give a harem series more to work with than a rescue dynamic alone.
 
 ---
 

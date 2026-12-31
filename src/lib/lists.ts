@@ -21,7 +21,7 @@ export const listConfig: Record<string, ListConfig> = {
 
 The best harem fantasy uses the relationship dynamics to do real narrative work. The harem isn't set dressing — it's a community, a group of people with distinct personalities and loyalties, whose relationships with the protagonist and each other evolve meaningfully across books. When authors get that right, harem fantasy is some of the most compelling long-form genre fiction being published.
 
-This list draws on community ratings from Harem-Lit.com — the largest tracking platform for harem fantasy readers — combined with editorial judgment about craft and staying power. These are the books that the community returns to, recommends first, and cites as the reason they found the genre.`,
+This list draws on community ratings from Harem-Lit.com, combined with editorial judgment about craft and staying power.`,
     sort: 'top_rated',
     limit: 50,
     faq: [

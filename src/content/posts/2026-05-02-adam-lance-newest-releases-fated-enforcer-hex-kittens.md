@@ -10,7 +10,7 @@ featured: true
 
 If you've followed [Adam Lance](/blog/2026-03-17-adam-lance-the-architect-of-the-fateforged-universe/) for any length of time, you know the rhythm: a series lands, the community reacts, and within a few weeks Lance is already setting up the next swing. The man does not coast. His most recent stretch is one of the busiest of his career — and unusually for a busy stretch in [harem fantasy](/blog/2026-03-20-what-is-harem-fantasy-the-complete-guide-to-the-genre/), the quality has not slipped.
 
-This post covers Lance's three newest active works: the **Fated Enforcer** trilogy (a solo series), **Hex Kittens** (a brand-new collaborative experiment with Michael Dalton and Neil Bimbeau), and the **Trailer Park Elves Book 3** continuation with Dalton. Together they show a writer expanding his range without losing the comedic heart that made the Fateforged universe beloved in the first place. Based on our analysis of 50,000+ titles tracked on [Harem-Lit.com](https://harem-lit.com), Lance's catalog continues its rare pattern: every title carrying his name sits at a 5.0★ community rating.
+This post covers Lance's three newest active works: the **Fated Enforcer** trilogy (a solo series), **Hex Kittens** (a brand-new collaborative experiment with Michael Dalton and Neil Bimbeau), and the **Trailer Park Elves Book 3** continuation with Dalton. Together they show a writer expanding his range without losing the comedic heart that made the Fateforged universe beloved in the first place.
 
 ## Fated Enforcer: The Tabletverse Goes Solo
 
@@ -60,7 +60,7 @@ Readers coming from the broader [progression fantasy](/blog/what-is-progression-
 
 ## Why This Stretch Matters for the Genre
 
-A working theory we've been refining: the [harem LitRPG](/blog/what-is-litrpg-harem) market is getting more sophisticated, and the authors who treat the genre as a craft rather than a content factory are the ones building durable readerships. Lance has consistently been in that camp. According to community engagement data on [Harem-Lit.com](https://harem-lit.com), readers who finish a Lance title are above-average likely to start a second within thirty days — the kind of behavior that signals genuine voice loyalty, not just topical interest.
+A working theory we've been refining: the [harem LitRPG](/blog/what-is-litrpg-harem) market is getting more sophisticated, and the authors who treat the genre as a craft rather than a content factory are the ones building durable readerships. Lance has consistently been in that camp. A distinct voice is the best reason to pick up a second Lance series.
 
 Three concurrent active series with distinct tones — Tabletverse procedural, Fateforged absurdist comedy-horror, and slice-of-life trailer-park ensemble — is also a quiet flex. Most authors picking up new series this fast lose voice consistency or burn readers out on retread. Lance's books each feel meaningfully different from each other while staying recognizably his.
 

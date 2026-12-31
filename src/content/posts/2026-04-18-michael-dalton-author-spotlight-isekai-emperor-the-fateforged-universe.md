@@ -37,7 +37,7 @@ The premise tracks the isekai-to-emperor arc that's become a defining structure 
 
 Where Dalton's version earns its distinction is in the *texture* of that accumulation. The magic system isn't a set of numbers going up — it has internal logic, faction relationships, and consequences. The empire-building isn't a background progression meter — it requires decisions with real tradeoffs. Characters introduced in Book 1 still matter twelve books later because Dalton treats his world's political layer as something that evolves rather than resets.
 
-Community data on [Harem-Lit.com](https://harem-lit.com) tracks the Isekai Emperor series as one of the top-rated long-running series on the platform. The rating consistency across the back catalog is notable: readers who start Book 1 tend to stay through the series, which is the clearest signal in this genre that a series is delivering on its promise.
+The Isekai Emperor series is a long-running one, and you can check its ratings on [Harem-Lit.com](https://harem-lit.com).
 
 ## The Fateforged Universe Connection
 

@@ -10,7 +10,7 @@ featured: false
 
 [Academy harem fiction](/blog/what-is-academy-harem/) is a sub-genre of haremlit where the protagonist's journey of growth, bonding, and relationship-building unfolds within a structured learning environment. It is characterized by a sense of earned progress, a cast of distinct companions introduced through shared experience, and stakes that feel personal before they ever feel world-ending — and Deacon Frost writes it with real heart.
 
-If you've been browsing the harem fantasy community looking for an author who commits fully to their world and their characters, Deacon Frost is a name you'll want to know. The Otherworld series — split across the completed Otherworld Academy run and the ongoing Otherworld Adventures — has built a quietly devoted readership, and for good reason.
+If you've been browsing the harem fantasy community looking for an author who commits fully to their world and their characters, Deacon Frost is a name you'll want to know. The Otherworld series — split across the completed Otherworld Academy run and the ongoing Otherworld Adventures — is worth your time, and for good reason.
 
 ## What Is the Otherworld Academy Series?
 
@@ -20,13 +20,13 @@ The Otherworld Academy series is Deacon Frost's flagship work: a completed harem
 
 *Nesting Day: An Otherworld Academy Short Story* is designed to be read after the main Otherworld Academy series — it functions explicitly as an epilogue, and Deacon Frost frames it that way in the description itself. The story picks up with Levi following his honeymoon, heading to the Purple Peaks to make good on promises he made to a pair of ancient dragons named Maledict and Imri. If you know Levi, you already know those promises matter. If you don't, this is the kind of detail that makes you want to go back to the beginning immediately.
 
-What's lovely about *Nesting Day* is that it does what the best epilogue fiction does: it gives readers closure while reminding them why they loved the journey in the first place. Ancient dragons being ancient about things — nothing is ever as easy as Levi hopes — is exactly the kind of warm, character-consistent conflict that rewards long-time readers. It currently holds a perfect 5.0 rating from community reviewers, which tells you fans felt the landing stuck.
+What's lovely about *Nesting Day* is that it does what the best epilogue fiction does: it gives readers closure while reminding them why they loved the journey in the first place. Ancient dragons being ancient about things — nothing is ever as easy as Levi hopes — is exactly the kind of warm, character-consistent conflict that rewards long-time readers.
 
 Published in July 2024, *Nesting Day* is a natural celebration of everything the Otherworld Academy series built.
 
 ## Where Does *Otherworld Adventures* Fit In?
 
-After wrapping the Academy arc, Deacon Frost launched Otherworld Adventures — and the series is already delivering. *Broken Trust*, the fourth entry in that series, published July 11, 2026, and carries a perfect 5.0 rating from early community reviews. The fact that a fourth installment is pulling that kind of response suggests this isn't a series running on fumes. Frost has clearly found something in the Otherworld setting that keeps expanding in interesting directions.
+After wrapping the Academy arc, Deacon Frost launched Otherworld Adventures — and the series is already delivering. *Broken Trust*, the fourth entry in that series, published July 11, 2026. Frost has clearly found something in the Otherworld setting that keeps expanding in interesting directions.
 
 If you loved the Academy books and wondered where Levi's story could go next, Otherworld Adventures appears to be the answer — and *Broken Trust* landing at book four with those scores is a genuine signal that the serialized momentum is holding.
 
@@ -36,7 +36,7 @@ If you're new to the author, here's a simple reading path the source material su
 
 1. **Start with the Otherworld Academy series** — the main run, which the short story is an epilogue to.
 2. **Read *Nesting Day*** as your epilogue and send-off from the Academy arc.
-3. **Pick up Otherworld Adventures** if you want to stay in the world — and with four books in and strong ratings, there's real runway here.
+3. **Pick up Otherworld Adventures** if you want to stay in the world — and with four books in, there's real runway here.
 
 ## Explore More Harem Fantasy
 
@@ -44,4 +44,4 @@ For a broader look at what the genre has to offer, our [best harem fantasy books
 
 You can find Deacon Frost's full catalog and community ratings over at [Harem-Lit.com](https://harem-lit.com), where the community tracks new releases, leaves reviews, and keeps the conversation going. If you're the kind of reader who likes to know what's landing before you commit — it's the right place to check in.
 
-Deacon Frost is building something real in the Otherworld. The ratings back it up, the epilogue landed, and book four of the follow-up series is already earning perfect scores. That's a track record worth paying attention to.
+Deacon Frost is building something real in the Otherworld. The epilogue gives readers closure, and the follow-up series has already reached book four. That's a track record worth paying attention to.

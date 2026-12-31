@@ -45,7 +45,7 @@ The recommendation, in the report's own structure:
 
 **Relaunch before the brand cools.** The report notes a new series usually becomes more attractive as the current run drops below roughly half of Book 1's demand. Finish the current run at four to six, and have the next Book 1 ready to go.
 
-Put together: this genre's winning pattern is a rhythm of focused series, not a single endless one. Which, if you look at the [completed series](/lists/best-completed-harem-series/) readers here rate highest, matches what's already on the shelf.
+Put together: this genre's winning pattern is a rhythm of focused series, not a single endless one. You can browse [completed series](/lists/best-completed-harem-series/) to see what's already on the shelf.
 
 ## What I'm leaving in the report
 

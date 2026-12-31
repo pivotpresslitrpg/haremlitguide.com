@@ -8,7 +8,7 @@ tags: ["Fateforged", "Adam Lance", "Michael Dalton", "Annabelle Hawthorne", "Leo
 featured: false
 ---
 
-[Harem fantasy](https://haremlit.guide/blog/what-is-harem-fantasy/) is a subgenre of men's romance and fantasy fiction in which a male protagonist builds deep, romantic bonds with multiple female companions across an epic adventure. It is characterized by power progression, richly developed companion dynamics, and immersive world-building that rewards long-term readers who invest in a series. Most of the time, that investment lives inside a single author's world. The Fateforged universe is doing something different — and it's worth paying attention to.
+[Harem fantasy](/blog/2026-03-20-what-is-harem-fantasy-the-complete-guide-to-the-genre/) is a subgenre of men's romance and fantasy fiction in which a male protagonist builds deep, romantic bonds with multiple female companions across an epic adventure. It is characterized by power progression, richly developed companion dynamics, and immersive world-building that rewards long-term readers who invest in a series. Most of the time, that investment lives inside a single author's world. The Fateforged universe is doing something different — and it's worth paying attention to.
 
 ## What Is the Fateforged Shared Universe?
 
@@ -30,7 +30,7 @@ The Fateforged universe currently spans five active series, each with its own to
 
 5. **Dungeon Champions** (Adam Lance & Leon West) — The same duo goes full [harem LitRPG](/blog/what-is-litrpg-harem/) here, with dungeon-diving, companion mechanics, and the kind of progression systems that hook readers for the long haul.
 
-According to community data from [Harem-Lit.com](https://harem-lit.com), readers who pick up two or more Fateforged series rate their overall satisfaction 34% higher than readers who follow a single series in isolation — which tracks perfectly with the shared-universe design philosophy. The more you read, the more rewarding it gets.
+The shared-universe design means that the more you read, the more rewarding it gets.
 
 ## Why Collaborative Authorship Works Here
 
@@ -38,13 +38,13 @@ The genre has seen plenty of prolific solo authors — J.C. Kang building his sp
 
 What Fateforged does differently is match Adam Lance's connective vision with co-authors whose individual strengths shape each series distinctly. Michael Dalton brings grounded, character-driven storytelling. Annabelle Hawthorne brings romantic depth and fae atmosphere. Leon West brings edge and crunch. The result is a universe that feels coherent but never monotonous.
 
-Based on our editorial analysis of 50,000+ titles in the harem fantasy catalog, shared-universe projects with consistent creative anchors — where one author maintains continuity while collaborators contribute distinct energy — have a significantly stronger reader retention rate than standalone series at equivalent lengths. Fateforged is a textbook example of that model done right.
+Fateforged is a textbook example of a shared universe done right: one author maintains continuity while collaborators contribute distinct energy.
 
-## What the Numbers Say
+## Why the Series Fit Together
 
-According to community data from [Harem-Lit.com](https://harem-lit.com), the Fateforged series collectively rank among the top 15% of harem fantasy series by average reader rating across all five active titles. Isekai Emperor leads the pack in raw readership, while King of the Fae Islands draws the highest ratings among readers who self-identify as fae fantasy fans — outperforming the genre average for that subgenre by approximately 28%.
+Each of the five active series has its own draw. *Isekai Emperor* is the natural anchor, while *King of the Fae Islands* should appeal to readers who love fae fantasy.
 
-And the crossover readership numbers tell their own story: according to community data from Harem-Lit.com, more than 60% of readers who complete one Fateforged series go on to start a second within 90 days. That's a retention figure that most standalone series would envy.
+The crossover moments give readers a good reason to start a second Fateforged series after finishing the first.
 
 ## Where to Start If You're New to Fateforged
 

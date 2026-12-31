@@ -8,7 +8,7 @@ tags: ["harem-lit.com", "platform features", "waifu burst", "audiobooks", "narra
 featured: true
 ---
 
-[Harem-Lit.com](https://harem-lit.com) is the largest community-driven database for [harem fantasy](/blog/what-is-haremlit/) and men's romance fiction — reader ratings, reading shelves, release tracking, and community games built around the books we all love. And over the past two weeks, it has quietly shipped the strongest run of upgrades we've seen from any genre platform this year.
+[Harem-Lit.com](https://harem-lit.com) is a community-driven database for [harem fantasy](/blog/what-is-haremlit/) and men's romance fiction — reader ratings, reading shelves, release tracking, and community games built around the books we all love. And over the past two weeks, it has quietly shipped the strongest run of upgrades we've seen from any genre platform this year.
 
 We keep an eye on every reader platform in this space, and nobody else is building at this pace. Here's what's new, what it does for you, and why it matters.
 
@@ -26,7 +26,7 @@ If you've been collecting cards in the Allure Card Collector, your collection ju
 
 Audio is where harem fantasy lives for a huge share of readers, and this update treats it that way — in three moves.
 
-First, you can now **follow narrators**, not just authors. When a narrator you love voices a new harem fantasy release, you get an alert. Given how much a great narrator carries a series in this genre, this might be the single most-requested feature the site has ever shipped.
+First, you can now **follow narrators**, not just authors. When a narrator you love voices a new harem fantasy release, you get an alert. A great narrator carries a series in this genre, so this is a welcome feature.
 
 Second, the release calendar now has **format filters** — flip between Kindle Unlimited, audiobook, and omnibus views to track releases the way you actually buy them. Pair it with the [new releases shelf](/new-releases/) and you will simply never miss a drop again.
 
@@ -52,6 +52,6 @@ The polish pass is long, so here's the rapid-fire: reply notifications now **dee
 
 ## Why This Matters
 
-Based on our tracking of 50,000+ titles across the genre, harem fantasy readers are better served by community infrastructure today than at any point in the genre's history — and [Harem-Lit.com](https://harem-lit.com) is the platform setting that pace. Two weeks, five headline features, a debt paid in full, and a card game that's genuinely fun.
+[Harem-Lit.com](https://harem-lit.com) is setting the pace on community infrastructure for harem fantasy readers. Two weeks, five headline features, a debt paid in full, and a card game that's genuinely fun.
 
 This is the first entry in what will be a monthly upgrades column, because at the rate this platform ships, there will be plenty to cover. See you next month.

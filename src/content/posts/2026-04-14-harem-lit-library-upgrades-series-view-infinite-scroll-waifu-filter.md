@@ -67,6 +67,6 @@ If you haven't tried the library features in a while, it's worth a revisit. The 
 
 ## Getting Started
 
-If you're not already on [Harem-Lit.com](https://harem-lit.com), the platform is free to use. Create an account to access My Library (reading list and progress tracking), the Waifu Card collection, community features including polls and reading clubs, and the Allure Card game. The catalog covers thousands of harem fantasy, monster girl, and men's romance titles with community ratings that reflect genuine genre reader sentiment.
+If you're not already on [Harem-Lit.com](https://harem-lit.com), the platform is free to use. Create an account to access My Library (reading list and progress tracking), the Waifu Card collection, community features including polls and reading clubs, and the Allure Card game. The catalog covers harem fantasy, monster girl, and men's romance titles, with community ratings from genre readers.
 
 For reading list recommendations to populate your new Series View with, our [best harem fantasy books list](/lists/best-harem-fantasy-books) is a good starting point. You'll have plenty of series to track.
